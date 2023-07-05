@@ -45,4 +45,9 @@ ASP.NET 並非一種程式語言，實際上是一個開發平台，但他能夠
 ![Untitled (10)](https://github.com/antqtech/KM/assets/106640769/4f5312f8-e374-4796-a4fb-7a3ecb9ab56e)
 ![Untitled (11)](https://github.com/antqtech/KM/assets/106640769/e4db0fbb-d593-4a50-b45e-0000f46342d5)
 
+【小提醒】
+
+盡量不要以中文命名，以免有些伺服器無法辨識而讀不到網頁。
+在命名時建議以英文、數字、及限定的符號 (_底線)組成。
+
 都執行完成後，就代表建好 Web 表單了~~
