@@ -9,7 +9,9 @@ Git是一個分佈式版本控制系統，它在軟體開發中具有重要性�
 # Visual Studio Code (VSCode):
 VSCode是一個功能強大的程式碼編輯器，被廣泛認可並廣泛使用。官方文件提到，VSCode支援多種編程語言，並且提供了豐富的擴展和插件，用戶可以根據自己的需求和偏好進行個性化設置。VSCode擁有智能代碼完成、即時語法檢查、除錯等功能，這些功能大大提高了開發效率。同時，VSCode還內建了Git整合，用戶可以直接在編輯器中進行Git操作，輕鬆地查看文件變更、提交代碼、解決合併衝突等。
 下載連結：https://code.visualstudio.com/download
+
 推薦外掛：https://www.casper.tw/development/2020/12/13/vscode-extension/
+
 必備：Chinese (Traditional) Language、Git Graph、Live Server
 
 # Node.js:
