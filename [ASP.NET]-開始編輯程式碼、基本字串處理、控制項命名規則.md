@@ -21,7 +21,9 @@
 接著帶大家認識一下 .aspx 及 .aspx.vb 編輯的地方~~~~~ 
 
 在頁面中直接點表單 (Test1.aspx)，把程式碼改成這串：
-`<div> hello world! </div>`
+```
+<div> hello world! </div>
+```
  接著點中間上方綠色箭頭的編譯按鈕，就可以看見剛剛打的字出現在網頁上 
 
 ![螢幕擷取畫面 (16)](https://github.com/antqtech/KM/assets/106640769/325c8624-6ecd-4697-8b98-da9caff857db)
@@ -37,7 +39,7 @@
 
 以下會用 vb 語法來說明幾種基本的字串處理： 
 
-1.字串宣告：可以使用 Dim 來宣告字串變數
+1. 字串宣告：可以使用 Dim 來宣告字串變數
 
 ```
 Dim str As String = "Hello World" 
@@ -91,7 +93,7 @@ Dim lowerStr As String = str.ToLower()  '結果為 "hello world"
 8. 字串轉換：使用Int、 CInt 等函數將字串轉換為數值型別 
 ```
 Dim num As Double = "10.67" 
-Dim result1 As Integer = Int(str)  '會將數值捨去小數取整數，結果為10 
+Dim result1 As Integer = Int(str)   '會將數值捨去小數取整數，結果為10 
 Dim result2 As Integer = CInt(str)  '會將數值四捨五入取整數，結果為11 
 ```
 
