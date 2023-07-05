@@ -33,3 +33,6 @@
 ![螢幕擷取畫面 (18)](https://github.com/antqtech/KM/assets/106640769/a99b8e4d-5cd6-40a5-8d12-a176072e18f3)
 
  
+# 字串處理 
+
+以下會用 vb 語法來說明幾種基本的字串處理： 
