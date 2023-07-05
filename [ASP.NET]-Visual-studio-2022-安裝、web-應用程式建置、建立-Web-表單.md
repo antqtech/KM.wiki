@@ -31,7 +31,7 @@ ASP.NET 並非一種程式語言，實際上是一個開發平台，但他能夠
 
 【步驟1】 
 
-建立新的專案 -- > ASP.NET Web 應用程式 (.NET Framework) --> 空白。 
+建立新的專案 -- > ASP.NET Web 應用程式 (.NET Framework) --> 命名 (WEB_Test) --> 空白。 
 
 ![Untitled (6)](https://github.com/antqtech/KM/assets/106640769/9369674d-f755-4735-98b4-b62d1cc7c81a)
 ![Untitled (5)](https://github.com/antqtech/KM/assets/106640769/2d8d5cff-0944-4b53-996c-362e164c2d20)
