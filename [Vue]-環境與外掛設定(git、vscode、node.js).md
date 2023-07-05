@@ -24,4 +24,5 @@ npm是Node.js的預設套件管理器，用於安裝、管理和共享JavaScript
 如果有頻繁更改node.js的版本需求的話，也可以考慮下載nvm。
 
 下載連結：https://nodejs.org/en
+
 操作參考連結：https://ithelp.ithome.com.tw/articles/10157347
