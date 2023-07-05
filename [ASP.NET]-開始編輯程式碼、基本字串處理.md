@@ -1,7 +1,7 @@
 本篇重點： 
 * .aspx / .aspx.vb 介紹 
+* Hello World
 * 字串處理 
-* 控制項命名規則
 
 # .aspx / .aspx.vb 介紹
 
@@ -16,7 +16,7 @@
 
 總結來說，.aspx 檔案用於定義網頁外觀，而.aspx.vb 檔案則是處理背後的事件和邏輯。這兩個檔案一起工作，使 ASP.NET Web 應用程式能夠具備動態和互動的功能。 
 
---
+# Hello World
 
 接著帶大家認識一下 .aspx 及 .aspx.vb 編輯的地方~~~~~ 
 
