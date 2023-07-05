@@ -36,3 +36,7 @@
 # 字串處理 
 
 以下會用 vb 語法來說明幾種基本的字串處理： 
+
+1.字串宣告：可以使用 Dim 來宣告字串變數
+
+`Dim str As String = "Hello World" `
