@@ -92,7 +92,7 @@ Dim lowerStr As String = str.ToLower()  '結果為 "hello world"
 
 8. 字串轉換：使用Int、 CInt 等函數將字串轉換為數值型別 
 ```
-Dim num As Double = "10.67" 
+Dim num As Double = 10.67 
 Dim result1 As Integer = Int(str)   '會將數值捨去小數取整數，結果為10 
 Dim result2 As Integer = CInt(str)  '會將數值四捨五入取整數，結果為11 
 ```
