@@ -1,7 +1,7 @@
 歡迎來到安特庫學習平台，這裡會整理資訊科技應用相關知識，夥伴們一起研發新技術、共同成長。
 # 前端技術
-Vue
+Vue <br/>
 
 # 後端技術
-Vb.Net WebForm
+Vb.Net WebForm <br/>
 C#.Net MVC
