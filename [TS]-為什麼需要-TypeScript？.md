@@ -51,3 +51,5 @@ npm install -g typescript
 官方文檔和資源：查閱 TypeScript 的官方文件和其他相關資源，來深入瞭解更多進階的特性和最佳實踐。
 
 總結來說，TypeScript 是一個強大的語言，它提供了靜態類型檢查和其他許多優點，幫助你在開發過程中寫出更安全、可讀性更好且易於維護的代碼。即使你是 JavaScript 的新手，掌握 TypeScript 也會為你未來的職業生涯帶來很大的優勢。
+
+推薦學習資源:https://willh.gitbook.io/typescript-tutorial/
