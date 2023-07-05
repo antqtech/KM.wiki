@@ -10,5 +10,6 @@ ASP.NET MVC
 RASA <br/>
 LLM
 
-# 影片製作
-威力導演
+# 影像製作
+威力導演 <br/>
+Photoshop
