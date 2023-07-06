@@ -65,6 +65,11 @@ TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容
 ```
 一般而言，TextBox 通常用來接收使用者輸入的內容，這時候就不會事先帶入值給它。
 
+[補充] TextMode 屬性 <br/>
+* TextMode="SingleLine"，預設單行
+* TextMode="MultiLine"，可設定成多行
+* TextMode="Password"，可設定成密碼輸入模式
+
 ***
 
 ### Button
