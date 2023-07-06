@@ -37,5 +37,12 @@ Label --> LB，顯示年齡的Label --> AgeLB
 
 ![螢幕擷取畫面 (20)](https://github.com/antqtech/KM/assets/106640769/21694dd1-74ad-450c-8dee-90345acd6b77)
 
+前端寫法：<br/>
 ID 就是這個控制項的名稱， runat="server" 表示它能夠在伺服器上處理。<br/>
 可以透過屬性視窗去修改控制項的外觀 (Font-size、style …...)、行為 (Enable、Visible …...)等。
+
+後端寫法：<br/>
+```
+Dim str As String = "Hello World！" 
+Label1.Text = str   ‘ label名稱.text= 要輸出的內容 
+```
