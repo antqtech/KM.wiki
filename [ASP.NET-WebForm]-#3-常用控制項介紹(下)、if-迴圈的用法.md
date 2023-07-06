@@ -4,7 +4,7 @@
 
 # 常用控制項介紹(下)
 
-### Checkbox
+### CheckBox
 
 * 前端寫法： 
 ```
@@ -57,4 +57,6 @@ End If
 
 ![螢幕擷取畫面 2023-07-06 182651](https://github.com/antqtech/KM/assets/106640769/eb7cfa55-88b5-4fd7-a366-bba6df402742)
 
- 
+![螢幕擷取畫面 2023-07-06 183055](https://github.com/antqtech/KM/assets/106640769/d1d81637-ce46-4209-8784-ea39c991347c)
+
+
