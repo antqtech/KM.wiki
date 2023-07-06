@@ -82,3 +82,64 @@ End Sub
 
 # 小練習
 
+現在我們直接利用Label、TextBox、Button來寫一小段程式，底下是一個資料輸入的頁面
+
+![螢幕擷取畫面 (23)](https://github.com/antqtech/KM/assets/106640769/83ee5118-b38b-46eb-888f-da0bab3960ab)
+
+* 前端程式碼：
+
+![螢幕擷取畫面 (22)](https://github.com/antqtech/KM/assets/106640769/07eaaf5a-fe08-435b-9e6f-ac59c361dce3)
+
+```
+<form id="form1" runat="server">
+        <h1>學生基本資料</h1>
+        <div>
+            姓名： <asp:TextBox ID="NameTBX" runat="server"></asp:TextBox> <br/> 
+            手機： <asp:TextBox ID="PhoneTBX" runat="server"></asp:TextBox> <br/>
+            年齡：<asp:TextBox ID="AgeTBX" runat="server"></asp:TextBox> <br/>
+            <br/>
+            <asp:Button ID="SureBTN" runat="server" Text="輸入/修改" /> <br/>
+
+            <asp:Label ID="MassageLB" runat="server" Text="請再次確認" Visible="False"></asp:Label> <br/>
+            <asp:Label ID="NameLB" runat="server" Text="" ></asp:Label> <br/>
+            <asp:Label ID="PhoneLB" runat="server" Text="" ></asp:Label> <br/>
+            <asp:Label ID="AgeLB" runat="server" Text="" ></asp:Label> <br/>
+            <br/>
+            <asp:Button ID="SendBTN" runat="server" Text="送出" Visible="False" />
+            <asp:Label ID="SuccessLB" runat="server" Text="資料輸入完成~~" Visible="False" ForeColor="Red"></asp:Label>
+        </div>
+    </form>
+```
+
+可以用 `<br/>` 換行來調整版面 (點視窗右下角的「設計」能夠看到畫面)。<br/>
+一開始先將 MassageLB (提示訊息)、SendBTN (送出按鈕) 隱藏， 屬性是Visible="False"，並且將 SuccessLB (成功訊息) 調整成紅字，屬性是 ForeColor="Red"。
+
+* 後端程式碼：
+
+![螢幕擷取畫面 (24)](https://github.com/antqtech/KM/assets/106640769/78de6ee7-eeaf-44a5-aca4-55e1a200343e)
+
+```
+　'按下輸入/修改 Button 後
+  Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles SureBTN.Click
+
+      '將提示訊息的 Label 改成可顯示
+      MassageLB.Visible = True
+
+      '將 TextBox 的值代入 Label
+      NameLB.Text = "姓名：" & NameTBX.Text
+      PhoneLB.Text = "手機：" & PhoneTBX.Text
+      AgeLB.Text = "年齡：" & AgeTBX.Text
+
+      '將送出的 Button 改成可顯示
+      SendBTN.Visible = True
+
+  End Sub
+
+  '按下送出 Button 後
+  Protected Sub SendBTNSubmit_Click(sender As Object, e As EventArgs) Handles SendBTN.Click
+
+      '將成功訊息的 Label 改成可顯示
+      SuccessLB.Visible = True
+
+  End Sub
+```
