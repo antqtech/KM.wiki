@@ -72,6 +72,7 @@ TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容
 ```
 <asp:Button ID="TestBTN" runat="server" Text="Button" />
 ```
+Text="Button" 表示這個按鈕上方要顯示的文字。
 
 * 後端寫法：使用 OnClick 事件來處理按鈕的點擊事件。<br/>
 ```
