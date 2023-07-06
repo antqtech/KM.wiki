@@ -41,7 +41,7 @@ Else
 End If
 ``` 
 
-### DropDownList] 
+### DropDownList
 
 * 前端寫法： 
 ```
@@ -60,3 +60,4 @@ End If
 ![螢幕擷取畫面 2023-07-06 183055](https://github.com/antqtech/KM/assets/106640769/d1d81637-ce46-4209-8784-ea39c991347c)
 
 
+按左下角「加入」，接著輸入「Text」、「Value」(Text 是選項名稱、Value 是伺服器用來取值)，每一個選項都按照上面的步驟輸入，最後按確定就完成了。
