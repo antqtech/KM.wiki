@@ -16,14 +16,13 @@
 8. FileUpload（檔案上傳）：可以上傳檔案至伺服器。 
 9. Calendar（行事曆）：選擇日期或顯示日期資訊。 
 
-一般我們在命名時，會根據控制項的用途，搭配它的縮寫組合起來。例如： 
+一般我們在命名時，會根據控制項的用途，搭配它的縮寫、數字組合起來。例如： 
 
 TextBox--> TBX， 輸入姓名的 Textbox --> NameTBX <br/>
 Button --> BTN，確認的 Button --> YesBTN <br/>
 Label --> LB，顯示年齡的Label --> AgeLB
 
-
-以此類推~~~~~
+如果有兩個以上那就 NameTBX1、NameTBX2，以此類推 ~~~~~
 
 # 常用控制項介紹(上) 
 
@@ -39,7 +38,7 @@ Label --> LB，顯示年齡的Label --> AgeLB
 
 * 前端寫法：<br/>
 ```
-<asp:Label ID="Label1" runat="server" Text="Label"></asp:Label>   
+<asp:Label ID="TestLB" runat="server" Text="Label"></asp:Label>   
 ```
 ID 就是這個控制項的名稱， runat="server" 表示它能夠在伺服器上處理。<br/>
 可以透過屬性視窗去修改控制項的外觀 (Font-size、style …...)、行為 (Enable、Visible …...)等。
@@ -47,5 +46,18 @@ ID 就是這個控制項的名稱， runat="server" 表示它能夠在伺服器�
 * 後端寫法：<br/>
 ```
 Dim str As String = "Hello World！" 
-Label1.Text = str   'label名稱.text= 要輸出的內容 
+TestLB.Text = str   'Label 名稱.text= 要輸出的內容 
 ```
+
+【TextBox】
+* 前端寫法：<br/>
+```
+<asp:TextBox ID="TestTBX" runat="server"></asp:TextBox>  
+```
+
+* 後端寫法：<br/>
+```
+Dim str As String = "Hello World！" 
+TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容 
+```
+一般而言，TextBox 通常用來接收使用者輸入的值，這時候就不會
