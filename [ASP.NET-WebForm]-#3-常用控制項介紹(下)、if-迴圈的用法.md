@@ -40,3 +40,21 @@ Else
 　 ' 兩個都沒有選 
 End If
 ``` 
+
+### DropDownList] 
+
+* 前端寫法： 
+```
+<asp:DropDownList ID="NumDDL" runat="server"> 
+         <asp:ListItem Value="1">一號</asp:ListItem> 
+         <asp:ListItem Value="2">二號</asp:ListItem> 
+         <asp:ListItem Value="3">三號</asp:ListItem> 
+         <asp:ListItem Value="4">四號</asp:ListItem> 
+</asp:DropDownList> 
+```
+
+一開始拉進來的控制項長這樣：`<asp:DropDownList ID="DropDownList1" runat="server"></asp:DropDownList>` ，沒有中間的資料，把滑鼠移到開頭的底下會出現箭頭，點開後選擇「編輯項目」，可以在裡面輸入值。
+
+![螢幕擷取畫面 2023-07-06 182651](https://github.com/antqtech/KM/assets/106640769/eb7cfa55-88b5-4fd7-a366-bba6df402742)
+
+ 
