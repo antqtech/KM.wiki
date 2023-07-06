@@ -27,7 +27,7 @@ Label --> LB，顯示年齡的Label --> AgeLB
 
 # 常用控制項介紹(上) 
 
-### 【Label 標籤】
+### Label
 
 打開前端頁面，點擊上方的「檢視」--> 「工具箱」、「屬性視窗」，可以自行擺放進任一位置，有這兩個東西我們才可以使用控制項。 
 
@@ -50,7 +50,9 @@ Dim str As String = "Hello World！"
 TestLB.Text = str   'Label 名稱.text= 要輸出的內容 
 ```
 
-### 【TextBox】
+***
+
+### TextBox
 * 前端寫法：<br/>
 ```
 <asp:TextBox ID="TestTBX" runat="server"></asp:TextBox>  
@@ -63,7 +65,9 @@ TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容
 ```
 一般而言，TextBox 通常用來接收使用者輸入的內容，這時候就不會事先帶入值給它。
 
-### 【Button】
+***
+
+### Button
 * 前端寫法：<br/>
 ```
 <asp:Button ID="TestBTN" runat="server" Text="Button" />
