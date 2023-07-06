@@ -24,3 +24,18 @@ Label --> LB，顯示年齡的Label --> AgeLB
 
 
 以此類推~~~~~
+
+# 常用控制項介紹(上) 
+
+【Label 標籤】
+
+打開前端頁面，點擊上方的「檢視」--> 「工具箱」、「屬性視窗」，可以自行擺放進任一位置，有這兩個東西我們才可以使用控制項。 
+
+![螢幕擷取畫面 (21)](https://github.com/antqtech/KM/assets/106640769/b6881b65-dbc8-46d5-a5fc-6aa59956a3a2)
+
+接著在工具箱中點開「標準」--> 找到「Label」--> 滑鼠左鍵將它拖拉到右邊的頁面裡面 。
+
+![螢幕擷取畫面 (20)](https://github.com/antqtech/KM/assets/106640769/21694dd1-74ad-450c-8dee-90345acd6b77)
+
+ID 就是這個控制項的名稱， runat="server" 表示它能夠在伺服器上處理。<br/>
+可以透過屬性視窗去修改控制項的外觀 (Font-size、style …...)、行為 (Enable、Visible …...)等。
