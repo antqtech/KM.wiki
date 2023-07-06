@@ -1,7 +1,7 @@
 本篇重點： 
 * .aspx / .aspx.vb 介紹 
 * Hello World
-* 字串處理 
+* 變數處理 
 
 # .aspx / .aspx.vb 介紹
 
@@ -35,11 +35,11 @@
 ![螢幕擷取畫面 (18)](https://github.com/antqtech/KM/assets/106640769/a99b8e4d-5cd6-40a5-8d12-a176072e18f3)
 
  
-# 字串處理 
+# 變數處理 
 
-以下會用 vb 語法來說明幾種基本的字串處理： 
+以下會用 vb 語法來說明幾種基本的變數處理： 
 
-1. 字串宣告：可以使用 Dim 來宣告字串變數
+1. 變數宣告：可以使用 Dim 來宣告字串變數
 
 ```
 Dim str As String = "Hello World" 
@@ -93,8 +93,8 @@ Dim lowerStr As String = str.ToLower()  '結果為 "hello world"
 8. 字串轉換：使用Int、 CInt 等函數將字串轉換為數值型別 
 ```
 Dim num As Double = 10.67 
-Dim result1 As Integer = Int(str)   '會將數值捨去小數取整數，結果為10 
-Dim result2 As Integer = CInt(str)  '會將數值四捨五入取整數，結果為11 
+Dim result1 As Integer = Int(num)   '會將數值捨去小數取整數，結果為10 
+Dim result2 As Integer = CInt(num)  '會將數值四捨五入取整數，結果為11 
 ```
 
 9. 字串補0：使用 String.PadLeft 在字串的左側補零 
