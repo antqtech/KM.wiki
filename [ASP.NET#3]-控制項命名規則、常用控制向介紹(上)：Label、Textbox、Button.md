@@ -1,6 +1,7 @@
 本篇重點： 
 * 控制項命名規則 
-* 常用控制項介紹(上) 
+* 常用控制項介紹(上)：Label、TextBox、Button
+* 小練習~~~
 
 # 控制項命名規則
 
@@ -26,7 +27,7 @@ Label --> LB，顯示年齡的Label --> AgeLB
 
 # 常用控制項介紹(上) 
 
-【Label 標籤】
+### 【Label 標籤】
 
 打開前端頁面，點擊上方的「檢視」--> 「工具箱」、「屬性視窗」，可以自行擺放進任一位置，有這兩個東西我們才可以使用控制項。 
 
@@ -49,7 +50,7 @@ Dim str As String = "Hello World！"
 TestLB.Text = str   'Label 名稱.text= 要輸出的內容 
 ```
 
-【TextBox】
+### 【TextBox】
 * 前端寫法：<br/>
 ```
 <asp:TextBox ID="TestTBX" runat="server"></asp:TextBox>  
@@ -60,4 +61,20 @@ TestLB.Text = str   'Label 名稱.text= 要輸出的內容
 Dim str As String = "Hello World！" 
 TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容 
 ```
-一般而言，TextBox 通常用來接收使用者輸入的值，這時候就不會
+一般而言，TextBox 通常用來接收使用者輸入的內容，這時候就不會事先帶入值給它。
+
+### 【Button】
+* 前端寫法：<br/>
+```
+<asp:Button ID="TestBTN" runat="server" Text="Button" />
+```
+
+* 後端寫法：使用 OnClick 事件來處理按鈕的點擊事件。<br/>
+```
+Protected Sub TestBTNSubmit_Click(sender As Object, e As EventArgs) Handles TestBTN.Click
+    ' 在這裡處理按鈕的點擊事件
+End Sub
+```
+
+# 小練習
+
