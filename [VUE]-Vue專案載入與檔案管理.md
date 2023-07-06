@@ -1,7 +1,8 @@
 本文將詳細介紹如何使用 Vite 建立 Vue 專案，並且探討在專案初始化之後如何管理各個檔案。
 # Vue專案載入
 使用 Vite 建立 Vue 專案
-Vite 是一個現代化的前端開發工具，特別適用於快速搭建 Vue 專案。以下是使用 Vite 創建 Vue 專案的步驟：
+Vite 是一個現代化的前端開發工具，特別適用於快速搭建 Vue 專案。以下是使用 Vite 創建 Vue 專案的步驟
+
 步驟 1：安裝 Node.js
 確保你的開發環境已經安裝了 Node.js 和 npm（Node Package Manager）。你可以在 Node.js 的官方網站（https://nodejs.org/）下載最新的 LTS 版本。
 
