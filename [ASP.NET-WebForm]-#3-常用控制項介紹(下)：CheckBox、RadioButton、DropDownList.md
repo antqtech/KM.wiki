@@ -1,6 +1,6 @@
 本篇重點：
-* 常用控制項介紹(下)
-* if 迴圈的用法
+* 常用控制項介紹(下)：CheckBox、RadioButton、DropDownList
+* 小練習
 
 # 常用控制項介紹(下)
 
