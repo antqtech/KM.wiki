@@ -37,18 +37,56 @@ End If
 ### 使用範例
 1. 基本的條件判斷
 ```
-Dim num As Integer = 5　　'宣告一個變數 5
+'宣告一個變數 5
+Dim num As Integer = 5　　
 
 If num > 10 Then 
-'如果這個變數 > 10，執行以下程式
-
+    '如果這個變數 > 10，執行以下程式
     Label1.Text = "Number is greater than 10" 
-
 Else
-'如果不符合 > 10，執行以下程式
-
+    '在不滿足以上條件的形況下，執行以下程式
     Label1.Text = "Number is less than or equal to 10"
-
 End If
 ```
+2. 多個條件判斷
+```
+'宣告一個變數 5
+Dim num As Integer = 5
 
+If num > 10 Then
+    '如果這個變數 > 10，執行以下程式
+    Label1.Text = "Number is greater than 10"
+ElseIf num > 5 Then
+    '在不滿足以上條件的形況下，如果這個變數 > 5，執行以下程式
+    Label1.Text = "Number is greater than 5"
+Else
+    '在不滿足以上條件的形況下，執行以下程式
+    Label1.Text = "Number is 5 or less"
+End If
+```
+3. 巢狀的 if 迴圈
+```
+'宣告一個變數 7
+Dim num As Integer = 7
+
+If num > 5 Then
+    If num < 10 Then
+        Label1.Text = "Number is between 5 and 10"
+    Else
+        Label1.Text = "Number is greater than or equal to 10"
+    End If
+Else
+    Label1.Text = "Number is less than or equal to 5"
+End If
+
+```
+4. 使用邏輯運算符號
+```
+Dim num As Integer = 7
+
+If num > 5 And num < 10 Then
+    Label1.Text = "Number is between 5 and 10"
+Else
+    Label1.Text = "Number is not between 5 and 10"
+End If
+```
