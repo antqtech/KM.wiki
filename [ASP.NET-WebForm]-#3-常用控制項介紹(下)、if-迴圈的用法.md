@@ -40,6 +40,7 @@ Else
 　 ' 兩個都沒有選 
 End If
 ``` 
+> 小叮嚀：CheckBox 是多選、RadioButton是單選 ~~
 
 ### DropDownList
 
