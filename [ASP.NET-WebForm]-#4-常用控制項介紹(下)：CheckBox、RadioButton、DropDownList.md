@@ -88,6 +88,9 @@ End If
 補充影片：https://www.youtube.com/watch?v=xk-oGKl8aFE&t=535s
 
 # 小練習
+將上次的學生基本資料輸入頁面做一些調整，加上了CheckBox、RadioButton、DropDownList的練習 ~~
+
+![螢幕擷取畫面 2023-07-07 165111](https://github.com/antqtech/KM/assets/106640769/60cedd50-a217-4271-93e7-0bfd9034719e)
 
 * 前端寫法：
 ```
@@ -212,3 +215,10 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
 
     End Sub
 ```
+未輸入任何資料，按下輸入／修改按鈕的畫面：
+
+![螢幕擷取畫面 2023-07-07 165129](https://github.com/antqtech/KM/assets/106640769/cf0d6cba-fb0c-49d4-a0f5-593d24b9198f)
+
+輸入資料，按下輸入／修改按鈕的畫面：
+
+![螢幕擷取畫面 2023-07-07 165150](https://github.com/antqtech/KM/assets/106640769/ea3e315a-34a4-45b8-9ded-cc7e7f559a99)
