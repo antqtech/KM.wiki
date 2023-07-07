@@ -166,7 +166,7 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
         ClassLB.Text = ""
         ClassLB.ForeColor = System.Drawing.Color.Blue
         If ClassCBX1.Checked = False And ClassCBX2.Checked = False And ClassCBX3.Checked = False Then
-            ClassLB.Text = "請選澤課程"
+            ClassLB.Text = "請選擇課程"
             ClassLB.ForeColor = System.Drawing.Color.Red
         End If
 
