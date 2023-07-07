@@ -41,7 +41,7 @@ Else
 　 ' 兩個都沒有選 
 End If
 ``` 
-> 小叮嚀：CheckBox 是多選 ; RadioButton　可以是單選或多選，差別在有沒有設相同的 GroupName  ~~
+> 小叮嚀：CheckBox 是多選 ; RadioButton 可以是單選或多選，差別在有沒有設相同的 GroupName  ~~
 
 ### DropDownList
 
