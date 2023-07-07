@@ -50,6 +50,8 @@ Dim str As String = "Hello World！"
 TestLB.Text = str   'Label 名稱.text= 要輸出的內容 
 ```
 
+> 補充：在程式碼中可以用「'」來註解，加在「'」後面的程式不會被編譯~~
+
 ***
 
 ### TextBox
@@ -65,10 +67,11 @@ TestTBX.Text = str   'TextBox 名稱.text= 要輸出的內容
 ```
 一般而言，TextBox 通常用來接收使用者輸入的內容，這時候就不會事先帶入值給它。
 
-[補充] TextMode 屬性 <br/>
+[補充] 屬性 <br/>
 * TextMode="SingleLine"，預設單行
 * TextMode="MultiLine"，可設定成多行
 * TextMode="Password"，可設定成密碼輸入模式
+* MaxLength="10"，可限制輸入的位元
 
 ***
 
