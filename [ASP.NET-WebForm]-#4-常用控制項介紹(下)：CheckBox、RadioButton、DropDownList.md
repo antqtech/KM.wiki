@@ -86,3 +86,129 @@ End If
 
 另外，一個網頁在重新整理 (觸發控制向) 的時候，程式會從 page_load 開始判斷，所以我們會加上一個 if 迴圈，將不想被重新執行的程式寫在裡面。 <br/>
 補充影片：https://www.youtube.com/watch?v=xk-oGKl8aFE&t=535s
+
+# 小練習
+
+* 前端寫法：
+```
+<h1>學生基本資料</h1>
+        <div>
+        姓名 :<asp:TextBox ID="NameTBX" runat="server" ></asp:TextBox><br />          
+        性別 :<asp:RadioButton ID="GenderRBTN1" runat="server"  Text="男" GroupName ="1"/>
+              <asp:RadioButton ID="GenderRBTN2" runat="server"  Text="女" GroupName ="1"/><br />
+        年級：<asp:DropDownList ID="GradeDDL" runat="server" AutoPostBack="True" AppendDataBoundItems="True">
+              <asp:ListItem Value="0">請選擇</asp:ListItem>
+              </asp:DropDownList>
+        <br />
+        選課 :<asp:CheckBox ID="ClassCBX1" runat="server"  Text="國文" GroupName="2"/>
+              <asp:CheckBox ID="ClassCBX2" runat="server"  Text="英文" GroupName="2" />
+              <asp:CheckBox ID="ClassCBX3" runat="server"  Text="數學" GroupName="2"/><br />
+        飲食習慣 :<asp:RadioButton ID="EatRBTN1" runat="server"  Text="葷" GroupName ="3"/>
+                 <asp:RadioButton ID="EatRBTN2" runat="server"  Text="素" GroupName ="3"/> <br /> 
+        手機 :<asp:TextBox ID="PhoneTBX" runat="server" MaxLength="10" 
+         OnKeyPress="if(((event.keyCode>=48)&&(event.keyCode <=57))||(event.keyCode==46)) {event.returnValue=true;} else{event.returnValue=false;}"  </asp:TextBox> <br /> 
+        備註 :<asp:TextBox ID="RemarkTBX" runat="server" Rows="2" TextMode="MultiLine"></asp:TextBox><br />
+        <asp:Button ID="SureBTN" runat="server" Text="輸入/修改" /> 
+        <br/>
+        <br/>
+        <asp:Panel ID="Panel1" runat="server" Visible="False">
+        請確認資料<br/>
+        姓名：<asp:Label ID="NameLB" runat="server" Text="" ></asp:Label> <br/>
+        性別：<asp:Label ID="SexLB" runat="server" Text="" ></asp:Label> <br/>
+        年級：<asp:Label ID="GradeLB" runat="server" Text="" ></asp:Label> <br/>
+        選課：<asp:Label ID="ClassLB" runat="server" Text="" ></asp:Label> <br/>
+        飲食習慣：<asp:Label ID="EatLB" runat="server" Text="" ></asp:Label> <br/>
+        手機：<asp:Label ID="PhoneLB" runat="server" Text="" ></asp:Label> <br/>
+        備註：<asp:Label ID="RemarkLB" runat="server" Text="" ></asp:Label> <br/>
+        </asp:Panel>
+        </div>
+```
+* 後端寫法：
+```
+Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles SureBTN.Click
+
+        '將 Panel1 改成可顯示
+        Panel1.Visible = True
+
+        '確認姓名
+        NameLB.ForeColor = System.Drawing.Color.Blue
+        If NameTBX.Text <> "" Then
+            NameLB.Text = NameTBX.Text
+        Else
+            NameLB.Text = "請填寫姓名"
+            NameLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        '確認性別
+        SexLB.ForeColor = System.Drawing.Color.Blue
+        If GenderRBTN1.Checked = True And GenderRBTN2.Checked = False Then
+            SexLB.Text = "男"
+        ElseIf GenderRBTN2.Checked = True And GenderRBTN1.Checked = False Then
+            SexLB.Text = "女"
+        Else
+            SexLB.Text = "請選擇性別"
+            SexLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        '確認年級
+        GradeLB.ForeColor = System.Drawing.Color.Blue
+        If GradeDDL.Text <> "0" Then
+            GradeLB.Text = GradeDDL.Text
+        Else
+            GradeLB.Text = "請選擇年級"
+            GradeLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        '確認選課
+        ClassLB.Text = ""
+        ClassLB.ForeColor = System.Drawing.Color.Blue
+        If ClassCBX1.Checked = False And ClassCBX2.Checked = False And ClassCBX3.Checked = False Then
+            ClassLB.Text = "請選澤課程"
+            ClassLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        If ClassCBX1.Checked = True Then
+            ClassLB.Text = ClassLB.Text & "國"
+        End If
+
+        If ClassCBX2.Checked = True Then
+            ClassLB.Text = ClassLB.Text & "英"
+        End If
+
+        If ClassCBX3.Checked = True Then
+            ClassLB.Text = ClassLB.Text & "數"
+        End If
+
+        '確認飲食習慣
+        EatLB.ForeColor = System.Drawing.Color.Blue
+        If EatRBTN1.Checked = True And EatRBTN2.Checked = False Then
+            EatLB.Text = "葷"
+        ElseIf EatRBTN2.Checked = True And EatRBTN1.Checked = False Then
+            EatLB.Text = "素"
+        Else
+            EatLB.Text = "請選擇飲食習慣"
+            EatLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        '確認手機
+        PhoneLB.ForeColor = System.Drawing.Color.Blue
+        If PhoneTBX.Text <> "" Then
+            PhoneLB.Text = PhoneTBX.Text
+        ElseIf Len(PhoneTBX.Text) < 10 Then
+            PhoneLB.Text = "請輸入十位數字"
+            PhoneLB.ForeColor = System.Drawing.Color.Red
+        Else
+            PhoneLB.Text = "請輸入手機號碼"
+            PhoneLB.ForeColor = System.Drawing.Color.Red
+        End If
+
+        '確認備註
+        RemarkLB.ForeColor = System.Drawing.Color.Blue
+        If RemarkTBX.Text <> "" Then
+            RemarkLB.Text = RemarkTBX.Text
+        Else
+            RemarkLB.Text = ""
+        End If
+
+    End Sub
+```
