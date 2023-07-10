@@ -42,3 +42,11 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 
 ![螢幕擷取畫面 2023-07-10 134902](https://github.com/antqtech/KM/assets/106640769/d292253f-abb5-41aa-8184-d058f70de789)
 
+### 建立資料庫
+資料庫 (右鍵)-->新增資料庫--> 設定名稱。<br/>
+![螢幕擷取畫面 2023-07-10 135627](https://github.com/antqtech/KM/assets/106640769/61f1174b-0c47-40eb-aba0-127927a7e282)
+![螢幕擷取畫面 2023-07-10 135745](https://github.com/antqtech/KM/assets/106640769/25c1edfe-d055-4c4d-89d4-6b1ae49954a8)
+
+### 建立資料表
+
+
