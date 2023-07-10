@@ -37,13 +37,14 @@ UPDATE 資料表 SET 欄名 = '' , 欄名 = '' WHERE 欄名 = ''(條件)
 ***
 * 查詢（SELECT）：查詢指令用於檢索資料表中的資料。
 ```
-select 欄名 from 資料表 WHERE 欄名 = ''(條件)
+SELECT 欄名 FROM 資料表 WHERE 欄名 = ''(條件)
 ```
 ![螢幕擷取畫面 2023-07-10 210520](https://github.com/antqtech/KM/assets/106640769/841dd130-0c37-4c2e-9911-555c8b501fc4)
 
 查到的資料會列在下方表格中。<br/>
 也可以不下 WHERE 條件，就會把所有該資料表中的特定欄為查詢出來。<br/><br/>
-查詢所有欄位的寫法： `select * from 資料表 WHERE 欄名 = ''(條件)`
+查詢所有欄位的寫法： `SELECT * FROM 資料表 WHERE 欄名 = ''(條件)` <br/><br/>
+有兩種條件的寫法： `SELECT 欄名 FROM 資料表 WHERE 欄名 = '' AND/OR '' `
 
 ***
 * 刪除（DELETE）：刪除指令用於從資料表中刪除指定的資料記錄。
