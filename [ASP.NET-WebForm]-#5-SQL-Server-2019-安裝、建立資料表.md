@@ -1,6 +1,5 @@
 本篇重點： 
 * SQL Server 2019 安裝 
-* 資料庫連線 
 * 建立資料表 
 
  
@@ -23,3 +22,5 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 
 參考影片：[(51) Windows Server 如何安裝 SQL Server 2019 免費開發版 - YouTube](https://www.youtube.com/watch?v=JRAFE6kUi_s) <br/>
 參考文章：[Windows Server 如何安裝 SQL Server 2019 免費開發版 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天 (ithome.com.tw)](https://ithelp.ithome.com.tw/articles/10282651#:~:text=%E5%AE%89%E8%A3%9D%20SQL%20Server%202019%201%20%E5%AE%89%E8%A3%9D%E9%A1%9E%E5%9E%8B%202%20%E6%96%B0%E5%A2%9E,4%20%E5%95%9F%E7%94%A8%20SQL%20Server%20Agent%20%E6%8E%92%E7%A8%8B%E6%9C%8D%E5%8B%99%205%20%E5%95%9F%E7%94%A8%E6%B7%B7%E5%90%88%E7%99%BB%E5%85%A5%E6%A8%A1%E5%BC%8F)
+
+# 建立資料表
