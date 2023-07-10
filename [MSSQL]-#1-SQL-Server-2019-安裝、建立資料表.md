@@ -29,7 +29,12 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 透過新增使用者，可以定義和授予使用者對資料庫的權限，以確保只有授權的使用者能夠存取和操作資料庫中的資料。
 
 ### 新增使用者
-安全性-->登入(右鍵)-->新增登入-->選擇 SQL Server 驗證--> 設定名稱/密碼 --> 勾選「強制執行密碼原則」--> 選擇「public」-->右下角確定。<br/>
+STEP 1：左上角右鍵 --> 屬性 --> 安全性 --> 勾選「SQL Server 及 Windows 驗證模式」。<br/>
+![螢幕擷取畫面 2023-07-10 200415](https://github.com/antqtech/KM/assets/106640769/ef6c729b-e424-4d40-b8b6-78f2cb8c0f91)
+
+![螢幕擷取畫面 2023-07-10 200424](https://github.com/antqtech/KM/assets/106640769/17e978c9-467e-442e-9928-19e03b78437d)
+
+STEP 2：安全性-->登入(右鍵)-->新增登入-->選擇 SQL Server 驗證--> 設定名稱/密碼 --> 勾選「強制執行密碼原則」--> 選擇「public」-->右下角確定。<br/>
 
 ![螢幕擷取畫面 2023-07-10 133941](https://github.com/antqtech/KM/assets/106640769/11850be4-c169-4908-892e-1979447f45d1)
 
