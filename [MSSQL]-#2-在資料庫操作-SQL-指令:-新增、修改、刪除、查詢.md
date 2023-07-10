@@ -17,7 +17,7 @@
 
 * 新增（INSERT）：新增指令用於向資料表中插入新的資料記錄。
 ```
-INSERT INTO 資料表 (欄名,欄名) VALUES ('', '')
+INSERT INTO 資料表 (欄名,欄名) VALUES ('字串', 數字)
 ```
 ![螢幕擷取畫面 2023-07-10 205528](https://github.com/antqtech/KM/assets/106640769/29478541-e7ff-4286-bb51-a9beedc927fe)
 
