@@ -60,7 +60,11 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 ![螢幕擷取畫面 2023-07-10 143104](https://github.com/antqtech/KM/assets/106640769/cb2bdc72-92b5-49de-9f27-1f67da975b4b)
 ![螢幕擷取畫面 2023-07-10 143254](https://github.com/antqtech/KM/assets/106640769/ecd6571b-8c7e-4387-8468-e0a50e2c7316)
 
+若要編輯欄位，可以在資料表按右鍵選擇「設計」；點選「編輯前200個資料列」，可以開始輸入資料。<br/>
+![螢幕擷取畫面 2023-07-10 145009](https://github.com/antqtech/KM/assets/106640769/c59247ab-38a1-4c34-8e41-9e1103f9acb5)
+
 關於資料型態的介紹，可以參考以下文章：<br/>
 https://devbricker.github.io/post/database/sql-server/sqlserverbasic5/
 
 # 預存程序連線方法
+
