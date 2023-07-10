@@ -58,7 +58,7 @@ Else
     Label1.Text = "Number is 5 or less"
 End If
 ```
-3. 巢狀的 if 迴圈
+3. 巢狀的 if 句式
 ```
 '宣告一個變數 7
 Dim num As Integer = 7
