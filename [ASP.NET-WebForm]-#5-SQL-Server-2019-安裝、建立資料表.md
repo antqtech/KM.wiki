@@ -42,6 +42,11 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 
 ![螢幕擷取畫面 2023-07-10 134902](https://github.com/antqtech/KM/assets/106640769/d292253f-abb5-41aa-8184-d058f70de789)
 
+
+安裝完成之後，登回 windows 驗證做下一步的設定。<br/>
+![螢幕擷取畫面 2023-07-10 153239](https://github.com/antqtech/KM/assets/106640769/af7b617c-b262-436b-9e77-da737f4a12f5)
+
+
 ***
 
 ### 建立資料庫
@@ -65,3 +70,11 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 關於資料型態的介紹，可以參考以下文章：<br/>
 https://devbricker.github.io/post/database/sql-server/sqlserverbasic5/
 
+***
+
+最後我們要讓剛剛新增的使用者，有權限可以存取建立好的資料庫。<br/>
+回到帳號底下的安全性--> 登入 --> 一開始設定的帳號 (右鍵) --> 屬性。 <br/>
+
+![螢幕擷取畫面 2023-07-10 153435](https://github.com/antqtech/KM/assets/106640769/1788060a-b1c2-403f-b8be-f7c1acacef73)
+
+![螢幕擷取畫面 2023-07-10 153448](https://github.com/antqtech/KM/assets/106640769/e02a4c93-8e43-489f-aff3-326b0c4f75c2)
