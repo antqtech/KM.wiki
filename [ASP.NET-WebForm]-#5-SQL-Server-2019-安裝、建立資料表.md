@@ -1,5 +1,6 @@
 本篇重點： 
-* SQL Server 2019 安裝 
+* SQL Server 2019 安裝
+* 建資料庫 & 資料表 
 * 預存程序連線方法 
 
 # SQL Server 2019 安裝 
@@ -37,16 +38,29 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 
 ![螢幕擷取畫面 2023-07-10 134454](https://github.com/antqtech/KM/assets/106640769/a55bc24b-3ceb-439b-a505-3086f6f3ad34)
 
-測試是否建立成功：中斷連接後，輸入新建立好的帳號密碼。
+測試是否建立成功：中斷連接後，輸入新建立好的帳號密碼。<br/>
 ![螢幕擷取畫面 2023-07-10 134710](https://github.com/antqtech/KM/assets/106640769/e53efaa9-a801-4b20-92d4-b26cc0e9560e)
 
 ![螢幕擷取畫面 2023-07-10 134902](https://github.com/antqtech/KM/assets/106640769/d292253f-abb5-41aa-8184-d058f70de789)
+
+***
 
 ### 建立資料庫
 資料庫 (右鍵)-->新增資料庫--> 設定名稱。<br/>
 ![螢幕擷取畫面 2023-07-10 135627](https://github.com/antqtech/KM/assets/106640769/61f1174b-0c47-40eb-aba0-127927a7e282)
 ![螢幕擷取畫面 2023-07-10 135745](https://github.com/antqtech/KM/assets/106640769/25c1edfe-d055-4c4d-89d4-6b1ae49954a8)
 
+***
+
 ### 建立資料表
+資料表 (右鍵) --> 新增資料表 --> 設定資料名稱/資料類型 --> 設定主鍵值 --> 儲存 --> 設定資料表名稱。<br/>
 
+![螢幕擷取畫面 2023-07-10 141708](https://github.com/antqtech/KM/assets/106640769/68f9e532-d549-4bbc-a2bd-616726049a5b)
 
+![螢幕擷取畫面 2023-07-10 143104](https://github.com/antqtech/KM/assets/106640769/cb2bdc72-92b5-49de-9f27-1f67da975b4b)
+![螢幕擷取畫面 2023-07-10 143254](https://github.com/antqtech/KM/assets/106640769/ecd6571b-8c7e-4387-8468-e0a50e2c7316)
+
+關於資料型態的介紹，可以參考以下文章：<br/>
+https://devbricker.github.io/post/database/sql-server/sqlserverbasic5/
+
+# 預存程序連線方法
