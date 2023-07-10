@@ -101,6 +101,10 @@ End If
               <asp:RadioButton ID="GenderRBTN2" runat="server"  Text="女" GroupName ="1"/><br />
         年級：<asp:DropDownList ID="GradeDDL" runat="server" AutoPostBack="True" AppendDataBoundItems="True">
               <asp:ListItem Value="0">請選擇</asp:ListItem>
+              <asp:ListItem Value="1">一年級</asp:ListItem>
+              <asp:ListItem Value="2">二年級</asp:ListItem>
+              <asp:ListItem Value="3">三年級</asp:ListItem>
+              <asp:ListItem Value="4">四年級</asp:ListItem>
               </asp:DropDownList>
         <br />
         選課 :<asp:CheckBox ID="ClassCBX1" runat="server"  Text="國文" GroupName="2"/>
