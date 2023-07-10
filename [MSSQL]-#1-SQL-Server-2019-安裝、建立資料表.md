@@ -66,7 +66,10 @@ STEP 2：安全性-->登入(右鍵)-->新增登入-->選擇 SQL Server 驗證-->
 
 ![螢幕擷取畫面 2023-07-10 141708](https://github.com/antqtech/KM/assets/106640769/68f9e532-d549-4bbc-a2bd-616726049a5b)
 
-![螢幕擷取畫面 2023-07-10 143104](https://github.com/antqtech/KM/assets/106640769/cb2bdc72-92b5-49de-9f27-1f67da975b4b)
+![螢幕擷取畫面 2023-07-10 143104](https://github.com/antqtech/KM/assets/106640769/cb2bdc72-92b5-49de-9f27-1f67da975b4b)<br/>
+
+在資料表中，主鍵（Primary Key）是用於唯一標識資料表中每一筆資料記錄的欄位，主鍵不可重複。<br/>
+
 ![螢幕擷取畫面 2023-07-10 143254](https://github.com/antqtech/KM/assets/106640769/ecd6571b-8c7e-4387-8468-e0a50e2c7316)
 
 到了這一步就建好資料表了，但是還有一個地方要注意，如果要更改資料型態，記得要先執行以下操作：<br/>
