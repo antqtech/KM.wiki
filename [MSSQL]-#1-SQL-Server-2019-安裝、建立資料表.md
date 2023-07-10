@@ -42,13 +42,13 @@ STEP 2：安全性-->登入(右鍵)-->新增登入-->選擇 SQL Server 驗證-->
 
 ![螢幕擷取畫面 2023-07-10 134454](https://github.com/antqtech/KM/assets/106640769/a55bc24b-3ceb-439b-a505-3086f6f3ad34)
 
-測試是否建立成功：中斷連接後，輸入新建立好的帳號密碼。<br/>
+STEP 3：測試是否建立成功：中斷連接後，輸入新建立好的帳號密碼。<br/>
 ![螢幕擷取畫面 2023-07-10 134710](https://github.com/antqtech/KM/assets/106640769/e53efaa9-a801-4b20-92d4-b26cc0e9560e)
 
 ![螢幕擷取畫面 2023-07-10 134902](https://github.com/antqtech/KM/assets/106640769/d292253f-abb5-41aa-8184-d058f70de789)
 
 
-安裝完成之後，登回 windows 驗證做下一步的設定。<br/>
+STEP 4：安裝完成之後，登回最大權限 (windows 驗證) 做下一步的設定。<br/>
 ![螢幕擷取畫面 2023-07-10 153239](https://github.com/antqtech/KM/assets/106640769/af7b617c-b262-436b-9e77-da737f4a12f5)
 
 
