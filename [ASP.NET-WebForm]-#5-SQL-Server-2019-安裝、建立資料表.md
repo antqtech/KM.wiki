@@ -1,7 +1,6 @@
 本篇重點： 
 * SQL Server 2019 安裝
-* 建資料庫 & 資料表 
-* 預存程序連線方法 
+* 建資料庫 & 資料表  
 
 # SQL Server 2019 安裝 
 
@@ -65,6 +64,4 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 
 關於資料型態的介紹，可以參考以下文章：<br/>
 https://devbricker.github.io/post/database/sql-server/sqlserverbasic5/
-
-# 預存程序連線方法
 
