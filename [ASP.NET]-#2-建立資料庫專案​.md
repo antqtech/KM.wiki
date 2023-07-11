@@ -59,11 +59,33 @@ STEP 5：ClassDB 的 `Me.initDB("DB_xxx")` 設定成跟 Web.config 中的 name �
 接下來就可以開始在專案中下指令。 <br/><br/>
 DB_xxx (右鍵) --> 加入 --> 現有項目 --> 現有的SQL檔案。
 > 【補充】命名規則<br/>
-[新增] usp_Add_Axxx；[修改] usp_Upd_Uxxx；[刪除] usp_Del_Dxxx；[查詢] usp_Sel_Sxxx
+[新增] usp_Add_Axxx；[修改] usp_Upd_Uxxx；[刪除] usp_Del_Dxxx；[查詢] usp_Sel_Sxxx <br/><br/>
+基本上，指令與另一篇文章中
 
+1. 新增
+```
+CREATE Procedure usp_Add_Axxx (名稱)
+ (
+ @欄位名稱 資料型態,
+ @欄位名稱 資料型態
+  )
 
- 
+AS
+SELECT * FROM 資料表 WHERE 欄位 = ' ' 
+GO
+```
 
+1. 查詢
+```
+CREATE Procedure usp_Sel_SCOR2 (名稱)
+ (
+ @欄位名稱 資料型態,
+ @欄位名稱 資料型態
+  )
 
+AS
+SELECT * FROM 資料表 WHERE 欄位 = ' ' 
+GO
+```
 
 
