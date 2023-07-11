@@ -61,5 +61,8 @@ GO
 STEP 1：將 DBLink.vb 檔案直接加進 WEB 資料夾。<br/><br/>
 ![螢幕擷取畫面 2023-07-11 200807](https://github.com/antqtech/KM/assets/106640769/60b1ca71-74c4-4631-a5ac-6af80ce67e46)<br/><br/>
 STEP 2：WEB 專案 (右鍵) --> 加入 --> 現有項目 --> 點擊加入剛剛的檔案。<br/>
-![螢幕擷取畫面 2023-07-11 200821](https://github.com/antqtech/KM/assets/106640769/8f304ed5-e262-42f3-a64e-bffb100880d9)<br/><br/>
-![螢幕擷取畫面 2023-07-11 200834](https://github.com/antqtech/KM/assets/106640769/e2e9bbc0-33ca-49c7-8fb4-56eb78ccdfaf)
+![螢幕擷取畫面 2023-07-11 200821](https://github.com/antqtech/KM/assets/106640769/8f304ed5-e262-42f3-a64e-bffb100880d9)<br/>
+![螢幕擷取畫面 2023-07-11 200834](https://github.com/antqtech/KM/assets/106640769/e2e9bbc0-33ca-49c7-8fb4-56eb78ccdfaf)<br/><br/>
+STEP 3：修改專案名稱
+打開 DBLink.vb --> 修改成設定的 WEB 專案名稱 <br/>
+![螢幕擷取畫面 2023-07-11 202006](https://github.com/antqtech/KM/assets/106640769/40aae29c-56f4-4fb5-8f39-ef1dff827db8)
