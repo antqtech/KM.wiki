@@ -58,6 +58,12 @@ AS
 SELECT * FROM 資料表 WHERE 欄位1 = @欄位1,欄位2 = @欄位2(條件) 
 GO
 ```
+建立好的指令會長這樣 <br/> 
+![螢幕擷取畫面 2023-07-11 202847](https://github.com/antqtech/KM/assets/106640769/fb0e8b09-afc7-43bc-b93d-6ccdfa81ad02) <br/> <br/>
+完成後按右鍵 --> 執行 --> 若成功會出現「命令已順利完成」。<br/>
+![螢幕擷取畫面 2023-07-11 204150](https://github.com/antqtech/KM/assets/106640769/e4c61738-35a3-4747-993f-d472c3b8ebe3)
+
+
 # 預存程序連線
 STEP 1：將 DBLink.vb 檔案直接加進 WEB 資料夾。<br/><br/>
 ![螢幕擷取畫面 2023-07-11 200807](https://github.com/antqtech/KM/assets/106640769/60b1ca71-74c4-4631-a5ac-6af80ce67e46)<br/><br/>
