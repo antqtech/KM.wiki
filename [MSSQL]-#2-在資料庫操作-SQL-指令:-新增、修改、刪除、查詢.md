@@ -84,11 +84,11 @@ SELECT 欄位 FROM 資料表A RIGHT JOIN 資料表B ON 資料表A.欄位 = 資�
 ```
 
 ***
-底下透過 Excel 讓大家更清楚三種 JOIN 的用法：<br/><br/>
+底下透過範例讓大家更清楚三種 JOIN 的用法：<br/><br/>
 首先建立兩張資料表 T1、T2，並各自存入資料。<br/>
 ![螢幕擷取畫面 2023-07-11 133149](https://github.com/antqtech/KM/assets/106640769/bb366373-d14a-4edb-b31e-e3b62f4a55df)
 
-1.用INNER JOIN 把 T1 的 A1 欄位與 T2 的 A2 欄位關聯起來 
+1.用 INNER JOIN 把 T1 的 A1 欄位與 T2 的 A2 欄位關聯起來 
 ```
 SELECT * FROM T1 INNER JOIN T2 ON T1.A1 = T2.A2
 ```
@@ -100,6 +100,7 @@ SELECT * FROM T1 INNER JOIN T2 ON T1.A1 = T2.A2
 SELECT * FROM T1 LEFT JOIN T2 ON T1.A1 = T2.A2
 ```
 ![螢幕擷取畫面 2023-07-11 135357](https://github.com/antqtech/KM/assets/106640769/2b1fd6b4-7ad0-4c72-939a-e770554fd1ec)
+> 如果沒有資料，則顯示 NULL (空值)。
 
 3. 用 RIGHT JOIN 把 T1 的 A1 欄位與 T2 的 A2 欄位關聯起來 
 ```
