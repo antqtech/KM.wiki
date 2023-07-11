@@ -61,8 +61,10 @@ GO
 建立好的指令會長這樣 <br/> 
 ![螢幕擷取畫面 2023-07-11 202847](https://github.com/antqtech/KM/assets/106640769/fb0e8b09-afc7-43bc-b93d-6ccdfa81ad02) <br/> <br/>
 完成後按右鍵 --> 執行 --> 若成功會出現「命令已順利完成」。<br/>
-![螢幕擷取畫面 2023-07-11 204150](https://github.com/antqtech/KM/assets/106640769/e4c61738-35a3-4747-993f-d472c3b8ebe3)
-
+![螢幕擷取畫面 2023-07-11 204150](https://github.com/antqtech/KM/assets/106640769/e4c61738-35a3-4747-993f-d472c3b8ebe3)<br/><br/>
+若要修改則是要先到資料庫刪除：可程式性--> 預存程序 --> 指令按右鍵刪除。<br/>
+![螢幕擷取畫面 2023-07-11 210226](https://github.com/antqtech/KM/assets/106640769/82ab5327-a765-4d74-bed9-f2472ab78f22)<br/><br/>
+刪除後就可以重新執行預存程序。
 
 # 預存程序連線
 STEP 1：將 DBLink.vb 檔案直接加進 WEB 資料夾。<br/><br/>
