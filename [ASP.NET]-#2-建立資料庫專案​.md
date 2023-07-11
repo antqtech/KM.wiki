@@ -53,3 +53,6 @@ STEP 4：設定資料庫連線字串<br/><br/>
 STEP 5：ClassDB 的 `Me.initDB("DB_xxx")` 設定成跟 Web.config 中的 name 相同。
 
 ![螢幕擷取畫面 2023-07-11 163821](https://github.com/antqtech/KM/assets/106640769/ecb7c85c-563c-48ba-a47d-62c9b8118021)
+
+# 四種預存程序
+
