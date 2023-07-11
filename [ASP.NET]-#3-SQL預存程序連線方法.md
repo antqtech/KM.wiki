@@ -1,6 +1,6 @@
 本篇重點：
 * 四種預存程序
-* 
+* 預存程序連線
 
 
 # 四種預存程序
@@ -24,7 +24,7 @@ AS
 INSERT INTO 資料表 (欄位1,欄位2,欄位3,欄位4,欄位5) VALUES (@欄位1,@欄位2,@欄位3,數值,數值)
 GO
 ```
-> 欄位 1、2、3 設定為參數，所以在 VALUES() 中要加上 @，才能夠抓取值；欄位 4、5 則是直接代入數值即可。
+> 欄位 1、2、3 設定為參數，所以在 VALUES(  ) 中要加上 @，才能夠抓取值；欄位 4、5 則是直接代入數值即可。
 2. 修改語法
 ```
 CREATE Procedure usp_Upd_Uxxx (名稱)
@@ -57,3 +57,9 @@ AS
 SELECT * FROM 資料表 WHERE 欄位1 = @欄位1,欄位2 = @欄位2(條件) 
 GO
 ```
+# 預存程序連線
+STEP 1：將 DBLink.vb 檔案直接加進 WEB 資料夾。<br/><br/>
+![螢幕擷取畫面 2023-07-11 200807](https://github.com/antqtech/KM/assets/106640769/60b1ca71-74c4-4631-a5ac-6af80ce67e46)<br/><br/>
+STEP 2：WEB 專案 (右鍵) --> 加入 --> 現有項目 --> 點擊加入剛剛的檔案。<br/>
+![螢幕擷取畫面 2023-07-11 200821](https://github.com/antqtech/KM/assets/106640769/8f304ed5-e262-42f3-a64e-bffb100880d9)<br/><br/>
+![螢幕擷取畫面 2023-07-11 200834](https://github.com/antqtech/KM/assets/106640769/e2e9bbc0-33ca-49c7-8fb4-56eb78ccdfaf)
