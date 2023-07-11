@@ -8,9 +8,10 @@
 接下來就可以開始在專案中下指令。 <br/><br/>
 DB_xxx (右鍵) --> 加入 --> 現有項目 --> 現有的SQL檔案。
 > 【補充】命名規則<br/>
-[新增] usp_Add_Axxx；[修改] usp_Upd_Uxxx；[刪除] usp_Del_Dxxx；[查詢] usp_Sel_Sxxx <br/><br/>
+[新增] usp_Add_Axxx；[修改] usp_Upd_Uxxx；[刪除] usp_Del_Dxxx；[查詢] usp_Sel_Sxxx <br/>
+若有許多相同功能的SQL檔，則在後方加上編號，ex：usp_Add_AName1。<br/>
 
-基本上，指令與另一篇文章中
+基本上，指令與在資料庫下的指令是相同的，只是會需要將參數傳入。
 
 1. 新增語法
 ```
