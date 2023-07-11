@@ -12,12 +12,9 @@ STEP 2：DB_xxx (右鍵) --> 屬性 --> 目標平台：SQL Server 2019 (選擇�
 ![螢幕擷取畫面 2023-07-11 141915](https://github.com/antqtech/KM/assets/106640769/22571de9-1368-423e-9af9-7a0025f13e92)
 ![螢幕擷取畫面 2023-07-11 141932](https://github.com/antqtech/KM/assets/106640769/0caae7f0-5895-4f44-ab7f-9ba73fb9bc3a)
 ![螢幕擷取畫面 2023-07-11 142324](https://github.com/antqtech/KM/assets/106640769/7283d372-b023-4739-bffa-20d55bcbcd97)<br/><br/>
-
-STEP 3：SQLCLR --> 目標 Framwork (選擇與 WEB 專案相同的版本) --> 語言：Visual Basic。<br/><br/>
+STEP 3：SQLCLR --> 目標 Framwork (選擇與 WEB 專案相同的版本) --> 語言：Visual Basic。<br/>
 ![螢幕擷取畫面 2023-07-11 143918](https://github.com/antqtech/KM/assets/106640769/bb5af2cd-d754-4b82-ae10-81cb015ea6e5)<br/><br/>
-
-STEP 4：偵錯 --> 編輯 --> 瀏覽 --> 輸入伺服器名稱 --> 輸入使用者名稱、密碼 --> 選擇資料庫 --> 測試連接。<br/><br/>
-
+STEP 4：偵錯 --> 編輯 --> 瀏覽 --> 輸入伺服器名稱 --> 輸入使用者名稱、密碼 --> 選擇資料庫 --> 測試連接。<br/>
 ![螢幕擷取畫面 2023-07-11 144136](https://github.com/antqtech/KM/assets/106640769/24a6c86e-4111-4a0e-925c-e5c18fcbd39d)
 ![螢幕擷取畫面 2023-07-11 144643](https://github.com/antqtech/KM/assets/106640769/04562ba5-2e55-44d7-b8f4-70378c31db16)
 ![螢幕擷取畫面 2023-07-11 144558](https://github.com/antqtech/KM/assets/106640769/854937d5-9aee-4d73-9b04-a51dca9115cd)<br/>
