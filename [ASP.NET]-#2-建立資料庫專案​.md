@@ -56,3 +56,14 @@ STEP 5：ClassDB 的 `Me.initDB("DB_xxx")` 設定成跟 Web.config 中的 name �
 
 # 四種預存程序
 
+接下來就可以開始在專案中下指令。 <br/><br/>
+DB_xxx (右鍵) --> 加入 --> 現有項目 --> 現有的SQL檔案。
+> 【補充】命名規則<br/>
+[新增] usp_Add_Axxx；[修改] usp_Upd_Uxxx；[刪除] usp_Del_Dxxx；[查詢] usp_Sel_Sxxx
+
+
+ 
+
+
+
+
