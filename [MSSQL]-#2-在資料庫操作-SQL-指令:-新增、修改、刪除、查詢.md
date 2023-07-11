@@ -71,5 +71,14 @@ SELECT TOP 數量 欄名 FROM 資料表 ORDER BY 欄位 DESC(遞減)/ASC(遞增)
 ```
 * INNER JOIN（內部結合）：根據兩個資料表間的共同值進行結合，只列出符合結合條件的記錄。僅保留兩個資料表中相匹配的行。
 ```
-SELECT TOP 數量 欄名 FROM 資料表 ORDER BY 欄位 DESC(遞減)/ASC(遞增)
+SELECT 欄位 FROM 資料表A INNER JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
+```
+0N 後面接的是要關聯起來的兩個欄位。<br/>
+* LEFT JOIN（左外部結合）：呈現左邊資料表的所有記錄，並根據結合條件將右邊資料表中匹配的記錄結合到左邊資料表中。
+```
+SELECT 欄位 FROM 資料表A LEFT JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
+```
+* RIGHT JOIN（右外部結合）：呈現右邊資料表的所有記錄，並根據結合條件將左邊資料表中匹配的記錄結合到右邊資料表中。
+```
+SELECT 欄位 FROM 資料表A RIGHT JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
 ```
