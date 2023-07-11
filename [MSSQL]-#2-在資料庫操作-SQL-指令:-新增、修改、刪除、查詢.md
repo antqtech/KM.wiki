@@ -60,7 +60,7 @@ SELECT 欄名 FROM 資料表 WHERE 欄名 = ''(條件)
 有兩種條件的寫法： `SELECT 欄名 FROM 資料表 WHERE 欄名 = '' AND/OR '' `
 
 ***
-### 【補充】查詢指令
+# 【補充】查詢指令
 * TOP：用於檢索資料表前幾列的資料。
 ```
 SELECT TOP 數量 欄名 FROM 資料表 WHERE 欄名 = ''(條件)
