@@ -34,3 +34,22 @@ STEP 1：將 ClassDB.vb、ClassBaseDB.vb 兩個檔案直接加進 WEB 資料夾�
 STEP 2：WEB 專案 (右鍵) --> 加入 --> 現有項目 --> 點擊加入剛剛的兩個檔案。<br/><br/>
 ![螢幕擷取畫面 2023-07-11 152400](https://github.com/antqtech/KM/assets/106640769/28786706-db04-4d65-8875-bf27a9d3b55c)
 ![螢幕擷取畫面 2023-07-11 152415](https://github.com/antqtech/KM/assets/106640769/7a2c2b60-f608-4edf-a798-bcc98cb95920)
+
+STEP 3：修改編輯紀錄<br/><br/>
+打開 ClassBaseDB／ClassDB--> 修改專案名稱、姓名、版本、日期 。<br/><br/>
+![螢幕擷取畫面 2023-07-11 153305](https://github.com/antqtech/KM/assets/106640769/bd665cc7-c824-47cf-883b-66beb2e26d4e)
+
+STEP 4：設定資料庫連線字串<br/><br/>
+打開 Web.config --> 在 `<configuration>` 下一行貼上程式碼 --> 修改資料 (name=DB_xxx、Server=伺服器名稱、Database=資料庫名稱、uid=使用者、pwd=使用者密碼)。
+```
+ <connectionStrings>
+ <add name="DB_Test" connectionString="Server=xxx;Database=xxx;uid=xxx;pwd=xxx;" providerName="System.Data.SqlClient"/>
+ </connectionStrings>
+```
+![螢幕擷取畫面 2023-07-11 155620](https://github.com/antqtech/KM/assets/106640769/568250a6-e411-4b0d-abb5-45f51d0f5d68)
+
+![螢幕擷取畫面 2023-07-11 161442](https://github.com/antqtech/KM/assets/106640769/1582f398-b4c0-4fb4-87fd-3535918c7469)
+
+STEP 5：將 ClassDB 的 `Me.initDB("DB_xxx")` 設定成 Web.config 中的 name 
+
+![螢幕擷取畫面 2023-07-11 163821](https://github.com/antqtech/KM/assets/106640769/ecb7c85c-563c-48ba-a47d-62c9b8118021)
