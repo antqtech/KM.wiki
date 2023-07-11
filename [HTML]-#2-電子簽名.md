@@ -86,3 +86,7 @@
       }
 
 總結來說，這段程式碼通過監聽滑鼠事件和使用 HTML5 的 <canvas> 元素，實現了一個簡單的電子簽名功能。使用者可以通過滑鼠在 <canvas> 元素上繪製簽名，並可以提交簽名或清除簽名。
+
+# 程式碼範例
+
+[範例在這！](https://github.com/antqtech/KM/blob/main/HTML/Canvas_Sign.html)
