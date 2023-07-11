@@ -48,6 +48,8 @@ STEP 4：設定資料庫連線字串<br/><br/>
 
 STEP 5：ClassDB 的 `Me.initDB("DB_xxx")` 設定成跟 Web.config 中的 name 相同。
 
-![螢幕擷取畫面 2023-07-11 163821](https://github.com/antqtech/KM/assets/106640769/ecb7c85c-563c-48ba-a47d-62c9b8118021)
+![螢幕擷取畫面 2023-07-11 213845](https://github.com/antqtech/KM/assets/106640769/f37ef420-4ed5-42b0-a5b1-8d5977c720d5) <br/>
 
+ClassBaseDB.vb 記得也要同步更動。 <br/>
+![螢幕擷取畫面 2023-07-11 214023](https://github.com/antqtech/KM/assets/106640769/53cd9112-ac8c-4141-a489-72401a984949)<br/>
 接下來就可以開始在專案中下指令。
