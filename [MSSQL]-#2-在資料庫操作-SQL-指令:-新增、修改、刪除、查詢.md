@@ -73,7 +73,7 @@ SELECT TOP 數量 欄名 FROM 資料表 ORDER BY 欄位 DESC(遞減)/ASC(遞增)
 ```
 SELECT 欄位 FROM 資料表A INNER JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
 ```
-0N 後面接的是要關聯起來的兩個欄位。<br/>
+> 0N 後面接的是要關聯起來的兩個欄位。<br/>
 * LEFT JOIN（左外部結合）：呈現左邊資料表的所有記錄，並根據結合條件將右邊資料表中匹配的記錄結合到左邊資料表中。
 ```
 SELECT 欄位 FROM 資料表A LEFT JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
@@ -82,3 +82,15 @@ SELECT 欄位 FROM 資料表A LEFT JOIN 資料表B ON 資料表A.欄位 = 資料
 ```
 SELECT 欄位 FROM 資料表A RIGHT JOIN 資料表B ON 資料表A.欄位 = 資料表B.欄位
 ```
+
+***
+底下透過 Excel 讓大家更清楚三種 JOIN 的用法：<br/><br/>
+首先建立兩張資料表 T1、T2，並各自存入資料。<br/>
+![螢幕擷取畫面 2023-07-11 133149](https://github.com/antqtech/KM/assets/106640769/bb366373-d14a-4edb-b31e-e3b62f4a55df)
+
+1. 用 INNER JOIN 把 T1 的 A1 欄位與 T2 的 A2 欄位關聯起來 
+```
+SELECT * FROM T1 INNER JOIN T2 ON T1.A1 = T2.A2
+```
+![螢幕擷取畫面 2023-07-11 134245](https://github.com/antqtech/KM/assets/106640769/e0bc2001-d0b7-4cf4-b764-1d0dac55a818)
+T1 中只有 A1=1
