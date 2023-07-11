@@ -27,3 +27,10 @@ STEP 4：偵錯 --> 編輯 --> 瀏覽 --> 輸入伺服器名稱 --> 輸入使用
 若連接成功，會彈出成功的視窗。<br/>
 
 # 網頁應用程式布局
+
+STEP 1：將 ClassDB.vb、ClassBaseDB.vb 兩個檔案直接加進 WEB 資料夾。<br/><br/>
+![螢幕擷取畫面 2023-07-11 152304](https://github.com/antqtech/KM/assets/106640769/24625bec-9b16-4a70-a5eb-ae3bdb5a1dd6)
+
+STEP 2：WEB 專案 (右鍵) --> 加入 --> 現有項目 --> 點擊加入剛剛的兩個檔案。<br/><br/>
+![螢幕擷取畫面 2023-07-11 152400](https://github.com/antqtech/KM/assets/106640769/28786706-db04-4d65-8875-bf27a9d3b55c)
+![螢幕擷取畫面 2023-07-11 152415](https://github.com/antqtech/KM/assets/106640769/7a2c2b60-f608-4edf-a798-bcc98cb95920)
