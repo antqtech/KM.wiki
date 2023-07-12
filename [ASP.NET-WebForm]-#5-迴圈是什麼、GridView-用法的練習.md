@@ -57,12 +57,17 @@ STEP 2：前端布局。<br/>
 
 在GridView中，有不同的欄位類型可用於顯示資料。以下是幾種常見欄位類型：<br/>
 
-* BoundField（綁定欄位）：這是預設的欄位類型。可以顯示資料來源中的單一欄位。BoundField 會將資料綁定到 GridView 的欄位上，以文字的形式顯示。可以通過設定 DataField 和 HeaderText 屬性來指定要顯示的資料欄位和欄位標題。
+1. BoundField（綁定欄位）：這是預設的欄位類型。可以顯示資料來源中的單一欄位。BoundField 會將資料綁定到 GridView 的欄位上，以文字的形式顯示。可以通過設定 DataField 和 HeaderText 屬性來指定要顯示的資料欄位和欄位標題。
 
-* TemplateField（樣板欄位）：提供更多彈性和自定義的資料顯示方式。可以在欄位中使用自訂的 HTML 和控制項，例如嵌入按鈕、超連結或其他控制項。可以在 ItemTemplate 屬性中定義欄位的模板。
+2. TemplateField（樣板欄位）：提供更多彈性和自定義的資料顯示方式。可以在欄位中使用自訂的 HTML 和控制項，例如嵌入按鈕、超連結或其他控制項。可以在 ItemTemplate 屬性中定義欄位的模板。
 
-* CommandField（命令欄位）：用於在 GridView 每一列的欄位中添加命令按鈕，例如編輯、刪除、選擇等。CommandField 具有 Edit、Delete、Select 等預設的命令按鈕類型。
+3. CommandField（命令欄位）：用於在 GridView 每一列的欄位中添加命令按鈕，例如編輯、刪除、選擇等。CommandField 具有 Edit、Delete、Select 等預設的命令按鈕類型。
 
-* CheckBoxField（複選框欄位）：用於在 GridView 中顯示複選框，讓使用者可以進行多選操作。
+4. CheckBoxField（複選框欄位）：用於在 GridView 中顯示複選框，讓使用者可以進行多選操作。
 
 除了以上列出的幾種類型外，還有其他特定的欄位類型，例如 HyperLinkField（超連結欄位）、ImageField（圖片欄位）等，能夠在 GridView 中顯示超連結和圖片等內容。<br/><br/>
+
+* 後端程式：
+```
+
+```
