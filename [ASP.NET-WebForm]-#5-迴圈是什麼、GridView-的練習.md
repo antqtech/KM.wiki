@@ -70,18 +70,25 @@ STEP 2：前端布局。<br/>
          '新增資料表
           Dim dt As Data.DataTable = New Data.DataTable()  '宣告一個 DataTable 的變數 dt
           Dim drow As Data.DataRow                         '宣告一個 Row 變數
-          dt.Columns.Add("姓名", System.Type.GetType("System.String")) '欄位名稱
-          dt.Columns.Add("性別", System.Type.GetType("System.String"))
-          dt.Columns.Add("手機", System.Type.GetType("System.String"))
+          dt.Columns.Add("第1欄名稱", System.Type.GetType("System.String")) '欄位名稱
+          dt.Columns.Add("第2欄名稱", System.Type.GetType("System.String"))
+          dt.Columns.Add("第3欄名稱", System.Type.GetType("System.String"))
           '迴圈暫存變數
           Dim i As Integer
           For i = 0 To 5
                drow = dt.NewRow()   '新增一列
-               drow("姓名") = i
-               drow("性別") = i & i
-               drow("手機") = i & i & i
+               drow("第1欄名稱") = i
+               drow("第2欄名稱") = i & i
+               drow("第3欄名稱") = i & i & i
                dt.Rows.Add(drow)    '將資料加進 Row 裡面
            Next
            XxxGV.DataSource = dt  '將 dt 資料丟進 GridView 裡 (XxxGV 是 GV 的名稱)
            XxxGV.DataBind()
 ```
+![螢幕擷取畫面 2023-07-12 193249](https://github.com/antqtech/KM/assets/106640769/cb710bb2-cc63-4886-885f-e6af80654cc7) <br/><br/>
+執行後的畫面長這樣：<br/>
+![螢幕擷取畫面 2023-07-12 193258](https://github.com/antqtech/KM/assets/106640769/fb47fe77-a6f3-4074-8161-a5d210909b14)<br/><br/>
+提供另一種寫法，一行一行新增資料：
+
+![螢幕擷取畫面 2023-07-12 193911](https://github.com/antqtech/KM/assets/106640769/cce817ed-43c5-4c26-a338-31abc3c92e66)<br/>
+![螢幕擷取畫面 2023-07-12 194029](https://github.com/antqtech/KM/assets/106640769/50b88274-fb4b-45f6-bb8f-cf72719e7ec9)
