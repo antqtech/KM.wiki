@@ -94,4 +94,6 @@ STEP 2：前端布局。<br/>
 ![螢幕擷取畫面 2023-07-12 193911](https://github.com/antqtech/KM/assets/106640769/cce817ed-43c5-4c26-a338-31abc3c92e66)<br/>
 ![螢幕擷取畫面 2023-07-12 194029](https://github.com/antqtech/KM/assets/106640769/50b88274-fb4b-45f6-bb8f-cf72719e7ec9)
 
-# 補充用法
+# 補充用法：按鈕事件
+ButtonField --> ButtonType：按鈕的形式 / HeaderText：欄位名稱(可不填) / Text：按鈕顯示名稱／CommandName：後端判斷事件的名稱。<br/>
+![螢幕擷取畫面 2023-07-12 200649](https://github.com/antqtech/KM/assets/106640769/e94895f8-8c71-4c13-a961-5a6b47ff5185)
