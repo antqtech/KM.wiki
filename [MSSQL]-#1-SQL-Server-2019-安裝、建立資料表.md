@@ -87,10 +87,14 @@ https://devbricker.github.io/post/database/sql-server/sqlserverbasic5/
 ***
 
 最後我們要讓剛剛新增的使用者，有權限可以存取建立好的資料庫。<br/>
-回到帳號底下的安全性--> 登入 --> 一開始設定的帳號 (右鍵) --> 屬性 --> 按照步驟設定。 <br/>
+STEP 1：回到帳號底下的安全性--> 登入 --> 一開始設定的帳號 (右鍵) --> 屬性 --> 按照步驟設定。 <br/>
 
 ![螢幕擷取畫面 2023-07-10 153435](https://github.com/antqtech/KM/assets/106640769/1788060a-b1c2-403f-b8be-f7c1acacef73)
 
 ![螢幕擷取畫面 2023-07-10 153448](https://github.com/antqtech/KM/assets/106640769/e02a4c93-8e43-489f-aff3-326b0c4f75c2)
 
-![螢幕擷取畫面 2023-07-10 203026](https://github.com/antqtech/KM/assets/106640769/e827267b-d08c-459c-8c79-e2b8cda0d445)
+![螢幕擷取畫面 2023-07-10 203026](https://github.com/antqtech/KM/assets/106640769/e827267b-d08c-459c-8c79-e2b8cda0d445)<br/><br/>
+STEP 2：資料庫 (右鍵) --> 屬性 --> 權限 --> 選擇使用者 --> 勾選「執行」。<br/>
+![螢幕擷取畫面 2023-07-12 115724](https://github.com/antqtech/KM/assets/106640769/dbdfcecf-b25f-47d9-aae6-20e7ac2e5648)
+
+![螢幕擷取畫面 2023-07-12 115715](https://github.com/antqtech/KM/assets/106640769/3bb1fd1f-4b5a-4d82-a6d3-ae0066b2ce29)
