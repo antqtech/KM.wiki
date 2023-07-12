@@ -113,4 +113,18 @@ STEP 5：頁面布局
             NameLB.Text = "沒資料"
         End If
 ```
+多筆資料的寫法 (搭配 FOR 迴圈)：
+```
+        '有 i 筆資料
+        For i = 0 To dt1.Tables(0).Rows.Count - 1
+            '有 j 個欄位
+            For j = 0 To 3
+                NameLB.Text = dt1.Tables(0).Rows(i).Item(j).ToString() & ","
+            Next
+            '將每一筆換行
+               NameLB.Text = NameLB.Text & "<br/>"
+        Next
+```
 完成後按執行，即可成功呼叫。
+
+![螢幕擷取畫面 2023-07-12 131113](https://github.com/antqtech/KM/assets/106640769/0230d598-37c5-444b-b245-9b8ba676c2a1)
