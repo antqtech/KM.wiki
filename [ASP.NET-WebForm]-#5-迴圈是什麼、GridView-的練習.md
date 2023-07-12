@@ -69,5 +69,19 @@ STEP 2：前端布局。<br/>
 
 * 後端程式：
 ```
-
+         '新增資料表
+          Dim dt As Data.DataTable = New Data.DataTable()
+          Dim drow As Data.DataRow
+          dt.Columns.Add("第1欄名稱", System.Type.GetType("System.String"))
+          dt.Columns.Add("第2欄名稱", System.Type.GetType("System.String"))
+          '迴圈暫存變數
+          Dim i As Integer
+          For i = 0 To set1.Tables(0).Rows.Count - 1
+               drow = dt.NewRow()
+               drow("第1欄名稱") = set1.Tables(0).Rows(i).Item(0).ToString()
+               drow("第2欄名稱") = set1.Tables(0).Rows(i).Item(1).ToString()
+               dt.Rows.Add(drow)
+           Next
+           XxxGV.DataSource = dt
+           XxxGV.DataBind()
 ```
