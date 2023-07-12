@@ -225,4 +225,12 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
 
 輸入資料，按下輸入／修改按鈕的畫面：
 
-![螢幕擷取畫面 2023-07-07 165150](https://github.com/antqtech/KM/assets/106640769/ea3e315a-34a4-45b8-9ded-cc7e7f559a99)
+![螢幕擷取畫面 2023-07-07 165150](https://github.com/antqtech/KM/assets/106640769/ea3e315a-34a4-45b8-9ded-cc7e7f559a99)<br/><br/>
+
+***
+### 補充：錯誤訊息寫法：<br/>
+
+```
+ScriptManager.RegisterStartupScript(Me, Me.GetType(), "alert", "alert('xxxx');", True)
+```
+我們可以在程式中加入錯誤訊息，判斷步驟是否成功，或輸入的資料是否有效。
