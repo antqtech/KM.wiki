@@ -50,9 +50,10 @@ STEP 2：前端布局。<br/>
 點選「自動格式化」選擇模板 --> 在「編輯資料行」編輯欄位資料。<br/>
 ![螢幕擷取畫面 2023-07-12 144254](https://github.com/antqtech/KM/assets/106640769/93e9fd72-158a-4e73-ad8b-06ff181e5d22)<br/>
 
-選擇欄位 --> 按加入 --> 輸入欄位名稱 -->最後將「自動產生欄位」消除。<br/>
+選擇欄位 --> 按加入 --> 輸入 HeaderText (欄位)、DataField (資料識別名稱) --> 最後將「自動產生欄位」消除。<br/>
 
-![螢幕擷取畫面 2023-07-12 154227](https://github.com/antqtech/KM/assets/106640769/ac397c62-d684-4887-ab18-9bcc579bba89)<br/><br/>
+![螢幕擷取畫面 2023-07-12 155057](https://github.com/antqtech/KM/assets/106640769/735d8dbc-e429-46cd-abba-eb9f48bacbf2)
+<br/><br/>
 
 在GridView中，有不同的欄位類型可用於顯示資料。以下是幾種常見欄位類型：<br/>
 
