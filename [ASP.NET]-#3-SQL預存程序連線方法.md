@@ -107,3 +107,4 @@ STEP 5：頁面布局
 
         NameLB.Text = dt1.Tables(0).Rows(0).Item(0).ToString() 'Table=第n張表格 , Rows=第n列資料 , Item=第n個欄位
 ```
+完成後按執行，即可成功呼叫。
