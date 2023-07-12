@@ -68,18 +68,20 @@ STEP 2：前端布局。<br/>
 * 後端程式：
 ```
          '新增資料表
-          Dim dt As Data.DataTable = New Data.DataTable()
-          Dim drow As Data.DataRow
-          dt.Columns.Add("第1欄名稱", System.Type.GetType("System.String"))
-          dt.Columns.Add("第2欄名稱", System.Type.GetType("System.String"))
+          Dim dt As Data.DataTable = New Data.DataTable()  '宣告一個 DataTable 的變數 dt
+          Dim drow As Data.DataRow                         '宣告一個 Row 變數
+          dt.Columns.Add("姓名", System.Type.GetType("System.String")) '欄位名稱
+          dt.Columns.Add("性別", System.Type.GetType("System.String"))
+          dt.Columns.Add("手機", System.Type.GetType("System.String"))
           '迴圈暫存變數
           Dim i As Integer
-          For i = 0 To set1.Tables(0).Rows.Count - 1
-               drow = dt.NewRow()
-               drow("第1欄名稱") = set1.Tables(0).Rows(i).Item(0).ToString()
-               drow("第2欄名稱") = set1.Tables(0).Rows(i).Item(1).ToString()
-               dt.Rows.Add(drow)
+          For i = 0 To 5
+               drow = dt.NewRow()   '新增一列
+               drow("姓名") = i
+               drow("性別") = i & i
+               drow("手機") = i & i & i
+               dt.Rows.Add(drow)    '將資料加進 Row 裡面
            Next
-           XxxGV.DataSource = dt
+           XxxGV.DataSource = dt  '將 dt 資料丟進 GridView 裡 (XxxGV 是 GV 的名稱)
            XxxGV.DataBind()
 ```
