@@ -74,4 +74,36 @@ STEP 2：WEB 專案 (右鍵) --> 加入 --> 現有項目 --> 點擊加入剛剛�
 ![螢幕擷取畫面 2023-07-11 200834](https://github.com/antqtech/KM/assets/106640769/e2e9bbc0-33ca-49c7-8fb4-56eb78ccdfaf)<br/><br/>
 STEP 3：修改專案名稱
 打開 DBLink.vb --> 修改成設定的 WEB 專案名稱 <br/>
-![螢幕擷取畫面 2023-07-11 202006](https://github.com/antqtech/KM/assets/106640769/40aae29c-56f4-4fb5-8f39-ef1dff827db8)
+![螢幕擷取畫面 2023-07-11 202006](https://github.com/antqtech/KM/assets/106640769/40aae29c-56f4-4fb5-8f39-ef1dff827db8)<br/><br/>
+
+STEP 4：DBLink 程式碼
+```
+'查詢姓名資料
+        Public Function usp_Sel_SName1(ByVal strA1 As String) As DataSet
+            Dim strCommand As String = "usp_Sel_SName1"
+            Dim strTableName As String = "SName1"
+            Dim dbCheck As New DB_Test.DB.ClassDB
+            Dim dsDone As New DataSet()
+            Dim spParams As SqlParameter() = Nothing
+
+            dbCheck.htParam.Clear()
+            dbCheck.htParam.Add("@A1", strA1)
+            spParams = dbCheck.getSpParams(0)
+            dsDone = dbCheck.RunProcedure(strCommand, spParams, strTableName)
+
+            Return dsDone
+        End Function
+```
+STEP 5：頁面布局
+* 前端程式：在 .aspx 拉一個 Label)
+```
+<asp:Label ID="NameLB" runat="server" Text=""></asp:Label>
+```
+* 後端程式：
+```
+ Dim SName1 As New WEB_Test.DB.DBLink   '宣告資料庫連線變數
+        Dim dt1 As New DataSet                 '宣告表格資料
+        dt1 = SName1.usp_Sel_SName1("Carol")   '將副程式的資料丟進 dt1 中 (Carol 為傳入的參數)
+
+        NameLB.Text = dt1.Tables(0).Rows(0).Item(0).ToString() 'Table=第n張表格 , Rows=第n列資料 , Item=第n個欄位
+```
