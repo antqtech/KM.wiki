@@ -228,7 +228,7 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
 ![螢幕擷取畫面 2023-07-07 165150](https://github.com/antqtech/KM/assets/106640769/ea3e315a-34a4-45b8-9ded-cc7e7f559a99)<br/><br/>
 
 ***
-### 補充：錯誤訊息寫法：<br/>
+### 補充：錯誤訊息寫法<br/>
 
 ```
 ScriptManager.RegisterStartupScript(Me, Me.GetType(), "alert", "alert('xxxx');", True)
