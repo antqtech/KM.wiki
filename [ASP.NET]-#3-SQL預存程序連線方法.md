@@ -101,10 +101,16 @@ STEP 5：頁面布局
 ```
 * 後端程式：
 ```
- Dim SName1 As New WEB_Test.DB.DBLink   '宣告資料庫連線變數
+        Dim SName1 As New WEB_Test.DB.DBLink   '宣告資料庫連線變數
         Dim dt1 As New DataSet                 '宣告表格資料
-        dt1 = SName1.usp_Sel_SName1("Carol")   '將副程式的資料丟進 dt1 中 (Carol 為傳入的參數)
+        dt1 = SName1.usp_Sel_SName1("1")   '將副程式的資料丟進 dt1 中 (1 為傳入的參數)
 
-        NameLB.Text = dt1.Tables(0).Rows(0).Item(0).ToString() 'Table=第n張表格 , Rows=第n列資料 , Item=第n個欄位
+        '判斷是否有資料
+        If dt1.Tables(0).Rows.Count <> 0 Then
+            NameLB.Text = dt1.Tables(0).Rows(0).Item(0).ToString()
+            'Table=第n張表格 , Rows=第n列資料 , Item=第n個欄位
+        Else
+            NameLB.Text = "沒資料"
+        End If
 ```
 完成後按執行，即可成功呼叫。
