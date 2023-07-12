@@ -233,4 +233,8 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
 ```
 ScriptManager.RegisterStartupScript(Me, Me.GetType(), "alert", "alert('xxxx');", True)
 ```
-我們可以在程式中加入錯誤訊息，判斷步驟是否成功，或輸入的資料是否有效。
+我們可以在程式中加入錯誤訊息，判斷步驟是否成功，或輸入的資料是否有效。<br/><br/>
+也可以呼叫彈跳視窗，將需要顯示的訊息放在(  )裡。
+```
+MsgBox("")
+```
