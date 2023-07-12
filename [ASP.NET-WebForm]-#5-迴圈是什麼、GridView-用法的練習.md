@@ -39,4 +39,5 @@ For i As Integer = 1 To 5
     Label.Text = Label.Text & i & ","
 Next
 ```
+這個迴圈從 1 開始，以遞增方式執行到 5。在每次遞增時，迴圈會將變數 i 的值丟進 Label 中。
 # GridView
