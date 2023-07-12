@@ -48,7 +48,11 @@ STEP 1：打開工具箱 --> 資料 --> GridView。<br/>
 ![螢幕擷取畫面 2023-07-12 144019](https://github.com/antqtech/KM/assets/106640769/4eabf9e0-bdeb-4141-ba7d-fbf3b8474a79)<br/><br/>
 STEP 2：前端布局。<br/>
 點選「自動格式化」選擇模板 --> 在「編輯資料行」編輯欄位資料。<br/>
-![螢幕擷取畫面 2023-07-12 144254](https://github.com/antqtech/KM/assets/106640769/93e9fd72-158a-4e73-ad8b-06ff181e5d22)<br/><br/>
+![螢幕擷取畫面 2023-07-12 144254](https://github.com/antqtech/KM/assets/106640769/93e9fd72-158a-4e73-ad8b-06ff181e5d22)<br/>
+
+選擇欄位 --> 按加入 --> 輸入欄位名稱 -->最後將「自動產生欄位」消除。<br/>
+
+![螢幕擷取畫面 2023-07-12 154227](https://github.com/antqtech/KM/assets/106640769/ac397c62-d684-4887-ab18-9bcc579bba89)<br/><br/>
 
 在GridView中，有不同的欄位類型可用於顯示資料。以下是幾種常見欄位類型：<br/>
 
@@ -60,4 +64,4 @@ STEP 2：前端布局。<br/>
 
 * CheckBoxField（複選框欄位）：用於在 GridView 中顯示複選框，讓使用者可以進行多選操作。
 
-除了以上列出的幾種類型外，還有其他一些特定的欄位類型，例如 HyperLinkField（超連結欄位）、ImageField（圖片欄位）等，能夠在 GridView 中顯示超連結和圖片等內容。
+除了以上列出的幾種類型外，還有其他特定的欄位類型，例如 HyperLinkField（超連結欄位）、ImageField（圖片欄位）等，能夠在 GridView 中顯示超連結和圖片等內容。<br/><br/>
