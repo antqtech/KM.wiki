@@ -1,6 +1,7 @@
 本篇重點：
 * 迴圈
-* GridView
+* GridView 的介紹
+* 補充用法
   
 # 迴圈的介紹
 1. 簡化程式碼：需要重複執行相同或類似的程式碼，可以使用迴圈來簡化。 
@@ -92,3 +93,5 @@ STEP 2：前端布局。<br/>
 
 ![螢幕擷取畫面 2023-07-12 193911](https://github.com/antqtech/KM/assets/106640769/cce817ed-43c5-4c26-a338-31abc3c92e66)<br/>
 ![螢幕擷取畫面 2023-07-12 194029](https://github.com/antqtech/KM/assets/106640769/50b88274-fb4b-45f6-bb8f-cf72719e7ec9)
+
+# 補充用法
