@@ -19,7 +19,7 @@
 
 一般我們在命名時，會根據控制項的用途，搭配它的縮寫、數字組合起來。例如： 
 
-Label --> LB，顯示年齡的Label --> AgeLB
+Label --> LB，顯示年齡的Label --> AgeLB <br/>
 TextBox--> TBX， 輸入姓名的 Textbox --> NameTBX <br/>
 Button --> BTN，確認的 Button --> YesBTN <br/>
 
