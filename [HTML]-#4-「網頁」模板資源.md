@@ -23,8 +23,5 @@
 
 [Colorlib](https://colorlib.com/wp/templates/) 
 
-是一個提供免費網站模板的網站。他們提供了多種不同類型的模板，包括企業、個人部落格、電子商務等。你可以在該網站上預覽和下載模板，並查看模板的原始碼。
 
 [Start Bootstrap](https://startbootstrap.com/) 
-
-提供了一系列基於Bootstrap框架的免費網站模板。這些模板具有現代化的設計和豐富的功能。你可以預覽每個模板，並查看模板的原始碼以及使用文檔。
