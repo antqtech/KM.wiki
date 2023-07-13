@@ -18,11 +18,8 @@
 
 [themeforest](https://themeforest.net/) 
 
-是一個網站模板市場，提供各種類型的網站模板和主題。你可以在這裡找到許多不同的網站範例，從企業網站到個人部落格等。每個模板都附帶有預覽功能，你可以直接在網站上查看模板的原始碼和設計。
 
 [templated](https://templated.co/) 
-
-提供免費的網站模板集合，包含多種不同風格和用途的模板。你可以瀏覽模板，預覽每個模板的內容和設計，並下載原始碼以供自己使用。
 
 [Colorlib](https://colorlib.com/wp/templates/) 
 
