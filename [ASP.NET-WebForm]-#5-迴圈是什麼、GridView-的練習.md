@@ -109,6 +109,9 @@ Protected Sub XxxGV_RowCommand(Sender As Object, e As GridViewCommandEventArgs) 
         End If
 End Sub
 ```
+也可以在前端左下角點「設計」--> 點一下GV --> 選擇「事件」--> RowCommand 右邊的欄位點兩下。<br/>
+![螢幕擷取畫面 2023-07-13 174631](https://github.com/antqtech/KM/assets/106640769/86cf0fc4-446a-4547-a4eb-71ac7566c478)
+![螢幕擷取畫面 2023-07-13 174654](https://github.com/antqtech/KM/assets/106640769/472282a1-04d3-4a61-a30c-fdab2cd273c3)
 
 ***
 
