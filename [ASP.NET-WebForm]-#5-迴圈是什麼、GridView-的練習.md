@@ -94,7 +94,8 @@ STEP 2：前端布局。<br/>
 ![螢幕擷取畫面 2023-07-12 193911](https://github.com/antqtech/KM/assets/106640769/cce817ed-43c5-4c26-a338-31abc3c92e66)<br/>
 ![螢幕擷取畫面 2023-07-12 194029](https://github.com/antqtech/KM/assets/106640769/50b88274-fb4b-45f6-bb8f-cf72719e7ec9)
 
-# 補充用法：按鈕事件
+# 補充用法
+### RowCommand 事件
 STEP 1：在「編輯資料行」中加入 ButtonField --> ButtonType：按鈕的形式 / HeaderText：欄位名稱(可不填) / Text：按鈕顯示名稱／CommandName：後端判斷事件的名稱。<br/>
 ![螢幕擷取畫面 2023-07-12 200649](https://github.com/antqtech/KM/assets/106640769/e94895f8-8c71-4c13-a961-5a6b47ff5185)<br/><br/>
 STEP 2：在後端寫一個 RowCommand 事件的 Function。
@@ -108,4 +109,12 @@ Protected Sub XxxGV_RowCommand(Sender As Object, e As GridViewCommandEventArgs) 
         End If
 End Sub
 ```
+### DataKeyNames 屬性
+在 GridView 中，若有隱藏的欄位，則需要做特別處理才有辦法識別資料。
+
+STEP 1：輸入一個隱藏的欄位(DataField要有資料) --> 設定屬性：DataKeyNames (與 DataField 相同名稱)。<br/>
+![螢幕擷取畫面 2023-07-13 100000](https://github.com/antqtech/KM/assets/106640769/cad85f4b-3425-4687-b6dc-45562d279600)
+![螢幕擷取畫面 2023-07-13 100044](https://github.com/antqtech/KM/assets/106640769/dc5abeee-71c8-42ac-a2c8-5675f268cc70)<br/>
+STEP 2：
+
 參考影片：https://www.youtube.com/watch?v=vgbW4EGIWM8
