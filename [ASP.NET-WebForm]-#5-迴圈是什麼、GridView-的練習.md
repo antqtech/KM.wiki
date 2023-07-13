@@ -109,8 +109,11 @@ Protected Sub XxxGV_RowCommand(Sender As Object, e As GridViewCommandEventArgs) 
         End If
 End Sub
 ```
+
+***
+
 ### DataKeyNames 屬性
-在 GridView 中，若有隱藏的欄位，則需要做特別處理才有辦法識別資料。
+在 GridView 中，若有隱藏的欄位，則需要透過 DataKeyNames 屬性來識別資料。
 
 輸入一個隱藏的欄位(DataField要有資料) --> 設定屬性：DataKeyNames (與 DataField 相同名稱)。<br/>
 ![螢幕擷取畫面 2023-07-13 100000](https://github.com/antqtech/KM/assets/106640769/cad85f4b-3425-4687-b6dc-45562d279600)
@@ -120,5 +123,29 @@ End Sub
 2.取用該列的顯示欄位(全部欄位的順序，從0開始)：row.Cells(0).Text <br/>
 
 ![螢幕擷取畫面 2023-07-13 102725](https://github.com/antqtech/KM/assets/106640769/57f70e68-e474-44f5-9eab-8fc15d381eef)
+
+***
+
+### Row Data Bound
+可以在資料綁定過程中對 GridView 的每一行自訂外觀和行為，或者執行相關的資料操作。<br/>
+```
+        Protected Sub GV_RowDataBound(sender As Object, e As GridViewRowEventArgs) Handles GridView.RowDataBound
+        Dim oRow As Data.DataRowView  '宣告變數判斷 GV 的列
+        Dim oFontColor As System.Drawing.Color = Drawing.Color.Empty '宣告顏色的變數
+
+        If e.Row.RowType = DataControlRowType.DataRow Then '判斷讀取的資料列
+            oRow = CType(e.Row.DataItem, Data.DataRowView)
+            If oRow("欄位名稱") = "xxx" Then
+                oFontColor = Drawing.Color.Red
+            Else
+                oFontColor = Drawing.Color.Black
+            End If
+            e.Row.Cells(0).ForeColor = oFontColor '將顏色指定到資料列
+        End If
+    End Sub
+```
+![螢幕擷取畫面 2023-07-13 110452](https://github.com/antqtech/KM/assets/106640769/c2c9269f-b49e-42cb-8855-37ee9acfa771)<br/>
+![螢幕擷取畫面 2023-07-13 110440](https://github.com/antqtech/KM/assets/106640769/b5f76d14-80f9-4b59-8c02-3264ac380f40)
+
 
 參考影片：https://www.youtube.com/watch?v=vgbW4EGIWM8
