@@ -112,9 +112,13 @@ End Sub
 ### DataKeyNames 屬性
 在 GridView 中，若有隱藏的欄位，則需要做特別處理才有辦法識別資料。
 
-STEP 1：輸入一個隱藏的欄位(DataField要有資料) --> 設定屬性：DataKeyNames (與 DataField 相同名稱)。<br/>
+輸入一個隱藏的欄位(DataField要有資料) --> 設定屬性：DataKeyNames (與 DataField 相同名稱)。<br/>
 ![螢幕擷取畫面 2023-07-13 100000](https://github.com/antqtech/KM/assets/106640769/cad85f4b-3425-4687-b6dc-45562d279600)
 ![螢幕擷取畫面 2023-07-13 100044](https://github.com/antqtech/KM/assets/106640769/dc5abeee-71c8-42ac-a2c8-5675f268cc70)<br/>
-STEP 2：
+
+1.取用該列的隱藏欄位(隱藏欄位的順序，從0開始)：XxxGV.DataKeys(e.CommandArgument)(0).ToString() <br/>
+2.取用該列的顯示欄位(全部欄位的順序，從0開始)：row.Cells(0).Text <br/>
+
+![螢幕擷取畫面 2023-07-13 102725](https://github.com/antqtech/KM/assets/106640769/57f70e68-e474-44f5-9eab-8fc15d381eef)
 
 參考影片：https://www.youtube.com/watch?v=vgbW4EGIWM8
