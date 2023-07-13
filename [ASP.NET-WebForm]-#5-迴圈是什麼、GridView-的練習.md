@@ -108,3 +108,4 @@ Protected Sub XxxGV_RowCommand(Sender As Object, e As GridViewCommandEventArgs) 
         End If
 End Sub
 ```
+參考影片：https://www.youtube.com/watch?v=vgbW4EGIWM8
