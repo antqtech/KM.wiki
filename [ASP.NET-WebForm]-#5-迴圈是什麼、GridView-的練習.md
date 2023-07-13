@@ -126,7 +126,7 @@ End Sub
 
 ***
 
-### Row Data Bound
+### Row Data Bound 事件
 可以在資料綁定過程中對 GridView 的每一行自訂外觀和行為，或者執行相關的資料操作。<br/>
 ```
         Protected Sub GV_RowDataBound(sender As Object, e As GridViewRowEventArgs) Handles GridView.RowDataBound
