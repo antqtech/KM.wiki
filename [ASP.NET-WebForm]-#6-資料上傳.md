@@ -60,5 +60,18 @@ STEP 3： 在 Button 後端事件加上程式碼。
 ```
 ### 刪除檔案
 ```
-
+My.Computer.FileSystem.DeleteFile(Server.MapPath("/File/123" & System.IO.Path.GetExtension(FUPD.FileName).ToLower()))
+```
+### 下載檔案
+```
+    If My.Computer.FileSystem.FileExists(Server.MapPath("/File/123.jpg")) = True Then
+        Dim dwl As New System.Net.WebClient()
+        dwl.DownloadFile(Server.MapPath("/File/123.jpg"), System.Environment.GetFolderPath(Environment.SpecialFolder.Desktop) & "\test.jpg")
+        dwl.Dispose()
+        '顯示成功訊息
+        ScriptManager.RegisterStartupScript(Me, Me.GetType(), "alert", "alert('檔案已經下載至您電腦的桌面');", True)
+    Else
+        '顯示錯誤訊息
+        ScriptManager.RegisterStartupScript(Me, Me.GetType(), "alert", "alert('檔案不存在！');", True)
+    End If
 ```
