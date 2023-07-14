@@ -1,6 +1,6 @@
 本篇重點：
 * FileUpload​
-* Excel
+* 事件程式碼
 
 # FileUpload​
 在 ASP.NET 中，我們可以透過 FileUpload 控制項來上傳檔案，並且顯示在 GridView 的欄位中。<br/><br/>
@@ -30,7 +30,7 @@ WEB 專案 (右鍵) --> 加入 --> 新資料夾 (File)。<br/>
 ```
 
 ***
-
+# 事件程式碼
 STEP 3： 在 Button 後端事件加上程式碼。
 ### 上傳檔案
 ```
