@@ -42,3 +42,8 @@
 
 
 ![image](https://github.com/antqtech/KM/assets/89733416/212e7db8-a6b9-44b2-9d55-14a3767ba8e1)
+
+
+程式碼範例
+
+連結：https://github.com/antqtech/KM/tree/main/ASP.NET/%E7%AF%84%E4%BE%8B%E7%A8%8B%E5%BC%8F%E7%A2%BC
