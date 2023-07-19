@@ -1,6 +1,6 @@
 # ASP.NET中的樣式設計
 
-文前閱讀[ASP.NET開始編輯程式碼、基本字串處理](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebForm%5D-%231-%E9%96%8B%E5%A7%8B%E7%B7%A8%E8%BC%AF%E7%A8%8B%E5%BC%8F%E7%A2%BC%E3%80%81%E5%9F%BA%E6%9C%AC%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
+文前閱讀[Visual studio 2022 安裝、建立 Web 表單](https://github.com/antqtech/KM/wiki/%5BASP.NET%5D-%231-Visual-studio-2022-%E5%AE%89%E8%A3%9D%E3%80%81%E5%BB%BA%E7%AB%8B-Web-%E8%A1%A8%E5%96%AE)
 
 之後會先進入到這個畫面
 
