@@ -31,6 +31,7 @@
 主要就是在第一欄的位置中加入MasterPageFile="~/Site1.Master"(要確定檔案路徑正確)，並在Content中加入ContentPlaceHolderID
 
 <%@ Page Language="vb" AutoEventWireup="false" MasterPageFile="~/Site1.Master" CodeBehind="test.aspx.vb" Inherits="WebApplication1.test" %>
+
 <asp:Content ID="Content1" ContentPlaceHolderID="Site1" runat="server">
 
 這樣這邊就成功引入了
