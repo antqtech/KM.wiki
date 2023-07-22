@@ -113,7 +113,7 @@ End If
         飲食習慣 :<asp:RadioButton ID="EatRBTN1" runat="server"  Text="葷" GroupName ="3"/>
                  <asp:RadioButton ID="EatRBTN2" runat="server"  Text="素" GroupName ="3"/> <br /> 
         手機 :<asp:TextBox ID="PhoneTBX" runat="server" MaxLength="10" 
-         OnKeyPress="if(((event.keyCode>=48)&&(event.keyCode <=57))||(event.keyCode==46)) {event.returnValue=true;} else{event.returnValue=false;}"  </asp:TextBox> <br /> 
+         OnKeyPress="if(((event.keyCode>=48)&&(event.keyCode <=57))||(event.keyCode==46)) {event.returnValue=true;} else{event.returnValue=false;}"> </asp:TextBox> <br /> 
         備註 :<asp:TextBox ID="RemarkTBX" runat="server" Rows="2" TextMode="MultiLine"></asp:TextBox><br />
         <asp:Button ID="SureBTN" runat="server" Text="輸入/修改" /> 
         <br/>
@@ -197,13 +197,15 @@ Protected Sub SureBTNSubmit_Click(sender As Object, e As EventArgs) Handles Sure
             EatLB.ForeColor = System.Drawing.Color.Red
         End If
 
-        '確認手機
+         '確認手機
         PhoneLB.ForeColor = System.Drawing.Color.Blue
         If PhoneTBX.Text <> "" Then
-            PhoneLB.Text = PhoneTBX.Text
-        ElseIf Len(PhoneTBX.Text) < 10 Then
-            PhoneLB.Text = "請輸入十位數字"
-            PhoneLB.ForeColor = System.Drawing.Color.Red
+            If Len(PhoneTBX.Text) < 10 Then
+                PhoneLB.Text = "請輸入十位數字"
+                PhoneLB.ForeColor = System.Drawing.Color.Red
+            Else
+                PhoneLB.Text = PhoneTBX.Text
+            End If
         Else
             PhoneLB.Text = "請輸入手機號碼"
             PhoneLB.ForeColor = System.Drawing.Color.Red
