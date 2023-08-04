@@ -15,7 +15,6 @@ STEP3：在資料夾中找到資料庫檔案位置進行打包。<br/>
 > 一般路徑會長這樣 :C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\DATA 
 <br/>
 
-***
 # 附加資料庫
 卸離完成且打包好資料庫之後，要再把它裝回去。
 
