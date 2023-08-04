@@ -22,3 +22,11 @@ STEP1：資料庫按右鍵 --> 附加 -->加入。 <br/>
 STEP2：依照路徑找到要加入的資料庫檔案 --> 確定。 <br/>
 
 ![螢幕擷取畫面 2023-08-04 170520](https://github.com/antqtech/KM/assets/106640769/a928c9c6-fd2e-4f99-bb81-e34a1cb346b2)
+
+```
+資料庫使用者對應指令
+
+Use [資料庫名稱]
+go
+sp_change_users_login 'update_one', '使用者名稱', '使用者名稱'
+```
