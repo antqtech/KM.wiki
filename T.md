@@ -1,3 +1,0 @@
-RadioButtonlist
-CheckBoxlist
-ListBox
