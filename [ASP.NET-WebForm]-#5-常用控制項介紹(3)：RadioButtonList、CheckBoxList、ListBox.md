@@ -47,3 +47,33 @@ ListBox 也用於顯示一組選項，但比較不同的是，他是一個下拉
 <br/>
 
 # 後端事件
+點選控制向，然後在屬性窗格中找到事件列表（通常以閃電圖示顯示）。在事件列表中選擇適當的事件（例如 SelectedIndexChanged），接著點擊旁邊的下拉箭頭，選擇現有的Function或創建新的Function來處理事件。
+
+### 範例程式碼
+```
+// C# 事件處理程式
+protected void RBTNL_SelectedIndexChanged(object sender, EventArgs e)
+{
+    // 在這裡處理 RadioButtonList 的選取事件
+    string selectedValue = RBTNL.SelectedValue;
+    // 根據選擇的值進行後續處理
+}
+
+protected void CBXL_SelectedIndexChanged(object sender, EventArgs e)
+{
+    // 在這裡處理 CheckBoxList 的選取事件
+   if (item.Selected)
+        {
+            string selectedValue = item.Value;
+            // 根據選擇的值進行後續處理
+        }
+}
+
+protected void LBX_SelectedIndexChanged(object sender, EventArgs e)
+{
+    // 在這裡處理 ListBox 的選取事件
+    string selectedValue = LBX.SelectedValue;
+    // 根據選擇的值進行後續處理
+}
+
+```
