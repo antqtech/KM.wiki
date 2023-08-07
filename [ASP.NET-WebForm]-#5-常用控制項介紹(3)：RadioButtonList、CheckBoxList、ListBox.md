@@ -4,6 +4,7 @@
 * ListBox
 * 後端事件
 
+
 # RadioButtonList
 此控制項用於顯示一組選項，並且是單選。在 HTML 中，每個單選按鈕都有相同的 GroupName 屬性，可以確保在同一組中只能選擇其中一個項目。
 
@@ -51,7 +52,7 @@ ListBox 也用於顯示一組選項，但比較不同的是，他是一個下拉
 
 ### 範例程式碼 (VB.NET)
 ```
-Protected Sub RBTNL_SelectedIndexChanged(sender As Object, e As EventArgs) Handles RBTNLSelectedIndexChanged
+Protected Sub RBTNL_SelectedIndexChanged(sender As Object, e As EventArgs) Handles RBTNL.SelectedIndexChanged
     ' 在這裡處理 RadioButtonList 的選擇
     Dim selectedValue As String = RBTNL.SelectedValue
     ' 根據選擇的值進行後續處理
