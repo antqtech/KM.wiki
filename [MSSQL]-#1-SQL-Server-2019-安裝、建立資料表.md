@@ -1,8 +1,8 @@
 本篇重點： 
-* SQL Server 2019 安裝
+* SQL Server 2012 安裝
 * 建資料庫 & 資料表  
 
-# SQL Server 2019 安裝 
+# SQL Server 2012 安裝 
 
 Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL / SQL Server)，因為他們都是 Microsoft 的產品，之間的整合度非常高。Microsoft 致力於提供一個完整的開發環境，Visual Studio 作為開發工具與 MSSQL Server 作為資料庫管理系統的結合，能夠提供開發者方便的一站式開發體驗。 
 
@@ -16,7 +16,8 @@ Visual Studio 搭配的資料庫通常會是 Microsoft SQL Server (簡稱 MSSQL 
 6. SQLite：SQLite 是一個輕量級的嵌入式關聯式資料庫，常用於移動應用程式和小型專案，它的資料庫以單一檔案形式存在。 
 
  
-關於安裝 SQL Server 2019 的步驟， 可以參考以下的連結~~ <br/>
+關於安裝 SQL Server 2012 的步驟， 可以參考以下的連結~~ <br/>
+下載連結：https://drive.google.com/file/d/1tMDTFE-yNM_J0rK7W1kEzX71X9zkxujN/view?usp=drive_link
 參考影片：[(51) Windows Server 如何安裝 SQL Server 2019 免費開發版 - YouTube](https://www.youtube.com/watch?v=JRAFE6kUi_s) <br/>
 參考文章：[Windows Server 如何安裝 SQL Server 2019 免費開發版 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天 (ithome.com.tw)](https://ithelp.ithome.com.tw/articles/10282651#:~:text=%E5%AE%89%E8%A3%9D%20SQL%20Server%202019%201%20%E5%AE%89%E8%A3%9D%E9%A1%9E%E5%9E%8B%202%20%E6%96%B0%E5%A2%9E,4%20%E5%95%9F%E7%94%A8%20SQL%20Server%20Agent%20%E6%8E%92%E7%A8%8B%E6%9C%8D%E5%8B%99%205%20%E5%95%9F%E7%94%A8%E6%B7%B7%E5%90%88%E7%99%BB%E5%85%A5%E6%A8%A1%E5%BC%8F)
 
