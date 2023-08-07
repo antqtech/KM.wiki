@@ -71,5 +71,60 @@ Protected Sub LBX_SelectedIndexChanged(sender As Object, e As EventArgs) Handles
     Dim selectedValue As String = LBX.SelectedValue
     ' 根據選擇的值進行後續處理
 End Sub
+```
 
+***
+### 小範例
+
+* 前端布局
+```
+我是RBTNL<br/>
+<asp:RadioButtonList ID="RBTNL" runat="server" OnSelectedIndexChanged="RBTNL_SelectedIndexChanged">
+<asp:ListItem Text="選項1" Value="1" GroupName="1"></asp:ListItem>
+<asp:ListItem Text="選項2" Value="2" GroupName="1"></asp:ListItem>
+<asp:ListItem Text="選項3" Value="3" GroupName="1"></asp:ListItem>
+</asp:RadioButtonList>　<br/>
+          
+我是LBX　<br/>
+<asp:ListBox ID="LBX" runat="server">
+<asp:ListItem Value="X">選項X</asp:ListItem>
+<asp:ListItem Value="Y">選項Y</asp:ListItem>
+<asp:ListItem Value="Z">選項Z</asp:ListItem>
+</asp:ListBox>
+
+<br/><br/><br/>
+<asp:Label ID="SeleLB" runat="server" Text=""></asp:Label><br/>
+<asp:Button ID="SeleBTN" runat="server" Text="顯示選擇" OnClick="SeleBTN_Click" />
+```
+
+* 後端事件
+```
+ Protected Sub SeleBTN_Click(sender As Object, e As EventArgs) Handles SeleBTN.Click
+        '清空Label
+        SeleLB.Text = ""
+
+        ' 判斷是否有選取
+        If RBTNL.SelectedIndex = -1 Then
+            SeleLB.Text = "未選取任何選項。<br/>"
+        End If
+
+        ' 取得 ListBox 的清單數量
+        Dim itemCount As Integer = LBX.Items.Count
+        SeleLB.Text = SeleLB.Text + "LBX 清單數量: " & itemCount.ToString() & "<br />"
+
+        ' 顯示選取狀態和清單資料
+        For i As Integer = 0 To RBTNL.Items.Count - 1
+            If RBTNL.Items(i).Selected Then
+                Dim text As String = RBTNL.Items(i).Text
+                Dim value As String = RBTNL.Items(i).Value
+                SeleLB.Text = SeleLB.Text + "選取項目: " & text & " (值: " & value & ")<br />"
+            End If
+        Next
+
+        ' 刪除 ListBox 中的項目
+        If LBX.SelectedIndex <> -1 Then
+            LBX.Items.RemoveAt(LBX.SelectedIndex)
+            SeleLB.Text = SeleLB.Text + "已從 ListBox 中刪除選取項目。<br />"
+        End If
+    End Sub
 ```
