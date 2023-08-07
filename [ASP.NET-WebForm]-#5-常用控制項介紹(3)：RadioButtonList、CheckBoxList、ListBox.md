@@ -49,31 +49,26 @@ ListBox 也用於顯示一組選項，但比較不同的是，他是一個下拉
 # 後端事件
 點選控制向，然後在屬性窗格中找到事件列表（通常以閃電圖示顯示）。在事件列表中選擇適當的事件（例如 SelectedIndexChanged），接著點擊旁邊的下拉箭頭，選擇現有的Function或創建新的Function來處理事件。
 
-### 範例程式碼
+### 範例程式碼 (VB.NET)
 ```
-// C# 事件處理程式
-protected void RBTNL_SelectedIndexChanged(object sender, EventArgs e)
-{
-    // 在這裡處理 RadioButtonList 的選取事件
-    string selectedValue = RBTNL.SelectedValue;
-    // 根據選擇的值進行後續處理
-}
+Protected Sub RBTNL_SelectedIndexChanged(sender As Object, e As EventArgs) Handles RBTNLSelectedIndexChanged
+    ' 在這裡處理 RadioButtonList 的選擇
+    Dim selectedValue As String = RBTNL.SelectedValue
+    ' 根據選擇的值進行後續處理
+End Sub
 
-protected void CBXL_SelectedIndexChanged(object sender, EventArgs e)
-{
-    // 在這裡處理 CheckBoxList 的選取事件
-   if (item.Selected)
-        {
-            string selectedValue = item.Value;
-            // 根據選擇的值進行後續處理
-        }
-}
+Protected Sub CBXL_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBXL.SelectedIndexChanged
+    ' 在這裡處理 CheckBoxList 的選擇
+    If item.Selected Then
+            Dim selectedValue As String = item.Value
+            ' 根據選擇的值進行後續處理
+     End If
+End Sub
 
-protected void LBX_SelectedIndexChanged(object sender, EventArgs e)
-{
-    // 在這裡處理 ListBox 的選取事件
-    string selectedValue = LBX.SelectedValue;
-    // 根據選擇的值進行後續處理
-}
+Protected Sub LBX_SelectedIndexChanged(sender As Object, e As EventArgs) Handles LBX.SelectedIndexChanged
+    ' 在這裡處理 ListBox 的選擇
+    Dim selectedValue As String = LBX.SelectedValue
+    ' 根據選擇的值進行後續處理
+End Sub
 
 ```
