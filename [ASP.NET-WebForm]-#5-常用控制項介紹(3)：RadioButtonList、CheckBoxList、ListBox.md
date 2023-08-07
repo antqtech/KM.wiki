@@ -1,6 +1,8 @@
+本篇重點
 * RadioButtonList
 * CheckBoxList
 * ListBox
+* 後端事件
 
 # RadioButtonList
 此控制項用於顯示一組選項，並且是單選。在 HTML 中，每個單選按鈕都有相同的 GroupName 屬性，可以確保在同一組中只能選擇其中一個項目。
@@ -43,3 +45,5 @@ ListBox 也用於顯示一組選項，但比較不同的是，他是一個下拉
 ```
 ![LBX](https://github.com/antqtech/KM/assets/106640769/435b6ad1-00e8-4dad-b3d6-689bf30239a3)
 <br/>
+
+# 後端事件
