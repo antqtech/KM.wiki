@@ -34,3 +34,6 @@ go
 sp_change_users_login 'update_one', '使用者名稱', '使用者名稱'
 ```
 ![image](https://github.com/antqtech/KM/assets/106640769/5292c6b9-9c8c-41cf-aeef-5de55931738c)
+
+> 補充：部署到伺服器連資料庫遇到問題的解決方案
+https://www.itread01.com/article/1491793628.html
