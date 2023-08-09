@@ -82,3 +82,11 @@ My.Computer.FileSystem.DeleteFile(Server.MapPath("/File/123" & System.IO.Path.Ge
 檔案大小 XMB*1024*1024​：`FileFLD.PostedFile.ContentLength`<br/>
 檔案上傳：`​FileFLD.PostedFile.SaveAs(Server.MapPath("~/File/xx.pdf"))`<br/>
 檔案命名 (​現在時間字串)：`Now.ToString(“yyyyMMddHHmmss”)`<br/>
+檔案刪除：`​My.Computer.FileSystem.DeleteFile(Server.MapPath(“~/File/伺服器路徑.png"))`​<br/>
+
+檔案上傳：
+```
+Dim dwl As New System.Net.WebClient()​
+dwl.DownloadFile(Server.MapPath(“~/File/伺服器路徑.png”), System.Environment.GetFolderPath(Environment.SpecialFolder.Desktop) & “\桌面儲存路徑.png")​
+dwl.Dispose()
+```
