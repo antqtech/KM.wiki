@@ -81,4 +81,4 @@ My.Computer.FileSystem.DeleteFile(Server.MapPath("/File/123" & System.IO.Path.Ge
 取得副檔名​：`System.IO.Path.GetExtension(FileFLD.FileName).ToLower()`<br/>
 檔案大小 XMB*1024*1024​：`FileFLD.PostedFile.ContentLength`<br/>
 檔案上傳：`​FileFLD.PostedFile.SaveAs(Server.MapPath("~/File/xx.pdf"))`<br/>
-檔案命名 (​現在時間字串)：`Now.ToString(“yyyyMMddHHmmss”)
+檔案命名 (​現在時間字串)：`Now.ToString(“yyyyMMddHHmmss”)`<br/>
