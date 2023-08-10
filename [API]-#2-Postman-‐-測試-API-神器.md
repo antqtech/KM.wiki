@@ -88,3 +88,15 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 4. 404 | 請求的資源不存在 （新手常見是，URL 打錯）
 
 5. 500 | 內部 Server 出錯 （可能是 Server 掛掉了）
+
+* 點選 Save 儲存 Request，在想要的 collection/folder 裡面，取名為 TestRequest（可自訂）
+
+![Save](https://github.com/jackie12728/API/blob/main/Picture/Save.png)
+
+![Save request](https://github.com/jackie12728/API/blob/main/Picture/Save%20request.png)
+# 輸出資料
+點選 collection/folder 右邊的三個點，選擇 Export 輸出成 JSON 檔
+
+![Export](https://github.com/jackie12728/API/blob/main/Picture/Export.png)
+
+![Export collection](https://github.com/jackie12728/API/blob/main/Picture/Export%20collection.png)
