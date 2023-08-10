@@ -2,7 +2,7 @@
 
 * Postman 介紹
 
-* 請求方式
+* 請求方法
 
 * 取得回傳資料
 # Postman 介紹
@@ -24,15 +24,15 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 
 ![選取API](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E9%81%B8%E5%8F%96API.png)
 
-## 請求方式
+## 請求方法
 ![請求](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E8%AB%8B%E6%B1%82.png)
 
 由於上一篇有詳細介紹過，這裡說明常用的 GET 和 POST 的差異：
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 請求方法 | Description |
+| :---: | --- |
+| **GET** | List all new or modified files |
+| **POST** | Show file differences that haven't been staged |
 
 1. GET: 用於從伺服器獲取資源的數據。GET 請求只是用於讀取資源，不會對伺服器端的資源進行修改。通常將查詢參數添加到 URL 中，以指定要檢索的資源。
 
