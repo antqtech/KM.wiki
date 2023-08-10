@@ -39,7 +39,7 @@ STEP2：在前端介面加上這串，並將網址換成自己日曆的公開網
 <iframe src="https://calendar.google.com/calendar/embed?src=bbb105800%40gmail.com&ctz=Asia%2FTaipei" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 ```
 點進申請gcp那支帳號的底下的日曆，可以新建一個或選擇現有的日曆來操作。 <br/>
-接著找到設定裡面的「公開網址」，複製後貼到前端程式碼中即可。 <br/>
+接著找到「設定和共用」裡面的「公開網址」，複製後貼到前端程式碼中即可。 <br/>
 
 ![螢幕擷取畫面 2023-08-10 135854](https://github.com/antqtech/KM/assets/106640769/2200519c-47be-473f-a264-d5d468aaf921) <br/>
 
