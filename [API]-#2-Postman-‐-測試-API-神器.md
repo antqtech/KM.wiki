@@ -2,7 +2,7 @@
 
 * Postman 介紹
 
-* 請求方法
+* 請求方法 - GET 和 POST 差異
 
 * 取得回傳資料
 # Postman 介紹
@@ -20,17 +20,21 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 
 ![Download Postman](https://github.com/jackie12728/jackie12728.github.io/blob/main/Download%20Postman.png)
 # 開始測試 API
-點選想要測試的 API
+* Create new collection，取名為 Test（可以自訂）
+
+![Create new collection](https://github.com/jackie12728/jackie12728.github.io/blob/main/Create%20new%20collection.png)
+
+* 點選想要測試的 API
 
 ![選取API](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E9%81%B8%E5%8F%96API.png)
 
-## 請求方法
+## 請求方法 - GET 和 POST 差異
 ![請求](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E8%AB%8B%E6%B1%82.png)
 
 由於上一篇有詳細介紹過，這裡說明常用的 GET 和 POST 的差異：
 
-| 請求方法 | 參數傳遞位置 | 參數量限制 | 安全性 |
-|  :---:  | --- | --- | --- |
+|  | 參數傳遞位置 | 參數量限制 | 安全性 |
+| :---: | --- | --- | --- |
 | **GET** | 參數會用字串附加在 URL 的末尾 | 參數較少，受限於 URL 長度 | 參數顯示在 URL 上，容易被竊取 |
 | **POST** | 參數包含在請求內 | 參數較多，因為存放在請求中，不受 URL 長度限制 | 參數不會在 URL 上，較為安全 |
 ## 取得回傳資料
