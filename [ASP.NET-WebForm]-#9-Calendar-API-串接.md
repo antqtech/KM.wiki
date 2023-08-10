@@ -2,7 +2,7 @@
 * GCP操作
 * .NET布局 
 
-# 申請 GCP
+# Google Cloud Platform操作
 連結：https://console.cloud.google.com/
 <br/>
 <br/>
