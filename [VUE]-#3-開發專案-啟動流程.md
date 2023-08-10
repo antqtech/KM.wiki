@@ -16,3 +16,17 @@
 
 接著就可以在本地的3000 port來進行開發囉!
 
+補充:
+
+index.html->功能:根目錄，讓你app.vue渲染的內容渲染到id="app"的div上
+
+![image](https://github.com/antqtech/KM/assets/89733416/b7c503a0-fe5e-4ba8-9b0d-fe9da03a0b06)
+
+
+router page->功能:判斷路由應該渲染出哪一個component
+
+![image](https://github.com/antqtech/KM/assets/89733416/0b203a4d-c9b0-4e3b-8cdb-51f9c7454d57)
+
+app.vue->渲染的主要component，其中所撰寫的router-view，並會渲染出router page所寫的畫面
+
+![image](https://github.com/antqtech/KM/assets/89733416/3f905cd9-65cd-4187-b0ba-7d547a9f54d5)
