@@ -71,10 +71,11 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 }
 ```
 
+![Raw](https://github.com/jackie12728/API/blob/main/Picture/Raw.png)
 ## 取得回傳資料
-* 這裡選擇 POST，按下 Send 送出，並取得回傳的數據
+* 按下 Send 送出，並取得回傳的數據
 
-![send]()
+![Send](https://github.com/jackie12728/API/blob/main/Picture/Send.png)
 
 * Status 狀態碼，表示 API 回應狀況，常見如下
 
