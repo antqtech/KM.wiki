@@ -17,7 +17,7 @@ API (Application Programming Interface) 是「應用程式介面」，定義多�
 
 簡單來說，API 就像傳遞要求的郵差，是串接兩端裝置或應用程式的橋樑。使用 API 能大幅減少開發成本，以AB兩端的資料拋接，一端提供資料輸入、另一端依據資料回傳結果，讓兩方技術人員「不必了解對方的技術與邏輯」，讓程式設計更便利。
 
-![API](https://github.com/jackie12728/jackie12728.github.io/blob/main/API.png)
+![API](https://github.com/jackie12728/API/blob/main/Picture/API.png)
 # 認識 REST API
 Representational State Transfer (REST) 是一種用於設計網路應用程式之間通信的架構風格。它是一種基於簡單的網路協議，通常使用 HTTP 協議，在客戶端和伺服器之間進行數據傳輸。
 
@@ -39,7 +39,7 @@ REST API 的關鍵特點包括：
 
 REST API 通常返回數據格式，如 JSON 或 XML ，這些格式易於解析和處理。
 # 請求方式
-![請求](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E8%AB%8B%E6%B1%82.png)
+![請求](https://github.com/jackie12728/API/blob/main/Picture/%E8%AB%8B%E6%B1%82%E6%96%B9%E5%BC%8F.png)
 
 請求方式是在使用 HTTP 協議時，客戶端（通常是瀏覽器、應用程式或其他服務）向伺服器發送請求時使用的不同方法。每種請求方式都對應著不同的操作，用於對伺服器上的資源進行不同的操作。較常用的是 GET 和 POST，以下是這些請求方式的詳細說明：
 
