@@ -72,7 +72,7 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 ```
 
 ![Raw](https://github.com/jackie12728/API/blob/main/Picture/Raw.png)
-## 取得回傳資料
+# 取得回傳資料
 * 按下 Send 送出，並取得回傳的數據，顯示在 Body
 
 ![Send](https://github.com/jackie12728/API/blob/main/Picture/Send2.png)
