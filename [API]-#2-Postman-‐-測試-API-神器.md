@@ -18,18 +18,21 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 # 安裝
 官方網站：[https://www.postman.com/downloads/](https://www.postman.com/downloads/)
 
-![Download Postman](https://github.com/jackie12728/jackie12728.github.io/blob/main/Download%20Postman.png)
+![Download Postman](https://github.com/jackie12728/API/blob/main/Picture/Download%20Postman.png)
 # 開始測試 API
+* Import 加入已經有的 json 檔，也可以不加，自行建立新的
+
+![Import](https://github.com/jackie12728/API/blob/main/Picture/Import.png)
+
 * Create new collection，取名為 Test（可以自訂）
 
-![Create new collection](https://github.com/jackie12728/jackie12728.github.io/blob/main/Create%20new%20collection.png)
+![Create new collection](https://github.com/jackie12728/API/blob/main/Picture/Create%20new%20collection.png)
 
-* 點選想要測試的 API
+* 點 + 建立新的請求，這裡請求方法用 POST 做示範
 
-![選取API](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E9%81%B8%E5%8F%96API.png)
+![New request](https://github.com/jackie12728/API/blob/main/Picture/New%20request.png)
 
-## 請求方法 - GET 和 POST 差異
-![請求](https://github.com/jackie12728/jackie12728.github.io/blob/main/%E8%AB%8B%E6%B1%82.png)
+* 請求方法 - GET 和 POST 差異
 
 由於上一篇有詳細介紹過，這裡說明常用的 GET 和 POST 的差異：
 
@@ -37,18 +40,41 @@ Postman 是一款用於測試和開發 API 的流行工具，它提供了直觀�
 | :---: | --- | --- | --- |
 | **GET** | 參數會用字串附加在 URL 的末尾 | 參數較少，受限於 URL 長度 | 參數顯示在 URL 上，容易被竊取 |
 | **POST** | 參數包含在請求內 | 參數較多，因為存放在請求中，不受 URL 長度限制 | 參數不會在 URL 上，較為安全 |
+
+![Post](https://github.com/jackie12728/API/blob/main/Picture/Post.png)
+
+* 建立 URL，伺服器網址/API 路徑，如果有之前建立過的請求會顯示在下面，可以直接點選使用
+
+![URL](https://github.com/jackie12728/API/blob/main/Picture/URL.png)
+
+* Params 是設置 URL 查詢字串參數的功能。URL 查詢字串在 URL 中以 ? 開頭，後面跟著一系列的鍵值對，通常用來查詢、排序或篩選
+
+![params](https://github.com/jackie12728/API/blob/main/Picture/Params.png)
+
+* Body 是用於設置請求主體的功能，用於向伺服器提交表單資料、JSON 或 XML 格式的資料
+
+這裡填寫在 raw 用 JSON 舉例
+
+![Body](https://github.com/jackie12728/API/blob/main/Picture/Body.png)
+
+在寫 JSON 前，需要去 Headers 設定，添加 Content-Type，設置值為 application/json，告訴伺服器我們正在傳遞 JSON 格式的資料
+
+![Headers](https://github.com/jackie12728/API/blob/main/Picture/Headers.png)
+
+回到 Body，輸入 JSON 格式的資料
+
+```JSON
+{
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "password": "securepassword"
+}
+```
+
 ## 取得回傳資料
 * 這裡選擇 POST，按下 Send 送出，並取得回傳的數據
 
-![send](https://github.com/jackie12728/jackie12728.github.io/blob/main/send.png)
-
-* Params 是要傳出去的參數
-
-![params](https://github.com/jackie12728/jackie12728.github.io/blob/main/params.png)
-
-* Body 是回應的資料
-
-![body](https://github.com/jackie12728/jackie12728.github.io/blob/main/body.png)
+![send]()
 
 * Status 狀態碼，表示 API 回應狀況，常見如下
 
