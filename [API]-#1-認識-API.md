@@ -35,8 +35,6 @@ REST API 的關鍵特點包括：
 
 5. 客戶端-伺服器分離: 客戶端和伺服器可以獨立地發展和修改，只要遵循相同的介面協議。
 
-6. 層次結構: REST API 可以使用層次結構來組織資源，使其更容易理解和導航。
-
 REST API 通常返回數據格式，如 JSON 或 XML ，這些格式易於解析和處理。
 # 請求方式
 ![請求](https://github.com/jackie12728/API/blob/main/Picture/%E8%AB%8B%E6%B1%82%E6%96%B9%E5%BC%8F.png)
