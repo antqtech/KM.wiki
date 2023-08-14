@@ -14,3 +14,9 @@ STEP1：建立API專案 <br/>
 ![螢幕擷取畫面 2023-08-14 162648](https://github.com/antqtech/KM/assets/106640769/f4ae90c4-64be-4722-91bd-ade2eb502b37)
 <br/>
 STEP2：
+
+# 資料庫連線
+
+專案右鍵-->加入-->新增資料夾-->命名：Models。 <br/>
+![螢幕擷取畫面 2023-08-14 163156](https://github.com/antqtech/KM/assets/106640769/27cd9ff3-bb1c-46c3-94bf-e137fd1c25a2)
+
