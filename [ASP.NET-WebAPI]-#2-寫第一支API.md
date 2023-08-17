@@ -1,7 +1,8 @@
 本篇重點
+* 環境布局
 * 建立Function
 
-# 建立Function
+# 環境布局
 
 STEP1：在controller頁面中，加上路徑宣告，代表這支API的網址路徑。 <br/>
 ```
@@ -32,3 +33,5 @@ public TestController(TestDbConext dbConext)
  }
 ```
 ![螢幕擷取畫面 2023-08-17 144926](https://github.com/antqtech/KM/assets/106640769/76ebedcd-5a08-4239-acd0-efe52079465e)
+
+# 建立Function
