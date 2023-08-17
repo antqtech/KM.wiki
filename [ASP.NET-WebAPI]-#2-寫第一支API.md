@@ -2,3 +2,23 @@
 * 建立Function
 
 # 建立Function
+
+STEP1：在controller頁面中，加上路徑宣告，代表這支API的網址路徑。 <br/>
+```
+ [Route("api/Test")]
+ [ApiController]
+```
+
+同時導入模型：
+```
+using API_Test.Models;
+using Execute_storedProcedure_DotnetCore.Models;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.OpenApi.Expressions;
+using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Data.SqlClient;
+```
+![螢幕擷取畫面 2023-08-17 133614](https://github.com/antqtech/KM/assets/106640769/a11d268f-e428-427e-8dcb-4631e0f504ef)
+
