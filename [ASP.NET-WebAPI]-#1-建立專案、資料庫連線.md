@@ -1,7 +1,6 @@
 本篇重點
 * 環境布局
 * 資料庫連線
-* 寫Function
 
 # 環境布局
 STEP1：建立API專案 <br/>
@@ -54,5 +53,3 @@ STEP4：在 asppsettings.json 中新增連線字串，修改資料庫帳號密�
 ```
 
 ![螢幕擷取畫面 2023-08-17 112215](https://github.com/antqtech/KM/assets/106640769/a73a8da5-e78b-4af6-9695-5aed40e02bfa)
-
-# 如何寫一個Function
