@@ -4,20 +4,34 @@
 
 # 環境布局
 STEP1：建立API專案 <br/>
-![螢幕擷取畫面 2023-08-14 160746](https://github.com/antqtech/KM/assets/106640769/a1ff4a03-778a-4fec-8b22-ee8e020de1e1)
-<br/>
+![螢幕擷取畫面 2023-08-14 160746](https://github.com/antqtech/KM/assets/106640769/a1ff4a03-778a-4fec-8b22-ee8e020de1e1) <br/>
+
 新增控制器：Controller按右鍵-->加入-->控制器-->TestController.cs. <br/>
 
-![螢幕擷取畫面 2023-08-14 162636](https://github.com/antqtech/KM/assets/106640769/232ba590-74dd-4b58-b31e-8ca05b3ac6e5)
+![螢幕擷取畫面 2023-08-14 162636](https://github.com/antqtech/KM/assets/106640769/232ba590-74dd-4b58-b31e-8ca05b3ac6e5) <br/>
 
-<br/>
+![螢幕擷取畫面 2023-08-14 162648](https://github.com/antqtech/KM/assets/106640769/f4ae90c4-64be-4722-91bd-ade2eb502b37) <br/>
 
-![螢幕擷取畫面 2023-08-14 162648](https://github.com/antqtech/KM/assets/106640769/f4ae90c4-64be-4722-91bd-ade2eb502b37)
-<br/>
-STEP2：
+![螢幕擷取畫面 2023-08-17 102334](https://github.com/antqtech/KM/assets/106640769/720720ad-2f50-487b-8ad9-54526d3378ed)<br/>
+名稱要以controller.cs結尾。 <br/>
+
+STEP2：安裝 Nuget 套件。 <br/>
+```
+Microsoft.EntityFrameworkCore
+Microsoft.EntityFrameworkCore.SqlServer
+Microsoft.EntityFrameworkCore.Tools
+```
+![螢幕擷取畫面 2023-08-17 103257](https://github.com/antqtech/KM/assets/106640769/4b00f424-52ef-45b8-ae12-cc6c7214fe00) <br/>
+![螢幕擷取畫面 2023-08-17 103337](https://github.com/antqtech/KM/assets/106640769/5885f6cc-61c1-4da1-be09-f174e872897e) <br/>
+
 
 # 資料庫連線
 
-專案右鍵-->加入-->新增資料夾-->命名：Models。 <br/>
-![螢幕擷取畫面 2023-08-14 163156](https://github.com/antqtech/KM/assets/106640769/27cd9ff3-bb1c-46c3-94bf-e137fd1c25a2)
+STEP1：專案右鍵-->加入-->新增資料夾-->命名：Models。 <br/>
+![螢幕擷取畫面 2023-08-14 163156](https://github.com/antqtech/KM/assets/106640769/27cd9ff3-bb1c-46c3-94bf-e137fd1c25a2) <br/>
 
+STEP2：加入三個類，並修改裡面的名稱。<br/>
+
+![螢幕擷取畫面 2023-08-17 105733](https://github.com/antqtech/KM/assets/106640769/7fc1aa17-8031-4cdb-88f1-417585fecb04) <br/>
+
+![螢幕擷取畫面 2023-08-17 105741](https://github.com/antqtech/KM/assets/106640769/9dd38e50-d727-424d-b738-07d18065ea61) <br/>
