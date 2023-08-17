@@ -31,7 +31,7 @@ STEP1：專案右鍵-->加入-->新增資料夾-->命名：Models。 <br/>
 ![螢幕擷取畫面 2023-08-14 163156](https://github.com/antqtech/KM/assets/106640769/27cd9ff3-bb1c-46c3-94bf-e137fd1c25a2) <br/>
 
 STEP2：加入三個類，並修改裡面的名稱。<br/>
-
+ASP.NET/API相關程式碼
 ![螢幕擷取畫面 2023-08-17 105733](https://github.com/antqtech/KM/assets/106640769/7fc1aa17-8031-4cdb-88f1-417585fecb04) <br/>
 
 ![螢幕擷取畫面 2023-08-17 105741](https://github.com/antqtech/KM/assets/106640769/9dd38e50-d727-424d-b738-07d18065ea61) <br/>
