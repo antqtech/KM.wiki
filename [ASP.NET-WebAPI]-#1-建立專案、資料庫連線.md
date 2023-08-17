@@ -37,3 +37,20 @@ Models 右鍵 --> 加入 -->現有項目。 <br/>
 ![螢幕擷取畫面 2023-08-17 105733](https://github.com/antqtech/KM/assets/106640769/7fc1aa17-8031-4cdb-88f1-417585fecb04) <br/>
 
 ![螢幕擷取畫面 2023-08-17 105741](https://github.com/antqtech/KM/assets/106640769/9dd38e50-d727-424d-b738-07d18065ea61) <br/>
+
+STEP3：在Program.cs檔案中新增一行程式碼。 <br/>
+```
+builder.Services.AddDbContext<TestDbConext>(cnn => cnn.UseSqlServer(builder.Configuration.GetConnectionString("sqlconnect")));
+```
+
+![螢幕擷取畫面 2023-08-17 111900](https://github.com/antqtech/KM/assets/106640769/cff522ee-049f-45fb-8523-417abc3da885)
+
+STEP4：在 asppsettings.json 中新增連線字串，修改資料庫帳號密碼。 <br/>
+```
+ "ConnectionStrings": {
+    "sqlconnect": "Server=localhost;Database=Woodball;uid=xxxxxx;pwd=xxxxxx;Trusted_Connection=True;TrustServerCertificate=true;MultipleActiveResultSets=true;"
+  },
+```
+
+![螢幕擷取畫面 2023-08-17 112215](https://github.com/antqtech/KM/assets/106640769/a73a8da5-e78b-4af6-9695-5aed40e02bfa)
+
