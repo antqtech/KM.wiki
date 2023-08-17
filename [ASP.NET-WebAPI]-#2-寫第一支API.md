@@ -35,3 +35,14 @@ public TestController(TestDbConext dbConext)
 ![螢幕擷取畫面 2023-08-17 144926](https://github.com/antqtech/KM/assets/106640769/76ebedcd-5a08-4239-acd0-efe52079465e)
 
 # 建立Function
+以下是範例架構，我們會在Fuction最前方加上錯誤控制，'SelTest'是該支API路徑的宣告，到時候的網址會呈現 api/Test/SelTest。<br/>
+```
+[HttpPost("SelTest")]
+[ProducesResponseType(StatusCodes.Status200OK)]
+[ProducesResponseType(StatusCodes.Status400BadRequest)]
+[ProducesResponseType(StatusCodes.Status404NotFound)]
+public ActionResult SelTest()
+{
+  //事件程式碼
+}
+```
