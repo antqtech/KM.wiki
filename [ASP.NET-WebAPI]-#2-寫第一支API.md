@@ -155,3 +155,6 @@ else //若沒有查出資料，執行以下程式
 };
 ```
 ![螢幕擷取畫面 2023-08-18 143823](https://github.com/antqtech/KM/assets/106640769/ae08fc3d-bb05-4125-8f18-15f7544516c7)
+
+![螢幕擷取畫面 2023-08-18 144115](https://github.com/antqtech/KM/assets/106640769/015d272b-50c4-49a5-ad1a-d05811c242e7)
+
