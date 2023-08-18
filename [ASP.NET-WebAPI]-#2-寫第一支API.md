@@ -83,8 +83,14 @@ GO
 ![螢幕擷取畫面 2023-08-18 113626](https://github.com/antqtech/KM/assets/106640769/cbf7962e-7ec6-4dd7-881e-cac41e350c12)
 
 STEP3：完成後到 DBData.cs、ClassBaseDB.cs 中去定義資料型態。 <br/>
-該 Class 會涵蓋從資料庫撈出來的所有資料，所以查出了幾個欄位，就要定義幾個參數。
 
+ClassBaseDB.cs ：
+```
+public virtual DbSet<Field> Field { get; set; }
+```
+宣告一個清單<Field>，把從資料庫撈出來的資料丟進清單中。
+ 
+![螢幕擷取畫面 2023-08-18 114629](https://github.com/antqtech/KM/assets/106640769/e8b7a534-57a3-4bb6-849b-2a2d8c16e837)　<br/>
 
 DBData.cs：
 ```
@@ -96,12 +102,9 @@ public class Field
    public int FType { get; set; }
   }
 ```
+在清單<Field>裡面，再去宣告撈出來的資料型態。從資料庫查出了幾個欄位，就要定義幾個參數。
+
 ![螢幕擷取畫面 2023-08-18 114146](https://github.com/antqtech/KM/assets/106640769/d63f4cf8-5b51-4a15-9e98-2dc9e60dbb72)　<br/>
 
-ClassBaseDB.cs ：
-```
-public virtual DbSet<Field> Field { get; set; }
-```
-![螢幕擷取畫面 2023-08-18 114629](https://github.com/antqtech/KM/assets/106640769/e8b7a534-57a3-4bb6-849b-2a2d8c16e837)　<br/>
 
 > 紅色方框中的名稱是相互對應的。
