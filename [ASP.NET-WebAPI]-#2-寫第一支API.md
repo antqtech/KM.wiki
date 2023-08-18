@@ -108,5 +108,50 @@ public class Field
 
 > 紅色方框中的名稱是相互對應的。
 
-STEP4：撰寫程式邏輯。 <br/>
+STEP4：在 ResData.cs 定義回傳給前端的值。 <br/>
+```
+ public class ResData  //回傳一般訊息
+ {
+     public string State { get; set; }
+     public string Msg { get; set; }
+ }
 
+ public class Res_Field  //回傳球場資訊
+ {
+     public string State { get; set; }
+     public List<Field> Data { get; set; }
+ }
+```
+> ResData：包含兩個回傳值 State (Ok/Err)、Msg (訊息)。<br/>
+Res_Field：包含兩個回傳值 State (Ok/Err)、Data (球場的資訊)。 <br/>
+要注意 Data 的型態是清單，可以將從資料庫撈出來的資料丟進清單中回傳給前端。
+
+
+![螢幕擷取畫面 2023-08-18 135354](https://github.com/antqtech/KM/assets/106640769/be39272c-9af3-479f-9e2c-b5d195c360e3)
+
+STEP5：撰寫後端程式。 <br/>
+```
+//執行預存程序，並將資料丟進<Field>中
+List<Field> FieldData = _dbcontext.Field.FromSqlRaw("EXEC usp_Sel_SField").ToList();
+
+//若有查出資料，執行以下程式
+if (FieldData.Count != 0) 
+{
+   //宣告回傳欄位的清單
+   List<Res_Field> Res; 
+   Res = new List<Res_Field>{
+   new Res_Field {State="OK",Data=FieldData}
+   };
+   return Ok(Res);
+}
+else //若沒有查出資料，執行以下程式
+{
+   //宣告回傳欄位的清單
+   List<ResData> Res; 
+   Res = new List<ResData>{
+   new ResData {State="Err",Msg="查無球場資料！"}
+   };
+   return NotFound(Res);
+};
+```
+![螢幕擷取畫面 2023-08-18 143823](https://github.com/antqtech/KM/assets/106640769/ae08fc3d-bb05-4125-8f18-15f7544516c7)
