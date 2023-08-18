@@ -56,14 +56,43 @@ return Ok();
 # 範例演示
 現在直接透過小範例跟大家介紹。
 
-首先在MSSQL中建立一張球場資料表，欄位有：FID(編號)、FName(名稱)、FIntroduce(介紹)、Fairways(道數)、FType(類型)、TID(球隊編號)。 <br/>
+STEP1：首先在MSSQL中建立一張球場資料表，欄位有：FID(編號)、FName(名稱)、FIntroduce(介紹)、Fairways(道數)、FType(類型)、TID(球隊編號)。 <br/>
 
 ![螢幕擷取畫面 2023-08-18 100900](https://github.com/antqtech/KM/assets/106640769/b5e13cd4-4545-437a-8549-fabd26358499)
 
-接著將預存程序加入到資料庫專案中。 <br/>
+STEP2：接著將預存程序加入到資料庫專案中。 <br/>
 
 加入的方式請參考這篇文章：
 [[ASP.NET] #4 SQL預存程序連線方法](https://github.com/antqtech/KM/wiki/%5BASP.NET%5D-%234-SQL%E9%A0%90%E5%AD%98%E7%A8%8B%E5%BA%8F%E9%80%A3%E7%B7%9A%E6%96%B9%E6%B3%95)
 
 ![螢幕擷取畫面 2023-08-18 105132](https://github.com/antqtech/KM/assets/106640769/4f275991-70c6-4194-900b-6a5398efd11b)
 
+將指令改寫為以下範例，並將檔名改成 usp_Sel_SField.sql。 <br/>
+
+```
+CREATE Procedure usp_Sel_SField
+
+AS
+SELECT FName, FID, FType FROM Field
+GO
+```
+> 從 Field 中查出 FName, FID, FType。
+
+![螢幕擷取畫面 2023-08-18 113626](https://github.com/antqtech/KM/assets/106640769/cbf7962e-7ec6-4dd7-881e-cac41e350c12)
+
+STEP3：完成後就到 DBData.cs、ClassBaseDB.cs 中去定義資料型態。 <br/>
+
+該 Class 會涵蓋從資料庫撈出來的所有資料，所以查出了幾個欄位，就要定義幾個參數。
+```
+public class Field
+ {
+   [Key]
+   public string FID { get; set; }
+   public string FName { get; set; }
+   public int FType { get; set; }
+  }
+```
+![螢幕擷取畫面 2023-08-18 114146](https://github.com/antqtech/KM/assets/106640769/653986c8-6ac2-4e25-b8e9-67d680e93114) <br/>
+
+
+STEP4：
