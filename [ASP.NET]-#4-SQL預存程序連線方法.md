@@ -13,7 +13,7 @@ DB_xxx (右鍵) --> 加入 --> 現有項目 --> 現有的SQL檔案。
 
 基本上，指令與在資料庫下的指令是相同的，只是會需要將參數傳入。
 
-檔案在這：https://github.com/antqtech/KM/tree/main/ASP.NET/ASP.NET%E5%A5%97%E4%BB%B6
+檔案在這：[usp_Sel_SPlayer1.sql](https://github.com/antqtech/KM/tree/main/ASP.NET/ASP.NET%E5%A5%97%E4%BB%B6)
 
 1. 新增語法
 ```
