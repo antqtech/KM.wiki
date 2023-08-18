@@ -106,5 +106,7 @@ public class Field
 
 ![螢幕擷取畫面 2023-08-18 114146](https://github.com/antqtech/KM/assets/106640769/d63f4cf8-5b51-4a15-9e98-2dc9e60dbb72)　<br/>
 
-
 > 紅色方框中的名稱是相互對應的。
+
+STEP4：撰寫程式邏輯。 <br/>
+
