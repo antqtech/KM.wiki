@@ -58,3 +58,4 @@ STEP5：在方案底下加入資料庫專案。方案(右鍵)-->加入-->新增�
 
 ![螢幕擷取畫面 2023-08-18 101847](https://github.com/antqtech/KM/assets/106640769/5897631a-9b98-4188-b11c-d3bac0bf5d08)
 
+其餘設定屬性的步驟請參考：[[ASP.NET] #3 建立資料庫專案](https://github.com/antqtech/KM/wiki/%5BASP.NET%5D-%233-%E5%BB%BA%E7%AB%8B%E8%B3%87%E6%96%99%E5%BA%AB%E5%B0%88%E6%A1%88%E2%80%8B)
