@@ -167,3 +167,8 @@ STEP6：最後一步就是按執行。
 
 點開「Excute」。<br/>
 > 這支API沒有傳任何參數進去，所以顯示'No parameters'。如果碰到需要傳參數的話，在'Parameters'底下會有欄位可以輸入。
+
+***
+
+成功執行後回傳的值會長這樣：<br/>
+![螢幕擷取畫面 2023-08-18 144810](https://github.com/antqtech/KM/assets/106640769/7bd448b2-8593-4431-8f0a-1200fdf0ec34)
