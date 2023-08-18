@@ -1,6 +1,7 @@
 本篇重點
 * 環境布局
 * 建立Function
+* 小範例
 
 # 環境布局
 
@@ -52,4 +53,11 @@ return Ok();
 ```
 ![螢幕擷取畫面 2023-08-17 155009](https://github.com/antqtech/KM/assets/106640769/8c6586b5-953e-489b-b7b0-230e197fd378)
 
+# 範例演示
+現在直接透過小範例跟大家介紹。
 
+首先在MSSQL中建立一張球場資料表，欄位有：FID(編號)、FName(名稱)、FIntroduce(介紹)、Fairways(道數)、FType(類型)、TID(球隊編號)。 <br/>
+
+![螢幕擷取畫面 2023-08-18 100900](https://github.com/antqtech/KM/assets/106640769/b5e13cd4-4545-437a-8549-fabd26358499)
+
+接著將預存程序加入
