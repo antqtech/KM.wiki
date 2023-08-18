@@ -53,8 +53,10 @@ return Ok();
 ```
 ![螢幕擷取畫面 2023-08-17 155009](https://github.com/antqtech/KM/assets/106640769/8c6586b5-953e-489b-b7b0-230e197fd378)
 
+> 如果有參數傳進來，就會放在SelTest()括號中。
+
 # 範例演示
-現在直接透過小範例跟大家介紹。
+現在直接透過小範例跟大家介紹。這是一支查詢球場資料的API。 <br/>
 
 STEP1：首先在MSSQL中建立一張球場資料表，欄位有：FID(編號)、FName(名稱)、FIntroduce(介紹)、Fairways(道數)、FType(類型)、TID(球隊編號)。 <br/>
 
@@ -80,9 +82,11 @@ GO
 
 ![螢幕擷取畫面 2023-08-18 113626](https://github.com/antqtech/KM/assets/106640769/cbf7962e-7ec6-4dd7-881e-cac41e350c12)
 
-STEP3：完成後就到 DBData.cs、ClassBaseDB.cs 中去定義資料型態。 <br/>
-
+STEP3：完成後到 DBData.cs、ClassBaseDB.cs 中去定義資料型態。 <br/>
 該 Class 會涵蓋從資料庫撈出來的所有資料，所以查出了幾個欄位，就要定義幾個參數。
+
+
+DBData.cs：
 ```
 public class Field
  {
@@ -92,7 +96,12 @@ public class Field
    public int FType { get; set; }
   }
 ```
-![螢幕擷取畫面 2023-08-18 114146](https://github.com/antqtech/KM/assets/106640769/653986c8-6ac2-4e25-b8e9-67d680e93114) <br/>
+![螢幕擷取畫面 2023-08-18 114146](https://github.com/antqtech/KM/assets/106640769/d63f4cf8-5b51-4a15-9e98-2dc9e60dbb72)　<br/>
 
+ClassBaseDB.cs ：
+```
+public virtual DbSet<Field> Field { get; set; }
+```
+![螢幕擷取畫面 2023-08-18 114629](https://github.com/antqtech/KM/assets/106640769/e8b7a534-57a3-4bb6-849b-2a2d8c16e837)　<br/>
 
-STEP4：
+> 紅色方框中的名稱是相互對應的。
