@@ -38,6 +38,8 @@ Models 右鍵 --> 加入 -->現有項目。 <br/>
 
 ![螢幕擷取畫面 2023-08-17 105741](https://github.com/antqtech/KM/assets/106640769/9dd38e50-d727-424d-b738-07d18065ea61) <br/>
 
+> ResData.cs 用來定義回傳給前端的值; ClassBaseDB.cs、DBData.cs 則是用來定義從資料庫撈出來的資料型態。 <br/>
+
 STEP3：在Program.cs檔案中新增一行程式碼。 <br/>
 ```
 builder.Services.AddDbContext<TestDbConext>(cnn => cnn.UseSqlServer(builder.Configuration.GetConnectionString("sqlconnect")));
