@@ -53,3 +53,8 @@ STEP4：在 asppsettings.json 中新增連線字串，修改資料庫帳號密�
 ```
 
 ![螢幕擷取畫面 2023-08-17 112215](https://github.com/antqtech/KM/assets/106640769/a73a8da5-e78b-4af6-9695-5aed40e02bfa)
+
+STEP5：在方案底下加入資料庫專案。方案(右鍵)-->加入-->新增專案。 <br/>
+
+![螢幕擷取畫面 2023-08-18 101847](https://github.com/antqtech/KM/assets/106640769/5897631a-9b98-4188-b11c-d3bac0bf5d08)
+
