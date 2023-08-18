@@ -156,5 +156,14 @@ else //若沒有查出資料，執行以下程式
 ```
 ![螢幕擷取畫面 2023-08-18 143823](https://github.com/antqtech/KM/assets/106640769/ae08fc3d-bb05-4125-8f18-15f7544516c7)
 
-![螢幕擷取畫面 2023-08-18 144115](https://github.com/antqtech/KM/assets/106640769/015d272b-50c4-49a5-ad1a-d05811c242e7)
+STEP6：最後一步就是按執行。
+按完後會出現底下的畫面，讓開發人員能夠做測試，而實際上的API是沒有介面的。 <br/>
 
+![螢幕擷取畫面 2023-08-18 144301](https://github.com/antqtech/KM/assets/106640769/cd2d981b-7231-4676-a853-67f3bfb50ba5)
+
+點開「Try it out」。<br/>
+
+![螢幕擷取畫面 2023-08-18 144310](https://github.com/antqtech/KM/assets/106640769/76811c01-7269-4d87-a75a-a93ca978c4a2)
+
+點開「Excute」。<br/>
+> 這支API沒有傳任何參數進去，所以顯示'No parameters'。如果碰到需要傳參數的話，在'Parameters'底下會有欄位可以輸入。
