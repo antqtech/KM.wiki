@@ -60,7 +60,7 @@ var xmlFilename = $"{Assembly.GetExecutingAssembly().GetName().Name}.xml";
 options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFilename));
 ```
 
-然後在下面要加上
+然後在下面一堆app.的地方要加上
 
 ```csharp
             // Configure the HTTP request pipeline.
