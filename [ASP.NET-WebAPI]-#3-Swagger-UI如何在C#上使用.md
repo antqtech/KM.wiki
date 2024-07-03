@@ -60,6 +60,22 @@ var xmlFilename = $"{Assembly.GetExecutingAssembly().GetName().Name}.xml";
 options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFilename));
 ```
 
+然後在下面要加上
+
+```csharp
+            // Configure the HTTP request pipeline.
+            //if (app.Environment.IsDevelopment())
+            //{
+            //    app.UseSwagger();
+            //    app.UseSwaggerUI();
+            //}
+
+            app.UseSwagger();
+            app.UseSwaggerUI();
+```
+
+註解的部分是在開發環境的時候用的
+
 ## 專案檔
 
 在專案檔點右鍵編輯專案檔
@@ -205,8 +221,8 @@ path則是依據XML檔案的結構，name的名稱是對應的。
 
 ## 參考
 
-[[開始使用 Swashbuckle 及 ASP.NET Core | Microsoft Learn](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)
+[[[開始使用 Swashbuckle 及 ASP.NET Core | Microsoft Learn](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)
 
-[[簡介 - Training | Microsoft Learn](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)
+[[[簡介 - Training | Microsoft Learn](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)
 
-[[XML 文件 - F# | Microsoft Learn](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)
+[[[XML 文件 - F# | Microsoft Learn](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)
