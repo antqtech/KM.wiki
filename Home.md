@@ -1,30 +1,5 @@
 歡迎來到安特庫學習平台，這裡會整理資訊科技應用相關知識，夥伴們一起研發新技術、共同成長。
 
-**[前端](#前端)** <br/>
-* [Vue.js](#Vuejs)
-* [Javascript/TypeScript](#JavascriptTypeScript)
-* [HTML](#HTML)
-
-**[後端](#後端)** <br/>
-* [API](#API)
-* [ASP.NET](#ASPNET)
-* [ASP.NET Web API](#aspnet-web-api)
-* [ASP.NET WebForm](#ASPNET-WebForm)
-
-**[資料庫](#資料庫)** <br/>
-* [MSSQL](#MSSQL)
-
-**[版本控制](#版本控制)** <br/>
-* [Git](#Git)
-
-**[聊天機器人](#聊天機器人)** <br/>
-
-**[影像製作](#影像製作)** <br/>
-
-**[其他](#其他)** <br/>
-* [網路檔案系統](#網路檔案系統)
-
-
 # 前端
 
 ## Vue.js
