@@ -57,6 +57,8 @@
 
 [[C#] #1 認識介面（interface）](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%231-%E8%AA%8D%E8%AD%98%E4%BB%8B%E9%9D%A2%EF%BC%88interface%EF%BC%89) <br/>
 [[C#] #2 工廠模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%232-%E5%B7%A5%E5%BB%A0%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
+[[C#] #3 策略模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%233-%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
+[[C#] #4 依賴注入與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%234-%E4%BE%9D%E8%B3%B4%E6%B3%A8%E5%85%A5%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
 
 # 資料庫
 
