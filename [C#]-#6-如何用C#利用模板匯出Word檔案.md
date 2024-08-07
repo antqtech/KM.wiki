@@ -61,3 +61,8 @@ public string EditingWordDocument(ReqPerson ReqPerson)
 ```
 
 記得要加入 “using Microsoft.Office.Interop.Word;
+
+
+***
+我只是把我以前寫的文章翻譯成中文
+[Source1-Medium](https://medium.com/p/995240cbfddf)
