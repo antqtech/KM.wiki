@@ -1,7 +1,7 @@
 AppSettings.json 和 Program.cs 是每個專案一開始自動生成的檔案。
 
 # AppSettings.json
-AppSettings.json 是一個 JSON 格式的檔案，通常用來存放應用程式的設定資訊，如資料庫連線字串、全域變數等多種資訊。
+AppSettings.json 是一個 JSON 格式的檔案，通常用來存放設定的地方，如資料庫連線字串
 
 注意：可以透過 `Microsoft.Extensions.Configuration` 命名空間從應用程式中存取這些設定。
 
@@ -161,28 +161,30 @@ namespace Stanec_API
     }
 }
 ```
-![aspnetwebapi-3-2](https://github.com/user-attachments/assets/6cd2b139-cbb9-478a-ae9d-694e64db112a)
+![aspnetwebapi-3-2](https://github.com/user-attachments/assets/4adca554-7086-43b7-9002-1582a21c1952)
+
 
 ### 1. Main 方法與 WebApplication 建構器
-這部分初始化了 web 應用程式建構器並將必要的服務加入到容器中。我們還利用 `appsettings.json` 中的資料連接到資料庫。
+這部分初始化了 web 應用程式建構, 我們還利用 `appsettings.json` 中的資料連接到資料庫。
 
 ### 2. Swagger 配置
-這部分配置了 Swagger 以用於 API 文件生成，並增加了 JWT 授權支援。在這部分中，我們還為 API 添加了註釋。
+這部分生辰了 Swagger 以用於 API 文件生成，並增加了 JWT 支援。在這部分中，我們還為 API 添加了註釋。
 
 ### 3. CORS 配置
-這部分配置了跨來源資源共享（CORS Cross-Origin Resource Sharing），允許來自任何來源的請求。
+設定這個web應用程式的請求來源， 叫做Cross-Origin Resource Sharing
 
 ### 4. 服務註冊
 這部分將各種服務註冊到依賴注入（DI dependency injection）容器中。
 
 ### 5. 應用程式建構與目錄設置
-這部分建構了應用程式並設置了靜態檔案的目錄。
+在web應用程式建立了資料夾， 會去放靜態檔案
 
 ### 6. 靜態檔案配置
-這部分配置了應用程式，以從指定目錄中提供靜態檔案。
+設定預設的靜態檔案地方
 
-### 7. HTTP 請求管道配置
-這部分配置了處理 HTTP 請求的中介軟體。
+### 7. 其他
+執行其他的必要的功能
+
 
 ## 簡化版的頂層語句 (Top Level Statements)
 （預設的 Program.cs）
@@ -214,3 +216,6 @@ app.MapControllers();
 
 app.Run();
 ```
+
+### References
+[1] https://learn.microsoft.com/en-us/aspnet/core/fundamentals/static-files?view=aspnetcore-8.0
