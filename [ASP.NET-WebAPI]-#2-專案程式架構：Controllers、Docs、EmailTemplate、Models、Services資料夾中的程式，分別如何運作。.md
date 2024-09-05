@@ -2,7 +2,7 @@
 以下會解釋Controllers、Docs、EmailTemplate、Models、Services資料夾中的程式，分別如何運作
 
 # 1. Controllers 資料夾
-名字來源於 Control (控制)， Controllers (控制器) 是 Web API 的核心組件，負責處理 HTTP 請求並返回 HTTP 回應。每個控制器通常代表一組相關的 API 行為，例如處理與使用者相關的請求。一個Controllers 裡面會有很多個API。每個API對應一個 HTTP 動詞（如 GET、POST、PUT、DELETE）並處理具體的業務邏輯。控制器會根據路由和請求的內容，選擇對應的方法來處理請求，然後返回結果（通常為 JSON 格式）。
+名字來源於 Control (控制)， Controllers (控制器) 是 Web API 的核心組件，負責處理 HTTP 請求並返回 HTTP 回應。每個控制器地下會有一組相關的 API ，每個API對應一個 HTTP 動詞（如 GET、POST、PUT、DELETE）並處理邏輯， 以及迴圈一個東西。
 
 **常用命名**    
 平常關於使用者賬號會做成一個Controllers, 名叫 AccountControllers. 
@@ -33,7 +33,7 @@
 <br/>
 
 # 3. EmailTemplate 資料夾
-此資料夾通常存放郵件範本（如 HTML 或文本格式的郵件內容）。這些範本可以被應用程式用來動態生成郵件，例如註冊確認、密碼重設等。關於寄送Email 的程式不在這邊， 會在Service中被解釋。
+此資料夾通常存放郵件範本（如 HTML 或文本格式的郵件內容）。這些範本可以被程式用來動態生成郵件，例如註冊確認、密碼重設等。關於寄送Email 的程式不在這邊， 會在Service中被解釋。
 ![emailtemplate-part-1](https://github.com/user-attachments/assets/104164eb-682e-46f8-9a83-78f35631d607)
 Code 會在寄送Email的時候被代替
 
@@ -71,9 +71,9 @@ Public virtual DbSet<User1> User { get; set; } 我们可以从数据库中获取
 <br/>
 
 # 5. Services 資料夾
-Services 資料夾裡面主要有Interfaces 跟 Services. Services 主要提供一種抽象層，定義類別應該實現的行為，並提供靈活的、多態的設計，使代碼更加模塊化、可擴展和易於維護。
+Services 資料夾裡面主要有Interfaces 跟 Services. Services 主要提供一種抽象層，使代碼更加模塊化、可擴展和易於維護。
 <br/>
- 控制器通常會依賴服務來處理具體的業務邏輯，這種模式有助於將業務邏輯從控制器中分離出來，使控制器的程式碼更簡潔，易於測試。服務類別通常會被設計為依賴注入（Dependency Injection），以便在控制器或其他服務中輕鬆使用。
+ 依賴注入（Dependency Injection）是一種把某種功能/服務注入到主要程式裡面， 簡單來說是把一些功能/服務寫在別的檔案裡面。 這樣子有助於讓程式碼更簡潔，易於測試
 
 ```
 // ClassBaseDB
