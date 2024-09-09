@@ -184,7 +184,7 @@ foreach (CultureInfo ci in CultureInfo.GetCultures(CultureTypes.AllCultures))
 }
 ```
 
-# 時間間隔計算
+## 時間間隔計算
 時間間隔計算是用 `TimeSpan` 變數來進行計算的。
 
 範例:
