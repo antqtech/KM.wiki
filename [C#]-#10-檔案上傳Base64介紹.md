@@ -16,7 +16,8 @@ Base64表格：
 幾十年前，大多數電腦仍然使用ASCII編碼。如果你不熟悉ASCII，你可以在[2]上了解更多。
 每個ASCII字元都可以表示為十進位值。這裡顯示了ASCII表格：
 
-![csharp-10-2](https://github.com/user-attachments/assets/8b5abe0d-11fb-4131-b1a8-c7fb669e3e5e)
+![csharp-10-2](https://github.com/user-attachments/assets/5d456c87-e874-4646-8d02-888a2e3865cb)
+
 
 資料來源：[[3]](https://simple.m.wikipedia.org/wiki/File:ASCII-Table-wide.svg)
 
@@ -136,9 +137,9 @@ Base64表格：
 ```
 
 References:
-[1][ https://www.youtube.com/watch?v=8qkxeZmKmOY&t=97s&ab_channel=ConnorAshcroft](https://www.youtube.com/watch?v=8qkxeZmKmOY&t=97s&ab_channel=ConnorAshcroft)
-[2][ https://en.wikipedia.org/wiki/ASCII](https://en.wikipedia.org/wiki/ASCII)
-[3][ https://simple.m.wikipedia.org/wiki/File:ASCII-Table-wide.svg](https://simple.m.wikipedia.org/wiki/File:ASCII-Table-wide.svg)
-[4][ https://www.debugpoint.com/bash-base64-encode-decode/](https://www.debugpoint.com/bash-base64-encode-decode/)
-[5][ https://base64.guru/converter/encode/image](https://base64.guru/converter/encode/image)
+- [1][ https://www.youtube.com/watch?v=8qkxeZmKmOY&t=97s&ab_channel=ConnorAshcroft](https://www.youtube.com/watch?v=8qkxeZmKmOY&t=97s&ab_channel=ConnorAshcroft)
+- [2][ https://en.wikipedia.org/wiki/ASCII](https://en.wikipedia.org/wiki/ASCII)
+- [3][ https://simple.m.wikipedia.org/wiki/File:ASCII-Table-wide.svg](https://simple.m.wikipedia.org/wiki/File:ASCII-Table-wide.svg)
+- [4][ https://www.debugpoint.com/bash-base64-encode-decode/](https://www.debugpoint.com/bash-base64-encode-decode/)
+- [5][ https://base64.guru/converter/encode/image](https://base64.guru/converter/encode/image)
 
