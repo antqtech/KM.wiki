@@ -42,7 +42,6 @@
 
 [[ASP.NET WebAPI] #1 建立專案、資料庫連線](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%231-%E5%BB%BA%E7%AB%8B%E5%B0%88%E6%A1%88%E3%80%81%E8%B3%87%E6%96%99%E5%BA%AB%E9%80%A3%E7%B7%9A) <br/>
 [[ASP.NET WebAPI] #2 專案程式架構](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%232-%E5%B0%88%E6%A1%88%E7%A8%8B%E5%BC%8F%E6%9E%B6%E6%A7%8B%EF%BC%9AControllers%E3%80%81Docs%E3%80%81EmailTemplate%E3%80%81Models%E3%80%81Services%E8%B3%87%E6%96%99%E5%A4%BE%E4%B8%AD%E7%9A%84%E7%A8%8B%E5%BC%8F%EF%BC%8C%E5%88%86%E5%88%A5%E5%A6%82%E4%BD%95%E9%81%8B%E4%BD%9C%E3%80%82) <br/>
-[[ASP.NET WebAPI] #2 寫第一支API](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%232-%E5%AF%AB%E7%AC%AC%E4%B8%80%E6%94%AFAPI) <br/>
 [[ASP.NET WebAPI] #3 資料庫連線字串與環境設定](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%233-%E8%B3%87%E6%96%99%E5%BA%AB%E9%80%A3%E7%B7%9A%E5%AD%97%E4%B8%B2%E8%88%87%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A%EF%BC%9Aappsettings.json%E3%80%81Program.cs) <br/>
 [[ASP.NET WebAPI] #4 寫第一支API](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%234-%E5%AF%AB%E7%AC%AC%E4%B8%80%E6%94%AFAPI) <br/>
 [[ASP.NET WebAPI] #5 Swagger UI如何在C#上使用](https://github.com/antqtech/KM/wiki/%5BASP.NET-WebAPI%5D-%235-Swagger-UI%E5%A6%82%E4%BD%95%E5%9C%A8C%23%E4%B8%8A%E4%BD%BF%E7%94%A8) <br/>
@@ -65,11 +64,11 @@
 [[C#] #1 常用變數介紹](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%231-%E5%B8%B8%E7%94%A8%E8%AE%8A%E6%95%B8%E4%BB%8B%E7%B4%B9%EF%BC%9Aint%E3%80%81float%E3%80%81string%E3%80%81List%E3%80%81List-int-%E3%80%81List-string-%E3%80%81DateTime%EF%BC%8C%E6%99%82%E9%96%93%E6%A0%BC%E5%BC%8F%E8%BD%89%E6%8F%9B%E3%80%81%E6%99%82%E9%96%93%E9%96%93%E9%9A%94%E8%A8%88%E7%AE%97%E3%80%81%E5%9B%9E%E5%82%B3json%E6%A0%BC%E5%BC%8F%E7%AF%84%E4%BE%8B%EF%BC%8C%E7%8F%BE%E5%9C%A8%E6%99%82%E9%96%93%E8%BD%89Timestamp%E3%80%81Timestamp%E8%BD%89%E6%99%82%E9%96%93%E3%80%82) <br/>
 [[C#] #2 條件式語句基本介紹、範例](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%232-%E6%A2%9D%E4%BB%B6%E5%BC%8F%E8%AA%9E%E5%8F%A5%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9%E3%80%81%E7%AF%84%E4%BE%8B) <br/>
 [[C#] #3 迴圈語句基本介紹、範例](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%233-%E8%BF%B4%E5%9C%88%E8%AA%9E%E5%8F%A5%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9%E3%80%81%E7%AF%84%E4%BE%8B) <br/>
-[[C#] #4 認識介面（interface）](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%231-%E8%AA%8D%E8%AD%98%E4%BB%8B%E9%9D%A2%EF%BC%88interface%EF%BC%89) <br/>
-[[C#] #5 工廠模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%232-%E5%B7%A5%E5%BB%A0%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
-[[C#] #6 策略模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%233-%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
-[[C#] #7 依賴注入與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%234-%E4%BE%9D%E8%B3%B4%E6%B3%A8%E5%85%A5%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
-[[C#] #8 介面在專案中的實際應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%235-%E4%BB%8B%E9%9D%A2%E5%9C%A8%E5%B0%88%E6%A1%88%E4%B8%AD%E7%9A%84%E5%AF%A6%E9%9A%9B%E6%87%89%E7%94%A8) <br/>
+[[C#] #4 認識介面（interface）](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%234-%E8%AA%8D%E8%AD%98%E4%BB%8B%E9%9D%A2%EF%BC%88interface%EF%BC%89) <br/>
+[[C#] #5 工廠模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%235-%E5%B7%A5%E5%BB%A0%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
+[[C#] #6 策略模式與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%236-%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
+[[C#] #7 依賴注入與介面在C#中的應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%237-%E4%BE%9D%E8%B3%B4%E6%B3%A8%E5%85%A5%E8%88%87%E4%BB%8B%E9%9D%A2%E5%9C%A8C%23%E4%B8%AD%E7%9A%84%E6%87%89%E7%94%A8) <br/>
+[[C#] #8 介面在專案中的實際應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%238-%E4%BB%8B%E9%9D%A2%E5%9C%A8%E5%B0%88%E6%A1%88%E4%B8%AD%E7%9A%84%E5%AF%A6%E9%9A%9B%E6%87%89%E7%94%A8) <br/>
 [[C#] #9 如何用C#利用模板匯出Word檔案](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%239-%E5%A6%82%E4%BD%95%E7%94%A8C%23%E5%88%A9%E7%94%A8%E6%A8%A1%E6%9D%BF%E5%8C%AF%E5%87%BAWord%E6%AA%94%E6%A1%88) <br/>
 [[C#] #10 檔案上傳Base64介紹](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2310-%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3Base64%E4%BB%8B%E7%B4%B9) <br/>
 
