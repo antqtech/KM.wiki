@@ -36,14 +36,14 @@
 
 **直接存明文相當於在大街上裸奔。**
 
-### C# Bcrypt 實作
+### C# Bcrypt 實作(無介面)
 
 1. 第一步驟，打開套件管理工具下載**BCrypt.Net-Next**
 
 2. 第二步驟，實現它
    
    ```csharp
-   public class HashingService
+   public class BCryptService
    {
     public string Encrypt(string original, string key = null, string iv = null)
     {
@@ -63,19 +63,145 @@
 3. 依賴注入
    
    ```csharp
-   builder.Services.AddScoped<HashingService>();
+   builder.Services.AddScoped<BCryptService>();
    ```
 
 4. 具體使用
    
    ```csharp
    註冊時:
-   new SqlParameter("@MPwd", _hashing.Encrypt(Pwd)),
+   new SqlParameter("@MPwd", _bcrypt.Encrypt(Pwd)),
    判斷密碼是否正確
-   if (!_hashing.Verify(ReqLogin.MPwd, Acc[0].MPwd))
+   if (!_bcrypt.Verify(ReqLogin.MPwd, Acc[0].MPwd))
    {
        return _response.GenerateCustomBadRequestResponse("Err2", "密碼輸入錯誤！");
    }
    ```
 
-大功告成~
+### C# 實作(有介面)
+
+1. 實現Encryption介面
+   
+   ```csharp
+   namespace SeeGo_API.Services.Interfaces
+   {
+       public interface IEncryption
+       {
+           string Encrypt(string original, string key = null, string iv = null);
+           string Decrypt(string encrypted, string key = null, string iv = null);
+           bool Verify(string original, string encrypted);
+       }
+   }
+   ```
+
+2. 實現工廠介面
+   
+   ```csharp
+   namespace SeeGo_API.Services.Interfaces
+   {
+       public interface IEncryptionFactory
+       {
+           IEncryption CreateEncryptionService(string serviceType);
+       }
+   }
+   ```
+
+3. 實現具體服務
+   
+   ```csharp
+   using System;
+   using BCrypt.Net;
+   using Org.BouncyCastle.Crypto.Generators;
+   using SeeGo_API.Services.Interfaces;
+   
+   namespace SeeGo_API.Services
+   {
+       public class BCryptService : IEncryption
+       {
+           public string Encrypt(string original, string key = null, string iv = null)
+           {
+               // 使用 BCrypt 自動生成鹽值並哈希原始字串
+               string saltedHash = BCrypt.Net.BCrypt.HashPassword(original);
+               return saltedHash; // 只返回哈希值，BCrypt 自帶鹽
+           }
+   
+           public string Decrypt(string encrypted, string key = null, string iv = null)
+           {
+               // 雜湊是單向的，因此這個方法不支持解密
+               throw new NotImplementedException("Hashing is a one-way process and cannot be decrypted.");
+           }
+   
+           public bool Verify(string original, string encrypted)
+           {
+               // 使用 BCrypt 檢查原始字串是否與哈希值匹配
+               return BCrypt.Net.BCrypt.Verify(original, encrypted);
+           }
+       }
+   }
+   ```
+
+4. 實現工廠
+   
+   ```csharp
+   using SeeGo_API.Services.Interfaces;
+   
+   namespace SeeGo_API.Services
+   {
+       public class EncryptionFactory : IEncryptionFactory
+       {
+           private readonly IServiceProvider _serviceProvider;
+   
+           public EncryptionFactory(IServiceProvider serviceProvider)
+           {
+               _serviceProvider = serviceProvider;
+           }
+   
+           public IEncryption CreateEncryptionService(string serviceType)
+           {
+               return serviceType switch
+               {
+                   "AES" => _serviceProvider.GetRequiredService<AesCryptoService>(),
+                   "BCrypt" => _serviceProvider.GetRequiredService<BCryptService>(),
+                   _ => throw new ArgumentException("Unknown encryption service type", nameof(serviceType))
+               };
+           }
+       }
+   }
+   ```
+
+5. 依賴注入
+   
+   ```csharp
+   builder.Services.AddScoped<BCryptService>();
+   builder.Services.AddScoped<AesCryptoService>();
+   builder.Services.AddScoped<IEncryptionFactory, EncryptionFactory>();
+   ```
+
+6. 在控制器使用工廠
+   
+   ```csharp
+   private readonly SeeGoDbConext _dbcontext;
+   private readonly IWebHostEnvironment _env;
+   private readonly IEncryption _aesCrypto;
+   private readonly IEncryption _bcrypt;
+   
+   public AccountController(SeeGoDbConext dbcontext, IWebHostEnvironment env, IEncryptionFactory encryptionFactory)
+   {
+       _dbcontext = dbcontext;
+       _env = env;
+       _aesCrypto = encryptionFactory.CreateEncryptionService("AES");
+       _bcrypt = encryptionFactory.CreateEncryptionService("BCrypt");
+   }
+   ```
+
+7. 具體使用
+   
+   ```csharp
+   註冊時:
+   new SqlParameter("@MPwd", _bcrypt.Encrypt(Pwd)),
+   判斷密碼是否正確
+   if (!_bcrypt.Verify(ReqLogin.MPwd, Acc[0].MPwd))
+   {
+       return _response.GenerateCustomBadRequestResponse("Err2", "密碼輸入錯誤！");
+   }
+   ```
