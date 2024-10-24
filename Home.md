@@ -71,6 +71,7 @@
 [[C#] #8 介面在專案中的實際應用](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%238-%E4%BB%8B%E9%9D%A2%E5%9C%A8%E5%B0%88%E6%A1%88%E4%B8%AD%E7%9A%84%E5%AF%A6%E9%9A%9B%E6%87%89%E7%94%A8) <br/>
 [[C#] #9 如何用C#利用模板匯出Word檔案](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%239-%E5%A6%82%E4%BD%95%E7%94%A8C%23%E5%88%A9%E7%94%A8%E6%A8%A1%E6%9D%BF%E5%8C%AF%E5%87%BAWord%E6%AA%94%E6%A1%88) <br/>
 [[C#] #10 檔案上傳Base64介紹](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2310-%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3Base64%E4%BB%8B%E7%B4%B9) <br/>
+[[C#] #11 使用 Bcrypt 密碼加密](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2311-%E4%BD%BF%E7%94%A8-Bcrypt-%E5%AF%86%E7%A2%BC%E5%8A%A0%E5%AF%86) <br/>
 
 # 資料庫
 
