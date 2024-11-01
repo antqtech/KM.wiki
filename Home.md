@@ -105,3 +105,7 @@ Photoshop
 
 [[NFS] #1 認識 NFS](https://github.com/antqtech/KM/wiki/%5BNFS%5D-%231-%E8%AA%8D%E8%AD%98-NFS) <br/>
 [[NFS] #2 在 Windows 上掛載 NFS](https://github.com/antqtech/KM/wiki/%5BNFS%5D-%232-%E5%9C%A8-Windows-%E4%B8%8A%E6%8E%9B%E8%BC%89-NFS) <br/>
+
+## FortiSOAR系統
+
+[[FortiSOAR] #1 FortiSOAR的基本介紹及創建Playbooks的操作流程](https://github.com/antqtech/KM/wiki/FortiSOAR%E7%B0%A1%E4%BB%8B%E5%8F%8APlaybook%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B) <br/>
