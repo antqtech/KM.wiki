@@ -105,6 +105,3 @@ GUID是一種全球唯一的識別碼，可以直接生成作為token。C#中可
 #### 確認信連結的處理
 使用者點擊連結後，系統可根據URL中的token值找到對應的會員紀錄，確認後更新狀態至已啟用。
 
-
-## 以下連結為google SMTP設置的詳盡內容
-[Google SMTP 及寄信流程設置](https://docs.google.com/document/d/1MxJwEtoDJZrhSQ8aLgNAD_s29VRFUPD7DROHuaOR3MU/edit?tab=t.0)
