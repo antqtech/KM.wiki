@@ -8,7 +8,9 @@
 
 1.請先確保已登入要設置的google帳號,並進入[安全設定頁面](https://myaccount.google.com/security)。
 
+
 2.在【登入Google的方式】區塊中=>點選【兩步驗驟證】
+![螢幕擷取畫面 2024-10-30 132753](https://github.com/user-attachments/assets/4aa3de79-b10b-4c42-8de2-b3a20456fa95)
 
 3.點擊【開始使用】按鈕。
 
@@ -19,7 +21,14 @@
 
 6.返回【兩步驟驗證】頁面，找到【應用程式密碼】並點擊進入。
 
+![螢幕擷取畫面 2024-10-30 134336](https://github.com/user-attachments/assets/ee77a94f-e951-48a6-ba9d-d26ed6aa8f01)
+
+
 7.為密碼設定名稱，按【建立】生成應用程式密碼。
+
+![螢幕擷取畫面 2024-10-30 135225](https://github.com/user-attachments/assets/be9b25d8-6637-41ce-af43-4164b7ce6835)
+
+
 
 8.畫面將顯示16字位元的應用程式密碼，請妥善保存，稍後SMTP設定時將會使用到。
 
@@ -97,5 +106,5 @@ GUID是一種全球唯一的識別碼，可以直接生成作為token。C#中可
 使用者點擊連結後，系統可根據URL中的token值找到對應的會員紀錄，確認後更新狀態至已啟用。
 
 
-## 以下連結為google SMTP設定的詳盡內容
-google SMTP設定(https://docs.google.com/document/d/1MxJwEtoDJZrhSQ8aLgNAD_s29VRFUPD7DROHuaOR3MU/edit?tab=t.0)
+## 以下連結為google SMTP設置的詳盡內容
+[Google SMTP 及寄信流程設置](https://docs.google.com/document/d/1MxJwEtoDJZrhSQ8aLgNAD_s29VRFUPD7DROHuaOR3MU/edit?tab=t.0)
