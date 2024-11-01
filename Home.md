@@ -111,4 +111,4 @@ Photoshop
 [[FortiSOAR] #1 FortiSOAR的基本介紹及創建Playbooks的操作流程](https://github.com/antqtech/KM/wiki/FortiSOAR%E7%B0%A1%E4%BB%8B%E5%8F%8APlaybook%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B) <br/>
 
 ## Google SMTP
-[[GoogleSMTP] #1 使用Google SMTP寄發信件](https://github.com/antqtech/KM/wiki/%E4%BD%BF%E7%94%A8Google-SMTP-%E9%80%B2%E8%A1%8C%E9%83%B5%E4%BB%B6%E7%99%BC%E9%80%81)<br/>
+[[GoogleSMTP] #1 使用Google SMTP寄發信件](https://github.com/antqtech/KM/wiki/%E4%BD%BF%E7%94%A8Google-SMTP-%E5%AF%84%E7%99%BC%E4%BF%A1%E4%BB%B6)<br/>
