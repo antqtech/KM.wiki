@@ -108,7 +108,7 @@ Photoshop
 
 ## FortiSOAR系統
 
-[[FortiSOAR] #1 FortiSOAR的基本介紹](https://github.com/antqtech/KM/wiki/FortiSOAR%E7%B0%A1%E4%BB%8B) <br/>
+[[FortiSOAR] #1 FortiSOAR的基本介紹](https://github.com/antqtech/KM/wiki/FortiSOAR%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9) <br/>
 
 ## Google SMTP
 [[GoogleSMTP] #1 使用Google SMTP寄發信件](https://github.com/antqtech/KM/wiki/%E4%BD%BF%E7%94%A8Google-SMTP-%E5%AF%84%E7%99%BC%E4%BF%A1%E4%BB%B6)<br/>
