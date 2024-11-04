@@ -1,4 +1,7 @@
+## 造訪Connection頁面
+
 進入FortiSOAR頁面,並將鼠標懸停在左側的閃電圖標上,然後點擊Connectors。
+
 ![螢幕擷取畫面 2024-11-04 221100](https://github.com/user-attachments/assets/cbfb32e8-13ad-4b8a-94e0-10a143e6332a)
 
 瀏覽Content Hub 頁面上，將會看到三個頁籤:
@@ -14,11 +17,11 @@
 
 以下會介紹其中兩個Connector的功能與其設置的方法:
 
-### Fortinet Web Filter Lookup Connector介紹
+## Fortinet Web Filter Lookup Connector介紹
 
 **主要功能:** 該connector的核心功能是利用Fortinet 的 FortiGuard威脅情報，即時查詢並分類特定網域domain或URL。這可讓使用者針對可疑的網域或URL進行分類與評估，以便快速判斷其潛在的安全風險。
 
-**使用此connector的目的:**
+### 使用此connector的目的:
 
 * 迅速檢查網域或URL的信譽和類別: 通過查詢FortiGuard，使用者可以快速判斷某個網域的分類，比如它是屬於安全,惡意,還是淺在風險類別。
 
@@ -26,27 +29,28 @@
 
 * 安全營運中心(SOC): 此Connector 可幫助SOC人員及時且批輛的處理安全威脅信息，避免手動查詢，並提升事件會應效率。
 	
-**配置與設定步驟(摘要)**
+### 配置與設定步驟(摘要)
 
 1. 設定連接器名稱:  在Manage標籤中為此Connector設定唯一的名稱(Configuration Name) 如”FortiGuard”方便識別。     
 2. 標記為預設配置: 勾選"Mark As Default Configuration”讓這個設定成為預設，方便日後自動化流程引用。
-3. 確認Server URL 與SSL憑證: 確認Server URL填寫正確 https://fortiguard.com/ 且啟用SSL憑證驗證。
+3. 確認Server URL 與SSL憑證: 確認Server URL填寫正確 `https://fortiguard.com/` 且啟用SSL憑證驗證。
 4. 檢查健康: 儲存設定後，系統會進行健康檢查，確認此Connection功能正常，顯示"Available”表示可正常使用。
 5. 查看Actions&Playbooks: 此Connector提供一個查詢作業，Playbooks中的範例流程可作為實際使用的參考，便於快速應用。
 
 
-### Fortinet FortiGate Connector介紹
+## Fortinet FortiGate Connector介紹
+
 **主要功能:** 它是一個FortiSOAR的連接器，主要作用是讓FortiSOAR 可以與FortiGate防火牆進行互動，用於查詢及修改防火牆的設定，例如: 
 * 封鎖特定的URL,網域,應用程式或IP位址
 * 設置Web Filter來篩選不安全的內容
 這個連接器的主要目的在於透過FortiSOAR自動化安全操作，能夠及時防止或阻擋不安全的流量。
 
-#### 配置與設定步驟(摘要)
+### 配置與設定步驟(摘要)
 1. 在Manage標籤中為此Connector設定唯一的名稱(Configuration Name) 如”FGT-ISFW”，方便識別這個配置。     
 2. 勾選"Mark As Default Configuration”，將此設定為預設配置。
 3. 設定Hostname和Port:
 
-* Hostname: 填入 https://192.168.0.103/, 這是FortiGate的IP地址。
+* Hostname: 填入 `https://192.168.0.103/`, 這是FortiGate的IP地址。
 
 * Port: 預設為443，代表使用HTTPS連接FortiGate API的標準端口。
 
@@ -55,6 +59,7 @@
 * Web Filter Profile Name: 填入FortiSOAR_URL_Block，這是FortiGate上的Web Filter政策名稱。FortiSOAR可以透過這個政策名稱將URL或域名直接封鎖。
 
 6.保存配置並進行健康檢查: 按完【Save】保存配置後，若Health   Check顯示為Disconnected，則需檢查欄位填寫。 
+
 ![image](https://github.com/user-attachments/assets/b6de05dd-499f-4182-8737-b0fa8b5a9a58)
 
 7. 確認Web Filter設定:
@@ -66,7 +71,7 @@
 		
 這樣配置後，FortiSOAR可以直接透過 FortiGate Connector 來查詢並管理Web Filter設定，以達到快速,準確的安全控制。
 
-### FortiGate Connection實際運用示範:
+## FortiGate Connection實際運用示範:
 
 **FortiSOAR 的 Actions 按鈕來封鎖 URL 的步驟，這允許分析師快速對警報進行處理而不需撰寫完整的 playbook：**
  
