@@ -109,6 +109,14 @@ Photoshop
 ## FortiSOAR系統
 
 [[FortiSOAR] #1 FortiSOAR的基本介紹](https://github.com/antqtech/KM/wiki/FortiSOAR%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9) <br/>
+[[FortiSOAR] #2 使用Connection前所需的設定步驟](https://github.com/antqtech/KM/wiki/%E4%BD%BF%E7%94%A8Connection%E5%89%8D%E6%89%80%E9%9C%80%E7%9A%84%E8%A8%AD%E5%AE%9A%E6%AD%A5%E9%A9%9F
+) <br/>
+[[FortiSOAR] #3 造訪Connection頁面及設置常用的Connections
+](https://github.com/antqtech/KM/wiki/%E9%80%A0%E8%A8%AAConnection%E9%A0%81%E9%9D%A2%E5%8F%8A%E8%A8%AD%E7%BD%AE%E5%B8%B8%E7%94%A8%E7%9A%84Connections) <br/>
+[[FortiSOAR] #4 創立自動化工作流程](https://github.com/antqtech/KM/wiki/%E5%89%B5%E7%AB%8B%E8%87%AA%E5%8B%95%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B(Automation-Playbooks)
+) <br/>
+[[FortiSOAR] #5 測試工作流程](https://github.com/antqtech/KM/wiki/%E6%B8%AC%E8%A9%A6%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B) <br/>
+[[FortiSOAR] #6 FortiSOAR Content Hub 介紹](https://github.com/antqtech/KM/wiki/FortiSOAR-Content-Hub-%E4%BB%8B%E7%B4%B9) <br/>
 
 ## Google SMTP
 [[GoogleSMTP] #1 使用Google SMTP寄發信件](https://github.com/antqtech/KM/wiki/%E4%BD%BF%E7%94%A8Google-SMTP-%E5%AF%84%E7%99%BC%E4%BF%A1%E4%BB%B6)<br/>
