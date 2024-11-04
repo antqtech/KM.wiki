@@ -44,7 +44,3 @@ connector是FortiSOAR的核心功能,允許FortiSOAR與其他工具的API進行�
 - **任務自動化:** 通過調用不同操作，連接器可以自動化多種安全相關任務，例如查詢事件、更新防火牆規則、封鎖 Email 等。
 - **擴展性:** FortiSOAR 用戶可以透過撰寫 Python 創建自定義連接器，以便與特定工具集成。
 
-## 如何創建Playbook 以及其相關知識
-以下連結提供了 FortiSOAR 更詳盡的介紹和playbook創建的操作指南，幫助您了解每個步驟的設定及配置流程，讓 Playbook 自動化過程更加順暢：
-
-[playbook設立以及其詳細操作流程](https://docs.google.com/document/d/1YN_5nMQzRjidX9DIXbLmYtAs41Uwc2sv0O4pqlFNOw8/edit?tab=t.0)
