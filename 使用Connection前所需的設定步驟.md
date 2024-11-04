@@ -4,9 +4,9 @@
 
    **以下為範例:**
 
-     步驟: 通過HTTPS 登入 FGT-ISFW (FortiGate Firewall)
+   步驟: 通過HTTPS 登入 FGT-ISFW (FortiGate Firewall)
 
-     用意: 建立與該設備的安全連接,為後續設定做準備。
+   用意: 建立與該設備的安全連接,為後續設定做準備。
 
 ### **2. 創建管理員配置文件**
 
@@ -16,7 +16,7 @@
    * 點擊【Create New】, 命名為FortiSOAR_API, 並將所有權限設為讀寫(Read/Write)
    ![image](https://github.com/user-attachments/assets/2e36516f-6b59-4820-94ba-4b2eed561417)
 
-    用意: 這一步驟創建了一個新的管理員配置文件，並允許FortiSOAR擁有對FortiGate的完全控制權限，以便於進行自動化操作。*在生產環境中應根據實際需求限制權限。
+用意:這一步驟創建了一個新的管理員配置文件，並允許FortiSOAR擁有對FortiGate的完全控制權限，以便於進行自動化操作。*在生產環境中應根據實際需求限制權限。
 
 
 ### **3. 創建API管理員帳戶:**
@@ -34,8 +34,9 @@
 
 * 輸入FortiSOAR_API作為用戶名，並選擇剛剛所創建的管理員配置文件。
 * 禁用PKI GROUP 切換開關，然後點擊【OK】保存新帳戶。
+用意:   這一步驟建立了一個專門用於API訪問的管理員帳戶，使用FortiSOAR能夠通過API與FortiGate進行交互。
 
- 用意: 這一步驟建立了一個專門用於API訪問的管理員帳戶，使用FortiSOAR能夠通過API與FortiGate進行交互。
+
 
 ### **4. 生成API金鑰:**
 
