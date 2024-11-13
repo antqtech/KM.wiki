@@ -80,6 +80,7 @@
 [[C#] #9 如何用C#利用模板匯出Word檔案](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%239-%E5%A6%82%E4%BD%95%E7%94%A8C%23%E5%88%A9%E7%94%A8%E6%A8%A1%E6%9D%BF%E5%8C%AF%E5%87%BAWord%E6%AA%94%E6%A1%88) <br/>
 [[C#] #10 檔案上傳Base64介紹](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2310-%E6%AA%94%E6%A1%88%E4%B8%8A%E5%82%B3Base64%E4%BB%8B%E7%B4%B9) <br/>
 [[C#] #11 使用 Bcrypt 密碼加密](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2311-%E4%BD%BF%E7%94%A8-Bcrypt-%E5%AF%86%E7%A2%BC%E5%8A%A0%E5%AF%86) <br/>
+[[C#] #12 使用 Google Gmail API 發送電子郵件](https://github.com/antqtech/KM/wiki/%5BC%23%5D-%2312-%E4%BD%BF%E7%94%A8-Google-Gmail-API-%E7%99%BC%E9%80%81%E9%9B%BB%E5%AD%90%E9%83%B5%E4%BB%B6) <br/>
 
 # 資料庫
 
