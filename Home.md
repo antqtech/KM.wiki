@@ -103,6 +103,9 @@
 RASA <br/>
 LLM
 
+## LineBot
+[[LineBot] #1 如何發送flex message](https://github.com/antqtech/KM/wiki/%5BLineBot%5D-%231-%E5%A6%82%E4%BD%95%E7%99%BC%E9%80%81flex-message) <br/>
+
 # 影像製作
 
 威力導演 <br/>
