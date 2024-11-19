@@ -202,7 +202,7 @@ path則是依據XML檔案的結構，name的名稱是對應的。
 
 `path='doc/members/member[@name="驗證電子信箱"]/*'`
 
-`[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(ResData))]`可以回應的類型，ResData.cs內註解的內容同樣會出現在response的schema內。
+`[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(ResData))]`可以指定回應的類型，ResData.cs內註解的內容同樣會出現在response的schema內。
 
 ## 參考
 
