@@ -111,7 +111,7 @@ options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFilename));
 
         </member>
 
-        <member name="Auth">
+        <member name="驗證電子信箱">
 
         </member>
     </members>
@@ -121,82 +121,65 @@ options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFilename));
 接著就可以開始編寫
 比如這樣
 
-```xml
-<member name="Login">
+<member name="驗證電子信箱">
     <summary>
-        會員登入的API
+        [已完成]驗證電子信箱（VType=1註冊、VType=2忘記密碼、VType=3重新發送驗證碼）
     </summary>
-    <param name="ReqLogin">
-        包含會員帳號(電子信箱)和密碼的登入請求，格式如下：
+    <remarks>
         <para>
-            <c>mid   [string]</c> - 會員帳號(電子信箱)
+            發送包含驗證碼的電子郵件的 API。
         </para>
         <para>
-            <c>mPwd  [string]</c> - 會員的密碼
+            使用VType來切換不同情境（1: 註冊 2: 忘記密碼 3: 重新發送驗證碼）。
         </para>
-        <remarks>
-            <para>Sample Request:</para>
-            <para>POST /Account/Login</para>
-            <para>{</para>
-            <para>    "mid": "test@gmail.com",</para>
-            <para>    "mPwd": "test123"</para>
-            <para>}</para>
-        </remarks>
-    </param>
-    <returns>返回包含身份驗證信息的登入回應。</returns>
+    </remarks>
+    <param name="ReqVerifyEmail"></param>
+    <returns>返回包含Token的回應。</returns>
     <response code="200">
-        回傳:
-        <para>
-            <c>state  [string]</c> - 狀態
-        </para>
-        <para>
-            <c>msg    [string]</c> - JWT
-        </para>
-        <para>
-            <c>mid    [string]</c> - 會員的帳號(電子信箱)
-        </para>
-        <para>
-            <c>mName  [string]</c> - 會員的名稱
-        </para>
-        <para>
-            <c>photo  [string]</c> - 照片
-        </para>
-        <para>
-            <c>pAuth  [int]</c> - 會員的權限代碼
-        </para>
         <remarks>
-            <para>Sample Status200 Responses:</para>
-            <para>{</para>
-            <para>    "state": "OK",</para>
-            <para>    "msg": "eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTUxMiIsInR5cCI6IkpXVCJ9.eyJVc2VySWQiOiJ0ZXN0QGdtYWlsLmNvbSIsIlVzZXJOYW1lIjoiVGVzdCIsIlBBdXRoIjoiMSIsImV4cCI6MTcxOTk5NzY3Nn0._kSKcbce5_axL2t6N5DoK5eNvKfS_t4-C4OGO0kiFH1rIvZ1haHMxAeT8v8qZ6Ys2y3idzQhBdz-sO7177bDhA",</para>
-            <para>    "mid": "test@gmail.com",</para>
-            <para>    "mName": "Test",</para>
-            <para>    "photo": null,</para>
-            <para>    "pAuth": 1</para>
-            <para>}</para>
+            "msg": "4QP4mGh06iGQD5fdSimTuI0UsY9IG08PdEI14HslhvM="
         </remarks>
     </response>
     <response code="400">
-        回傳:
-        <para>
-            <c>state  [string]</c> - 錯誤狀態碼
-        </para>
-        <para>
-            <c>msg    [string]</c> - 與狀態碼對應之訊息
-        </para>
         <remarks>
-            <para>Sample Status400 Responses:</para>
-            <para>{</para>
-            <para>    "state": "Err1",</para>
-            <para>    "msg": "請先註冊帳號！"</para>
-            <para>}</para>
-            <para>{</para>
-            <para>    "state": "Err2",</para>
-            <para>    "msg": "密碼輸入錯誤！"</para>
-            <para>}</para>
+            錯誤訊息: "VType輸入錯誤！"、"查無此帳號！"、"帳號重複註冊！"、"您的驗證已超過10分鐘！"
         </remarks>
     </response>
+</member>onse>
 </member>
+
+## ReqData.cs
+
+如果有required data，可以直接在此註解，這些內容都會出現在schema內，方便前端開發人員閱讀，並且example的值還會自動帶入測試時的預設值，讓測試更加方便。
+
+```csharp
+/// <summary>寄驗證信需要的資料</summary>
+public class ReqVerifyEmail
+{
+    /// <summary>電子郵件</summary>
+    /// <example>test@gmail.com</example>
+    public string Email { get; set; }
+    /// <summary>驗證類型(1: 註冊 2: 忘記密碼 3: 重新發送驗證碼)</summary>
+    /// <example>1</example>
+    public int VType { get; set; }
+}
+```
+
+## ResData.cs
+
+response data也可註解。
+
+```csharp
+/// <summary>通用的 API 回應模型</summary>
+public class ResData
+{
+    /// <summary>回應狀態，例如 "OK"、"Err"</summary>
+    /// <example>(狀態碼)</example>
+    public string State { get; set; }
+    /// <summary>訊息內容或 Token，例如"成功"、"(錯誤訊息)"</summary>
+    /// <example>(訊息)</example>
+    public string Msg { get; set; }
+}
 ```
 
 ## XXXController.cs
@@ -204,25 +187,27 @@ options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, xmlFilename));
 可以使用以下方式連結到XML文件
 
 ```csharp
-        /// <include file='Docs/AccountAPIDocs.xml' path='doc/members/member[@name="Login"]/*'/>
-        [HttpPost("Login")]
-        [Produces("application/json")]
-        [ProducesResponseType(StatusCodes.Status200OK)]
-        [ProducesResponseType(StatusCodes.Status400BadRequest)]
+/// <include file='Docs/AccountAPIDocs.xml' path='doc/members/member[@name="驗證電子信箱"]/*'/>
+[HttpPost("VerifyEmail")]
+[Produces("application/json")]
+[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(ResData))]
+[ProducesResponseType(StatusCodes.Status400BadRequest, Type = typeof(ResData))]
 ```
 
 file裡面放XML檔案路徑
 
 path則是依據XML檔案的結構，name的名稱是對應的。
 
-`<member name="Login">`
+`<member name="驗證電子信箱">`
 
-`path='doc/members/member[@name="Login"]/*'`
+`path='doc/members/member[@name="驗證電子信箱"]/*'`
+
+`[ProducesResponseType(StatusCodes.Status200OK, Type = typeof(ResData))]`可以回應的類型，ResData.cs內註解的內容同樣會出現在response的schema內。
 
 ## 參考
 
-[[開始使用 Swashbuckle 及 ASP.NET Core | Microsoft Learn](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)]
+[開始使用 Swashbuckle 及 ASP.NET Core | Microsoft Learn](https://learn.microsoft.com/zh-tw/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-8.0&tabs=visual-studio)
 
-[[簡介 - Training | Microsoft Learn](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)]
+[簡介 - Training | Microsoft Learn](https://learn.microsoft.com/zh-tw/training/modules/improve-api-developer-experience-with-swagger/1-introduction)
 
-[[XML 文件 - F# | Microsoft Learn](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)]
+[XML 文件 - F# | Microsoft Learn](https://learn.microsoft.com/zh-tw/dotnet/fsharp/language-reference/xml-documentation)
