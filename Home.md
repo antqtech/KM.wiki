@@ -98,6 +98,14 @@
 [[Git] #1 Git的各種管理方法](https://github.com/antqtech/KM/wiki/%5BGit%5D-%231-Git%E7%9A%84%E5%90%84%E7%A8%AE%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95) <br/>
 [[Git] #2 Git常用指令](https://github.com/antqtech/KM/wiki/%5BGit%5D-%232-Git%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4) <br/>
 
+# 作業系統
+
+## Linux
+
+[[Linux] #1 基礎指令介紹](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%231-%E5%9F%BA%E7%A4%8E%E6%8C%87%E4%BB%A4%E4%BB%8B%E7%B4%B9) <br/>
+[[Linux] #2 chmod](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%232-chmod) <br/>
+[[Linux] #3 使用 SFTP 進行檔案傳輸](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%233-%E4%BD%BF%E7%94%A8-SFTP-%E9%80%B2%E8%A1%8C%E6%AA%94%E6%A1%88%E5%82%B3%E8%BC%B8) <br/>
+
 # 聊天機器人
 
 RASA <br/>
