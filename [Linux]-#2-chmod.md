@@ -112,7 +112,3 @@ chmod u+x file.txt
   chmod go-w file.txt
   chmod u+x file.txt
   ```
-
-#### 6. **小結**
-
-`chmod` 指令是管理 Linux 系統中檔案和目錄權限的強大工具。掌握如何使用數字模式和符號模式來調整權限對於維護系統安全和控制檔案存取權限至關重要。
