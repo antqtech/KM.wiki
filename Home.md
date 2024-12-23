@@ -102,6 +102,7 @@
 
 ## Linux
 
+[[Linux] #0 Windows Subsystem for Linux](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%230-Windows-Subsystem-for-Linux) <br/>
 [[Linux] #1 基礎指令介紹](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%231-%E5%9F%BA%E7%A4%8E%E6%8C%87%E4%BB%A4%E4%BB%8B%E7%B4%B9) <br/>
 [[Linux] #2 chmod](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%232-chmod) <br/>
 [[Linux] #3 使用 SFTP 進行檔案傳輸](https://github.com/antqtech/KM/wiki/%5BLinux%5D-%233-%E4%BD%BF%E7%94%A8-SFTP-%E9%80%B2%E8%A1%8C%E6%AA%94%E6%A1%88%E5%82%B3%E8%BC%B8) <br/>
